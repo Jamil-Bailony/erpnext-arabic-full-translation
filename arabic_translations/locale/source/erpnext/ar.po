@@ -33151,7 +33151,9 @@ msgstr "افتتاح واختتام"
 msgid ""
 "Opening stock creation has been queued and will be created in the background. Please "
 "check the stock entry after some time."
-msgstr "تم وضع إنشاء مخزون أول المدة في قائمة الانتظار وسيُنشأ في الخلفية. يرجى التحقق من قيد المخزون بعد قليل."
+msgstr ""
+"تم وضع إنشاء مخزون أول المدة في قائمة الانتظار وسيُنشأ في الخلفية. يرجى التحقق من قيد"
+" المخزون بعد قليل."
 
 #. Label of the operating_component (Link) field in DocType 'Workstation Cost'
 #: erpnext/manufacturing/doctype/workstation_cost/workstation_cost.json
@@ -39952,7 +39954,7 @@ msgstr "تم إنشاء أمر الشراء {0}"
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:671
 #, python-brace-format
 msgid "Purchase Order {0} is not submitted"
-msgstr "طلب الشراء {0} غير مُرحَّل"
+msgstr "أمر الشراء {0} غير مُرحَّل"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:879
 msgid "Purchase Orders"
@@ -57497,7 +57499,7 @@ msgstr "التباين ({})"
 #: erpnext/stock/doctype/item/item.js:183 erpnext/stock/doctype/item/item_list.js:22
 #: erpnext/stock/report/item_variant_details/item_variant_details.py:74
 msgid "Variant"
-msgstr "مختلف"
+msgstr "متغير"
 
 #: erpnext/stock/doctype/item/item.py:893
 msgid "Variant Attribute Error"
@@ -81461,6 +81463,2591 @@ msgstr "تم إنشاء الموعد بنجاح"
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Something went wrong, please try again"
 msgstr "حدث خطأ ما، يرجى المحاولة مرة أخرى"
+
+msgctxt "BOM"
+msgid "Active"
+msgstr "نشط"
+
+msgctxt "Batch"
+msgid "Active"
+msgstr "نشط"
+
+msgctxt "Product Bundle"
+msgid "Active"
+msgstr "نشط"
+
+msgctxt "Putaway Rule"
+msgid "Active"
+msgstr "نشط"
+
+msgctxt "Subscription"
+msgid "Active"
+msgstr "نشط"
+
+msgctxt "Supplier"
+msgid "Active"
+msgstr "نشط"
+
+msgid "Allocate by Item-wise Tax"
+msgstr "التخصيص حسب ضريبة كل صنف"
+
+msgctxt "Timesheet"
+msgid "Billed"
+msgstr "تمت الفوترة"
+
+msgctxt "Shipment"
+msgid "Booked"
+msgstr "محجوز"
+
+msgctxt "Asset Repair"
+msgid "Cancelled"
+msgstr "ملغى"
+
+msgctxt "Bank Transaction"
+msgid "Cancelled"
+msgstr "ملغى"
+
+msgctxt "Invoice Discounting"
+msgid "Cancelled"
+msgstr "ملغى"
+
+msgctxt "Serial and Batch Bundle"
+msgid "Cancelled"
+msgstr "ملغى"
+
+msgctxt "Stock Entry"
+msgid "Cancelled"
+msgstr "ملغى"
+
+msgctxt "Subscription"
+msgid "Cancelled"
+msgstr "ملغى"
+
+#, python-brace-format
+msgid ""
+"Cannot repost renamed Stock Ledger Entry {0}: {1} entries have the same item, "
+"warehouse, posting datetime and creation"
+msgstr ""
+"لا يمكن إعادة ترحيل قيد دفتر أستاذ المخزون المُعاد تسميته {0}: هناك {1} قيود لها "
+"الصنف والمستودع ووقت الترحيل ووقت الإنشاء نفسها"
+
+msgctxt "Asset"
+msgid "Capitalized"
+msgstr "مُرسمَل"
+
+msgctxt "Quality Meeting"
+msgid "Close"
+msgstr "مغلق"
+
+msgctxt "Delivery Note"
+msgid "Closed"
+msgstr "مغلق"
+
+msgctxt "Purchase Order"
+msgid "Closed"
+msgstr "مغلق"
+
+msgctxt "Purchase Receipt"
+msgid "Closed"
+msgstr "مغلق"
+
+msgctxt "Sales Order"
+msgid "Closed"
+msgstr "مغلق"
+
+msgctxt "Asset Repair"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Delivery Note"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Material Request"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Purchase Order"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Purchase Receipt"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Repost Item Valuation"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Sales Order"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Subscription"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "Timesheet"
+msgid "Completed"
+msgstr "مكتمل"
+
+msgctxt "BOM"
+msgid "Default"
+msgstr "افتراضي"
+
+msgctxt "Purchase Order"
+msgid "Delivered"
+msgstr "تم التسليم"
+
+msgctxt "Batch"
+msgid "Disabled"
+msgstr "معطّل"
+
+msgctxt "Item"
+msgid "Disabled"
+msgstr "معطّل"
+
+msgctxt "Product Bundle"
+msgid "Disabled"
+msgstr "معطّل"
+
+msgctxt "Putaway Rule"
+msgid "Disabled"
+msgstr "معطّل"
+
+msgctxt "Supplier"
+msgid "Disabled"
+msgstr "معطّل"
+
+msgctxt "Invoice Discounting"
+msgid "Disbursed"
+msgstr "تم الصرف"
+
+msgctxt "Asset"
+msgid "Draft"
+msgstr "مسودة"
+
+msgctxt "Invoice Discounting"
+msgid "Draft"
+msgstr "مسودة"
+
+msgctxt "Stock Entry"
+msgid "Draft"
+msgstr "مسودة"
+
+msgctxt "Batch"
+msgid "Empty"
+msgstr "فارغة"
+
+msgctxt "Batch"
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+msgctxt "Item"
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+msgctxt "Quotation"
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+msgctxt "Supplier Quotation"
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+msgctxt "Repost Item Valuation"
+msgid "Failed"
+msgstr "فشل"
+
+msgctxt "Supplier"
+msgid "Frozen"
+msgstr "مجمّد"
+
+msgctxt "Asset"
+msgid "Fully Depreciated"
+msgstr "مُهلَك بالكامل"
+
+msgctxt "Stock Entry"
+msgid "Goods In Transit"
+msgstr "بضائع قيد النقل"
+
+msgctxt "Asset"
+msgid "In Maintenance"
+msgstr "في الصيانة"
+
+msgctxt "Repost Item Valuation"
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+msgctxt "Material Request"
+msgid "In Transit"
+msgstr "قيد النقل"
+
+msgctxt "Stock Entry"
+msgid "In Transit"
+msgstr "قيد النقل"
+
+msgctxt "Asset"
+msgid "Issue"
+msgstr "مُسلَّم"
+
+msgctxt "Material Request"
+msgid "Issued"
+msgstr "صادر"
+
+msgctxt "Quotation"
+msgid "Lost"
+msgstr "خاسر"
+
+msgctxt "Sales Forecast"
+msgid "MPS Generated"
+msgstr "تم إنشاء MPS"
+
+msgctxt "Material Request"
+msgid "Not Started"
+msgstr "لم يبدأ"
+
+msgctxt "Production Plan"
+msgid "Not Started"
+msgstr "لم يبدأ"
+
+msgctxt "Work Order"
+msgid "Not Started"
+msgstr "لم يبدأ"
+
+msgid "Nothing to Produce"
+msgstr "لا يوجد ما يُنتَج"
+
+msgctxt "Customer"
+msgid "On Hold"
+msgstr "قيد الانتظار"
+
+msgctxt "Purchase Invoice"
+msgid "On Hold"
+msgstr "قيد الانتظار"
+
+msgctxt "Purchase Order"
+msgid "On Hold"
+msgstr "قيد الانتظار"
+
+msgctxt "Sales Order"
+msgid "On Hold"
+msgstr "قيد الانتظار"
+
+msgctxt "Supplier"
+msgid "On Hold"
+msgstr "قيد الانتظار"
+
+msgctxt "Project"
+msgid "On hold"
+msgstr "معلّق"
+
+msgctxt "Material Request"
+msgid "Ordered"
+msgstr "تم طلبه"
+
+msgctxt "Quotation"
+msgid "Ordered"
+msgstr "تم طلبه"
+
+msgctxt "Supplier Quotation"
+msgid "Ordered"
+msgstr "تم طلبه"
+
+msgctxt "Asset"
+msgid "Out of Order"
+msgstr "معطّل"
+
+msgctxt "Sales Order"
+msgid "Overdue"
+msgstr "متأخر"
+
+msgctxt "Delivery Note"
+msgid "Partially Billed"
+msgstr "تمت فوترته جزئيًا"
+
+msgctxt "Timesheet"
+msgid "Partially Billed"
+msgstr "تمت فوترته جزئيًا"
+
+msgctxt "Asset"
+msgid "Partially Depreciated"
+msgstr "مُهلَك جزئيًا"
+
+msgctxt "Material Request"
+msgid "Partially Ordered"
+msgstr "تم طلبه جزئيًا"
+
+msgctxt "Quotation"
+msgid "Partially Ordered"
+msgstr "تم طلبه جزئيًا"
+
+msgctxt "Supplier Quotation"
+msgid "Partially Ordered"
+msgstr "تم طلبه جزئيًا"
+
+msgctxt "Material Request"
+msgid "Partially Received"
+msgstr "مُستلَم جزئيًا"
+
+msgctxt "Purchase Receipt"
+msgid "Partly Billed"
+msgstr "تمت فوترته جزئيًا"
+
+msgctxt "Timesheet"
+msgid "Payslip"
+msgstr "في قسيمة راتب"
+
+msgctxt "Asset Repair"
+msgid "Pending"
+msgstr "معلّق"
+
+msgctxt "Material Request"
+msgid "Pending"
+msgstr "معلّق"
+
+msgctxt "Sales Forecast"
+msgid "Planned"
+msgstr "مخطط"
+
+msgctxt "Repost Item Valuation"
+msgid "Queued"
+msgstr "في قائمة الانتظار"
+
+msgctxt "Asset"
+msgid "Receipt"
+msgstr "مُستلَم"
+
+msgctxt "Material Request"
+msgid "Received"
+msgstr "مُستلَم"
+
+msgctxt "Bank Transaction"
+msgid "Reconciled"
+msgstr "تمت التسوية"
+
+msgctxt "Dunning"
+msgid "Resolved"
+msgstr "تم الحل"
+
+msgctxt "Delivery Note"
+msgid "Return"
+msgstr "مرتجع"
+
+msgctxt "Purchase Receipt"
+msgid "Return"
+msgstr "مرتجع"
+
+msgctxt "Delivery Note"
+msgid "Return Issued"
+msgstr "تم إصدار المرتجع"
+
+msgctxt "Purchase Receipt"
+msgid "Return Issued"
+msgstr "تم إصدار المرتجع"
+
+msgctxt "Invoice Discounting"
+msgid "Sanctioned"
+msgstr "موافق عليه"
+
+msgctxt "Asset"
+msgid "Scrapped"
+msgstr "مُخرَّد"
+
+msgctxt "Invoice Discounting"
+msgid "Settled"
+msgstr "تمت التسوية"
+
+msgctxt "Asset"
+msgid "Sold"
+msgstr "مُباع"
+
+msgctxt "Material Request"
+msgid "Stopped"
+msgstr "متوقف"
+
+msgctxt "Asset"
+msgid "Submitted"
+msgstr "مُرحَّل"
+
+msgctxt "Stock Entry"
+msgid "Submitted"
+msgstr "مُرحَّل"
+
+msgctxt "Supplier Quotation"
+msgid "Submitted"
+msgstr "مُرحَّل"
+
+msgctxt "BOM"
+msgid "Template"
+msgstr "قالب"
+
+msgctxt "Item"
+msgid "Template"
+msgstr "قالب"
+
+#, python-brace-format
+msgctxt "Financial Report Template"
+msgid "Template row {0}: {1}"
+msgstr "صف القالب {0}: {1}"
+
+msgctxt "Delivery Note"
+msgid "To Bill"
+msgstr "للفوترة"
+
+msgctxt "Purchase Order"
+msgid "To Bill"
+msgstr "للفوترة"
+
+msgctxt "Purchase Receipt"
+msgid "To Bill"
+msgstr "للفوترة"
+
+msgctxt "Sales Order"
+msgid "To Bill"
+msgstr "للفوترة"
+
+msgctxt "Sales Order"
+msgid "To Deliver"
+msgstr "للتسليم"
+
+msgctxt "Sales Order"
+msgid "To Deliver and Bill"
+msgstr "للتسليم والفوترة"
+
+msgctxt "Purchase Order"
+msgid "To Pay"
+msgstr "للدفع"
+
+msgctxt "Sales Order"
+msgid "To Pay"
+msgstr "للدفع"
+
+msgctxt "Purchase Order"
+msgid "To Receive"
+msgstr "للاستلام"
+
+msgctxt "Purchase Order"
+msgid "To Receive and Bill"
+msgstr "للاستلام والفوترة"
+
+msgctxt "Material Request"
+msgid "Transferred"
+msgstr "تم النقل"
+
+msgctxt "Subscription"
+msgid "Trialing"
+msgstr "فترة تجريبية"
+
+msgctxt "Supplier Scorecard"
+msgid "Unknown"
+msgstr "غير معروف"
+
+msgctxt "Subscription"
+msgid "Unpaid"
+msgstr "غير مدفوع"
+
+msgctxt "Bank Transaction"
+msgid "Unreconciled"
+msgstr "لم تتم تسويتها"
+
+msgctxt "Dunning"
+msgid "Unresolved"
+msgstr "لم يُحَل"
+
+msgctxt "Item"
+msgid "Variant"
+msgstr "متغير"
+
+msgctxt "Asset"
+msgid "Work In Progress"
+msgstr "قيد الإنشاء"
+
+#, python-brace-format
+msgid "{0} is missing an opening {{ or a closing }}."
+msgstr "{0} ينقصه {{ افتتاحي أو }} ختامي."
+
+#, python-brace-format
+msgid ""
+"\n"
+"\t\t\tThe Batch {0} of an item {1} has negative stock in the warehouse {2}{3}.\n"
+"\t\t\tPlease add a stock quantity of {4} to proceed with this entry.\n"
+"\t\t\tIf it is not possible to make an adjustment entry, please enable 'Allow "
+"Negative Stock for Batch' in the batch {0} or Stock Settings to proceed.\n"
+"\t\t\tHowever, enabling this setting may lead to negative stock in the system.\n"
+"\t\t\tSo please ensure the stock levels are adjusted as soon as possible to maintain "
+"the correct valuation rate."
+msgstr ""
+"\n"
+"\t\t\tالدفعة {0} للصنف {1} لديها رصيد سالب في المستودع {2}{3}.\n"
+"\t\t\tيرجى إضافة كمية مخزون قدرها {4} للمتابعة في هذا القيد.\n"
+"\t\t\tوإذا تعذّر إجراء قيد تسوية، ففعّل 'السماح بالمخزون السالب للدفعة' في الدفعة {0}"
+" أو في إعدادات المخزون للمتابعة.\n"
+"\t\t\tلكن تفعيل هذا الإعداد قد يؤدي إلى مخزون سالب في النظام.\n"
+"\t\t\tلذا احرص على تسوية أرصدة المخزون في أقرب وقت للحفاظ على صحة سعر التقييم."
+
+msgid ""
+"# Account Settings\n"
+"\n"
+"In ERPNext, Accounting features are configurable as per your business needs. Accounts"
+" Settings is the place to define some of your accounting preferences like:\n"
+"\n"
+" - Credit Limit and over billing settings\n"
+" - Taxation preferences\n"
+" - Deferred accounting preferences\n"
+msgstr ""
+"# إعدادات الحسابات\n"
+"\n"
+"في ERPNext، يمكن ضبط ميزات المحاسبة حسب احتياجات عملك. وإعدادات الحسابات هي المكان "
+"الذي تحدد فيه بعض تفضيلاتك المحاسبية، مثل:\n"
+"\n"
+" - الحد الائتماني وإعدادات الفوترة الزائدة\n"
+" - تفضيلات الضرائب\n"
+" - تفضيلات المحاسبة المؤجلة\n"
+
+msgid ""
+"# Account Settings\n"
+"\n"
+"This is a crucial piece of configuration. There are various account settings in "
+"ERPNext to restrict and configure actions in the Accounting module.\n"
+"\n"
+"The following settings are avaialble for you to configure\n"
+"\n"
+"1. Account Freezing \n"
+"2. Credit and Overbilling\n"
+"3. Invoicing and Tax Automations\n"
+"4. Balance Sheet configurations\n"
+"\n"
+"There's much more, you can check it all out in this step"
+msgstr ""
+"# إعدادات الحسابات\n"
+"\n"
+"هذا جزء أساسي من الإعداد. في ERPNext إعدادات حسابات متنوعة لتقييد الإجراءات وضبطها في"
+" وحدة المحاسبة.\n"
+"\n"
+"الإعدادات التالية متاحة لك لضبطها\n"
+"\n"
+"1. تجميد الحسابات \n"
+"2. الائتمان والفوترة الزائدة\n"
+"3. أتمتة الفوترة والضرائب\n"
+"4. إعدادات قائمة المركز المالي\n"
+"\n"
+"وهناك المزيد، يمكنك الاطلاع عليه كله في هذه الخطوة"
+
+msgid ""
+"# Add an Existing Asset\n"
+"\n"
+"If you are just starting with ERPNext, you will need to enter Assets you already "
+"possess. You can add them as existing fixed assets in ERPNext. Please note that you "
+"will have to make a Journal Entry separately updating the opening balance in the "
+"fixed asset account."
+msgstr ""
+"# إضافة أصل قائم\n"
+"\n"
+"إذا كنت قد بدأت للتو باستخدام ERPNext، فستحتاج إلى إدخال الأصول التي تملكها بالفعل. "
+"يمكنك إضافتها كأصول ثابتة قائمة في ERPNext. ولاحظ أنك ستحتاج إلى إنشاء قيد يومية "
+"منفصل لتحديث الرصيد الافتتاحي في حساب الأصول الثابتة."
+
+msgid ""
+"# All about sales invoice\n"
+"\n"
+"A Sales Invoice is a bill that you send to your Customers against which the Customer "
+"makes the payment. Sales Invoice is an accounting transaction. On submission of Sales"
+" Invoice, the system updates the receivable and books income against a Customer "
+"Account."
+msgstr ""
+"# كل شيء عن فاتورة المبيعات\n"
+"\n"
+"فاتورة المبيعات هي الفاتورة التي ترسلها إلى زبائنك ويدفع الزبون بموجبها. وفاتورة "
+"المبيعات معاملة محاسبية؛ فعند ترحيلها يحدّث النظام الذمم المدينة ويسجّل الإيراد على "
+"حساب الزبون."
+
+msgid ""
+"# All about sales invoice\n"
+"\n"
+"A Sales Invoice is a bill that you send to your Customers against which the Customer "
+"makes the payment. Sales Invoice is an accounting transaction. On submission of Sales"
+" Invoice, the system updates the receivable and books income against a Customer "
+"Account.\n"
+"\n"
+"Here's the flow of how a sales invoice is generally created\n"
+"\n"
+"\n"
+"![Sales Flow](https://docs.erpnext.com/docs/assets/img/accounts/so-flow.png)"
+msgstr ""
+"# كل شيء عن فاتورة المبيعات\n"
+"\n"
+"فاتورة المبيعات هي الفاتورة التي ترسلها إلى زبائنك ويدفع الزبون بموجبها. وفاتورة "
+"المبيعات معاملة محاسبية؛ فعند ترحيلها يحدّث النظام الذمم المدينة ويسجّل الإيراد على "
+"حساب الزبون.\n"
+"\n"
+"إليك المسار الذي تُنشأ به فاتورة المبيعات عادةً\n"
+"\n"
+"\n"
+"![Sales Flow](https://docs.erpnext.com/docs/assets/img/accounts/so-flow.png)"
+
+msgid ""
+"# Asset Category\n"
+"\n"
+"An Asset Category classifies different assets of a Company.\n"
+"\n"
+"You can create an Asset Category based on the type of assets. For example, all your "
+"desktops and laptops can be part of an Asset Category named \"Electronic "
+"Equipments\". Create a separate category for furniture. Also, you can update default "
+"properties for each category, like:\n"
+" - Depreciation type and duration\n"
+" - Fixed asset account\n"
+" - Depreciation account\n"
+msgstr ""
+"# فئة الأصول\n"
+"\n"
+"تصنّف فئة الأصول الأصول المختلفة للشركة.\n"
+"\n"
+"يمكنك إنشاء فئة أصول حسب نوع الأصول. فمثلًا، يمكن أن تكون كل أجهزة الحاسوب المكتبية "
+"والمحمولة ضمن فئة أصول باسم \"معدات إلكترونية\"، وأن تُنشئ فئة منفصلة للأثاث. ويمكنك "
+"أيضًا تحديث الخصائص الافتراضية لكل فئة، مثل:\n"
+" - نوع الإهلاك ومدته\n"
+" - حساب الأصول الثابتة\n"
+" - حساب الإهلاك\n"
+
+msgid ""
+"# Asset Item\n"
+"\n"
+"Asset items are created based on Asset Category. You can create one or multiple items"
+" against once Asset Category. The sales and purchase transaction for Asset is done "
+"via Asset Item. "
+msgstr ""
+"# صنف الأصل\n"
+"\n"
+"تُنشأ أصناف الأصول بناءً على فئة الأصول. ويمكنك إنشاء صنف واحد أو أكثر لفئة الأصول "
+"الواحدة. وتتم معاملات بيع الأصل وشرائه عبر صنف الأصل. "
+
+msgid ""
+"# Buying Settings\n"
+"\n"
+"\n"
+"Buying module’s features are highly configurable as per your business needs. Buying "
+"Settings is the place where you can set your preferences for:\n"
+"\n"
+"- Supplier naming and default values\n"
+"- Billing and shipping preference in buying transactions\n"
+"\n"
+"\n"
+msgstr ""
+"# إعدادات الشراء\n"
+"\n"
+"\n"
+"يمكن ضبط ميزات وحدة الشراء إلى حد كبير حسب احتياجات عملك. وإعدادات الشراء هي المكان "
+"الذي تحدد فيه تفضيلاتك بشأن:\n"
+"\n"
+"- تسمية الموردين والقيم الافتراضية\n"
+"- تفضيلات الفوترة والشحن في معاملات الشراء\n"
+"\n"
+"\n"
+
+msgid ""
+"# CRM Settings\n"
+"\n"
+"CRM module’s features are configurable as per your business needs. CRM Settings is "
+"the place where you can set your preferences for:\n"
+"- Campaign\n"
+"- Lead\n"
+"- Opportunity\n"
+"- Quotation"
+msgstr ""
+"# إعدادات إدارة علاقات الزبائن\n"
+"\n"
+"يمكن ضبط ميزات وحدة إدارة علاقات الزبائن حسب احتياجات عملك. وإعدادات إدارة علاقات "
+"الزبائن هي المكان الذي تحدد فيه تفضيلاتك بشأن:\n"
+"- الحملة\n"
+"- الزبون المحتمل\n"
+"- فرصة البيع\n"
+"- عرض السعر"
+
+msgid ""
+"# Chart Of Accounts\n"
+"\n"
+"ERPNext sets up a simple chart of accounts for each Company you create, but you can "
+"modify it according to business and legal requirements."
+msgstr ""
+"# دليل الحسابات\n"
+"\n"
+"ينشئ ERPNext دليل حسابات بسيطًا لكل شركة تنشئها، لكن يمكنك تعديله حسب متطلبات عملك "
+"والمتطلبات القانونية."
+
+msgid ""
+"# Check Stock Reports\n"
+"Based on the various stock transactions, you can get a host of one-click Stock "
+"Reports in ERPNext like Stock Ledger, Stock Balance, Projected Quantity, and Ageing "
+"analysis."
+msgstr ""
+"# الاطلاع على تقارير المخزون\n"
+"بناءً على معاملات المخزون المختلفة، يمكنك الحصول في ERPNext على مجموعة من تقارير "
+"المخزون بنقرة واحدة، مثل دفتر أستاذ المخزون، ورصيد المخزون، والكمية المتوقعة، وتحليل "
+"التقادم."
+
+msgid ""
+"# Cost Centers for Budgeting and Analysis\n"
+"\n"
+"While your Books of Accounts are framed to fulfill statutory requirements, you can "
+"set up Cost Center and Accounting Dimensions to address your companies reporting and "
+"budgeting requirements.\n"
+"\n"
+"Click here to learn more about how  <b>[Cost "
+"Center](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/cost-center)</b> "
+"and <b> [Dimensions](https://docs.erpnext.com/docs/v13/user/manual/en/accounts"
+"/accounting-dimensions)</b> allow you to get advanced financial analytics reports "
+"from ERPNext."
+msgstr ""
+"# مراكز التكلفة للميزانية والتحليل\n"
+"\n"
+"بينما تُعَدّ دفاتر حساباتك لتلبية المتطلبات القانونية، يمكنك إعداد مراكز التكلفة "
+"والأبعاد المحاسبية لتلبية متطلبات شركتك في التقارير والميزانية.\n"
+"\n"
+"انقر هنا لمعرفة كيف تتيح لك <b>[مراكز "
+"التكلفة](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/cost-center)</b> "
+"و<b> [الأبعاد](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-"
+"dimensions)</b> الحصول على تقارير تحليلات مالية متقدمة من ERPNext."
+
+msgid ""
+"# Create Items for Bill of Materials\n"
+"\n"
+"One of the prerequisites of a BOM is the creation of raw materials, sub-assembly, and"
+" finished items. Once these items are created, you will be able to proceed to the "
+"Bill of Materials master, which is composed of items and routing.\n"
+msgstr ""
+"# إنشاء أصناف لقائمة المواد\n"
+"\n"
+"من متطلبات قائمة المواد المسبقة إنشاء المواد الخام والتجميعات الفرعية والأصناف "
+"النهائية. وبعد إنشاء هذه الأصناف، يمكنك الانتقال إلى سجل قائمة المواد الذي يتكون من "
+"الأصناف والتوجيه.\n"
+
+msgid ""
+"# Create Operations\n"
+"\n"
+"An Operation refers to any manufacturing operation performed on the raw materials to "
+"process it further in the manufacturing path. As an example, if you are into garments"
+" manufacturing, you will create Operations like fabric cutting, stitching, and "
+"washing as some of the operations."
+msgstr ""
+"# إنشاء العمليات\n"
+"\n"
+"العملية هي أي عملية تصنيع تُجرى على المواد الخام لمعالجتها أكثر في مسار التصنيع. "
+"فمثلًا، إذا كنت تعمل في صناعة الملابس، فستنشئ عمليات مثل قص القماش والخياطة والغسيل."
+
+msgid ""
+"# Create Workstations\n"
+"\n"
+"A Workstation stores information regarding the place where the workstation operations"
+" are performed. As an example, if you have ten sewing machines doing stitching jobs, "
+"each machine will be added as a workstation."
+msgstr ""
+"# إنشاء محطات العمل\n"
+"\n"
+"تحفظ محطة العمل معلومات عن المكان الذي تُنفَّذ فيه عمليات محطة العمل. فمثلًا، إذا "
+"كانت لديك عشر ماكينات خياطة تؤدي أعمال الخياطة، فستُضاف كل ماكينة كمحطة عمل."
+
+msgid ""
+"# Create a Bill of Materials\n"
+"\n"
+"A Bill of Materials (BOM) is a list of items and sub-assemblies with quantities "
+"required to manufacture an Item.\n"
+"\n"
+"BOM also provides cost estimation for the production of the item. It takes raw-"
+"materials cost based on valuation and operations to cost based on routing, which "
+"gives total costing for a BOM."
+msgstr ""
+"# إنشاء قائمة مواد\n"
+"\n"
+"قائمة المواد (BOM) هي قائمة بالأصناف والتجميعات الفرعية مع الكميات المطلوبة لتصنيع "
+"صنف.\n"
+"\n"
+"وتوفر قائمة المواد أيضًا تقديرًا لتكلفة إنتاج الصنف؛ إذ تحسب تكلفة المواد الخام بناءً"
+" على التقييم، وتكلفة العمليات بناءً على التوجيه، فتعطي التكلفة الإجمالية لقائمة "
+"المواد."
+
+msgid ""
+"# Create a Customer\n"
+"\n"
+"The Customer master is at the heart of your sales transactions. Customers are linked "
+"in Quotations, Sales Orders, Invoices, and Payments. Customers can be either numbered"
+" or identified by name (you would typically do this based on the number of customers "
+"you have).\n"
+"\n"
+"Through Customer’s master, you can effectively track essentials like:\n"
+" - Customer’s multiple address and contacts\n"
+" - Account Receivables\n"
+" - Credit Limit and Credit Period\n"
+msgstr ""
+"# إنشاء زبون\n"
+"\n"
+"سجل الزبون هو محور معاملات المبيعات. ويُربط الزبائن في عروض الأسعار وأوامر البيع "
+"والفواتير والمدفوعات. ويمكن ترقيم الزبائن أو تمييزهم بالاسم (وعادةً يتحدد ذلك حسب عدد"
+" زبائنك).\n"
+"\n"
+"ومن خلال سجل الزبون، يمكنك تتبع الأساسيات بفعالية، مثل:\n"
+" - عناوين الزبون وجهات الاتصال المتعددة\n"
+" - الذمم المدينة\n"
+" - الحد الائتماني وفترة الائتمان\n"
+
+msgid ""
+"# Create a Letter Head\n"
+"\n"
+"A Letter Head contains your organization's name, logo, address, etc which appears at "
+"the header and footer portion in documents. You can learn more about Setting up "
+"Letter Head in ERPNext here.\n"
+msgstr ""
+"# إنشاء ترويسة\n"
+"\n"
+"تحتوي الترويسة على اسم مؤسستك وشعارها وعنوانها وغيرها، وتظهر في رأس المستندات "
+"وتذييلها. يمكنك معرفة المزيد عن إعداد الترويسة في ERPNext هنا.\n"
+
+msgid ""
+"# Create a Quotation\n"
+"\n"
+"Let’s get started with business transactions by creating your first Quotation. You "
+"can create a Quotation for an existing customer or a prospect. It will be an approved"
+" document, with items you sell and the proposed price + taxes applied. After "
+"completing the instructions, you will get a Quotation in a ready to share print "
+"format."
+msgstr ""
+"# إنشاء عرض سعر\n"
+"\n"
+"لنبدأ بالمعاملات التجارية بإنشاء أول عرض سعر لك. يمكنك إنشاء عرض سعر لزبون حالي أو "
+"لزبون محتمل. وسيكون مستندًا معتمدًا يتضمن الأصناف التي تبيعها والسعر المقترح مع "
+"الضرائب المطبقة. وبعد إكمال الإرشادات، ستحصل على عرض سعر بتنسيق طباعة جاهز للمشاركة."
+
+msgid ""
+"# Create a Supplier\n"
+"\n"
+"Also known as Vendor, is a master at the center of your purchase transactions. "
+"Suppliers are linked in Request for Quotation, Purchase Orders, Receipts, and "
+"Payments. Suppliers can be either numbered or identified by name.\n"
+"\n"
+"Through Supplier’s master, you can effectively track essentials like:\n"
+" - Supplier’s multiple address and contacts\n"
+" - Account Receivables\n"
+" - Credit Limit and Credit Period\n"
+msgstr ""
+"# إنشاء مورد\n"
+"\n"
+"المورد، ويُعرف أيضًا بالبائع، سجل رئيسي في قلب معاملات الشراء. ويُربط الموردون في "
+"طلبات عروض الأسعار وأوامر الشراء وإشعارات الاستلام والمدفوعات. ويمكن ترقيم الموردين "
+"أو تمييزهم بالاسم.\n"
+"\n"
+"ومن خلال سجل المورد، يمكنك تتبع الأساسيات بفعالية، مثل:\n"
+" - عناوين المورد وجهات الاتصال المتعددة\n"
+" - الذمم الدائنة\n"
+" - الحد الائتماني وفترة الائتمان\n"
+
+msgid ""
+"# Create a Supplier\n"
+"In this step we will create a **Supplier**. If you have already created a "
+"**Supplier** you can skip this step."
+msgstr ""
+"# إنشاء مورد\n"
+"في هذه الخطوة سننشئ **موردًا**. إذا كنت قد أنشأت **موردًا** بالفعل فيمكنك تخطي هذه "
+"الخطوة."
+
+msgid ""
+"# Create a Work Order\n"
+"\n"
+"A Work Order or a Job order is given to the manufacturing shop floor by the "
+"Production Manager to initiate the manufacturing of a certain quantity of an item. "
+"Work Order carriers details of production Item, its BOM, quantities to be "
+"manufactured, and operations.\n"
+"\n"
+"Through Work Order, you can track various production status like:\n"
+"\n"
+"- Issue of raw-material to shop material\n"
+"- Progress on each Workstation via Job Card\n"
+"- Manufactured Quantity against Work Order\n"
+msgstr ""
+"# إنشاء أمر عمل\n"
+"\n"
+"أمر العمل، أو أمر التشغيل، يصدره مدير الإنتاج إلى أرضية المصنع لبدء تصنيع كمية معينة "
+"من صنف. ويحمل أمر العمل تفاصيل صنف الإنتاج، وقائمة مواده، والكميات المطلوب تصنيعها، "
+"والعمليات.\n"
+"\n"
+"ومن خلال أمر العمل، يمكنك تتبع حالات الإنتاج المختلفة، مثل:\n"
+"\n"
+"- صرف المواد الخام إلى أرضية المصنع\n"
+"- التقدم في كل محطة عمل عبر بطاقة العمل\n"
+"- الكمية المصنّعة مقابل أمر العمل\n"
+
+msgid ""
+"# Create an Item\n"
+"\n"
+"Item is a product or a service offered by your company, or something you buy as a "
+"part of your supplies or raw materials.\n"
+"\n"
+"Items are integral to everything you do in ERPNext - from billing, purchasing to "
+"managing inventory. Everything you buy or sell, whether it is a physical product or a"
+" service is an Item. Items can be stock, non-stock, variants, serialized, batched, "
+"assets, etc.\n"
+msgstr ""
+"# إنشاء صنف\n"
+"\n"
+"الصنف منتج أو خدمة تقدمها شركتك، أو شيء تشتريه ضمن إمداداتك أو موادك الخام.\n"
+"\n"
+"الأصناف أساسية في كل ما تفعله في ERPNext، من الفوترة والشراء إلى إدارة المخزون. فكل "
+"ما تشتريه أو تبيعه، سواء كان منتجًا ماديًا أو خدمة، هو صنف. ويمكن أن تكون الأصناف "
+"مخزنية أو غير مخزنية، أو متغيرات، أو ذات أرقام تسلسلية، أو بدفعات، أو أصولًا، وغير "
+"ذلك.\n"
+
+msgid ""
+"# Create an Item\n"
+"The Stock module deals with the movement of items.\n"
+"\n"
+"In this step we will create an  "
+"[**Item**](https://docs.erpnext.com/docs/user/manual/en/stock/item)."
+msgstr ""
+"# إنشاء صنف\n"
+"تتعامل وحدة المخزون مع حركة الأصناف.\n"
+"\n"
+"في هذه الخطوة سننشئ "
+"[**صنفًا**](https://docs.erpnext.com/docs/user/manual/en/stock/item)."
+
+msgid ""
+"# Create first Purchase Order\n"
+"\n"
+"Purchase Order is at the heart of your buying transactions. In ERPNext, Purchase "
+"Order can can be created against a Purchase Material Request (indent) and Supplier "
+"Quotation as well.  Purchase Orders is also linked to Purchase Receipt and Purchase "
+"Invoices, allowing you to keep a birds-eye view on your purchase deals.\n"
+"\n"
+msgstr ""
+"# إنشاء أول أمر شراء\n"
+"\n"
+"أمر الشراء هو محور معاملات الشراء. وفي ERPNext، يمكن إنشاء أمر الشراء مقابل طلب مواد "
+"للشراء وعرض سعر مورد أيضًا. كما يرتبط أمر الشراء بإشعار استلام المشتريات وفواتير "
+"الشراء، مما يمنحك نظرة شاملة على صفقات الشراء.\n"
+"\n"
+
+msgid ""
+"# Create your first Purchase Invoice\n"
+"\n"
+"A Purchase Invoice is a bill received from a Supplier for a product(s) or service(s) "
+"delivery to your company. You can track payables through Purchase Invoice and process"
+" Payment Entries against it.\n"
+"\n"
+"Purchase Invoices can also be created against a Purchase Order or Purchase Receipt."
+msgstr ""
+"# إنشاء أول فاتورة شراء\n"
+"\n"
+"فاتورة الشراء هي فاتورة يرسلها المورد مقابل منتجات أو خدمات سلّمها إلى شركتك. يمكنك "
+"تتبع الذمم الدائنة عبر فاتورة الشراء وإنشاء قيود الدفع مقابلها.\n"
+"\n"
+"ويمكن أيضًا إنشاء فواتير الشراء مقابل أمر شراء أو إشعار استلام مشتريات."
+
+msgid ""
+"# Financial Statements\n"
+"\n"
+"In ERPNext, you can get crucial financial reports like [Balance Sheet] and [Profit "
+"and Loss] statements with a click of a button. You can run in the report for a "
+"different period and plot analytics charts premised on statement data. For more "
+"reports, check sections like Financial Statements, General Ledger, and Profitability "
+"reports.\n"
+"\n"
+"<b>[Check Accounting "
+"reports](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-"
+"reports)</b>"
+msgstr ""
+"# القوائم المالية\n"
+"\n"
+"في ERPNext، يمكنك الحصول على تقارير مالية أساسية مثل [قائمة المركز المالي] و[قائمة "
+"الأرباح والخسائر] بنقرة زر. ويمكنك تشغيل التقرير لفترات مختلفة ورسم مخططات تحليلية "
+"مبنية على بيانات القوائم. ولمزيد من التقارير، راجع أقسامًا مثل القوائم المالية ودفتر "
+"الأستاذ العام وتقارير الربحية.\n"
+"\n"
+"<b>[الاطلاع على التقارير "
+"المحاسبية](https://docs.erpnext.com/docs/v13/user/manual/en/accounts/accounting-"
+"reports)</b>"
+
+msgid ""
+"# Fixed Asset Accounts\n"
+"\n"
+"With the company, a host of fixed asset accounts are pre-configured. To ensure your "
+"asset transactions are leading to correct accounting entries, you can review and set "
+"up following asset accounts as per your business  requirements.\n"
+" - Fixed asset accounts (Asset account)\n"
+" - Accumulated depreciation\n"
+" - Capital Work in progress (CWIP) account\n"
+" - Asset Depreciation account (Expense account)"
+msgstr ""
+"# حسابات الأصول الثابتة\n"
+"\n"
+"مع إنشاء الشركة، تُضبط مسبقًا مجموعة من حسابات الأصول الثابتة. ولضمان أن تؤدي معاملات"
+" الأصول إلى قيود محاسبية صحيحة، يمكنك مراجعة حسابات الأصول التالية وإعدادها حسب "
+"متطلبات عملك.\n"
+" - حسابات الأصول الثابتة (حساب أصل)\n"
+" - الإهلاك المتراكم\n"
+" - حساب الأعمال الرأسمالية تحت التنفيذ (CWIP)\n"
+" - حساب إهلاك الأصول (حساب مصروف)"
+
+msgid ""
+"# How Production Planning Works\n"
+"\n"
+"Production Plan helps in production and material planning for the Items planned for "
+"manufacturing. These production items can be committed via Sales Order (to Customers)"
+" or Material Requests (internally).\n"
+msgstr ""
+"# كيف يعمل تخطيط الإنتاج\n"
+"\n"
+"تساعد خطة الإنتاج في تخطيط الإنتاج والمواد للأصناف المخطط تصنيعها. ويمكن الالتزام "
+"بأصناف الإنتاج هذه عبر أمر بيع (للزبائن) أو طلبات مواد (داخليًا).\n"
+
+msgid ""
+"# Import Data from Spreadsheet\n"
+"\n"
+"In ERPNext, you can easily migrate your historical data using spreadsheets. You can "
+"use it for migrating not just masters (like Customer, Supplier, Items), but also for "
+"transactions like (outstanding invoices, opening stock and accounting entries, etc)."
+msgstr ""
+"# استيراد البيانات من جدول بيانات\n"
+"\n"
+"في ERPNext، يمكنك نقل بياناتك التاريخية بسهولة باستخدام جداول البيانات. ولا يقتصر ذلك"
+" على البيانات الرئيسية (مثل الزبون والمورد والأصناف)، بل يشمل المعاملات أيضًا (مثل "
+"الفواتير المستحقة، والمخزون الافتتاحي، والقيود المحاسبية، وغيرها)."
+
+msgid ""
+"# Introduction to Stock Entry\n"
+"This video will give a quick introduction to [**Stock "
+"Entry**](https://docs.erpnext.com/docs/user/manual/en/stock/stock-entry)."
+msgstr ""
+"# مقدمة إلى قيد المخزون\n"
+"يقدم هذا الفيديو مقدمة سريعة إلى [**قيد "
+"المخزون**](https://docs.erpnext.com/docs/user/manual/en/stock/stock-entry)."
+
+msgid ""
+"# Manage Stock Movements\n"
+"Stock entry allows you to register the movement of stock for various purposes like "
+"transfer, received, issues, repacked, etc. To address issues related to theft and "
+"pilferages,  you can always ensure that the movement of goods happens against a "
+"document reference Stock Entry in ERPNext.\n"
+"\n"
+"Let’s get a quick walk-through on the various scenarios covered in Stock Entry by "
+"watching [*this video*](https://www.youtube.com/watch?v=Njt107hlY3I)."
+msgstr ""
+"# إدارة حركات المخزون\n"
+"يتيح لك قيد المخزون تسجيل حركة المخزون لأغراض مختلفة مثل النقل والاستلام والصرف "
+"وإعادة التعبئة وغيرها. ولمعالجة مشكلات السرقة والاختلاس، يمكنك دائمًا ضمان أن تتم "
+"حركة البضائع مقابل مستند مرجعي هو قيد المخزون في ERPNext.\n"
+"\n"
+"لنأخذ جولة سريعة على السيناريوهات المختلفة التي يغطيها قيد المخزون بمشاهدة [*هذا "
+"الفيديو*](https://www.youtube.com/watch?v=Njt107hlY3I)."
+
+msgid ""
+"# Navigation in ERPNext\n"
+"\n"
+"Ease of navigating and browsing around the ERPNext is one of our core strengths. In "
+"the following video, you will learn how to reach a specific feature in ERPNext via "
+"module page or AwesomeBar."
+msgstr ""
+"# التنقل في ERPNext\n"
+"\n"
+"سهولة التنقل والتصفح في ERPNext من أهم نقاط قوتنا. ستتعلم في الفيديو التالي كيف تصل "
+"إلى ميزة معينة في ERPNext عبر صفحة الوحدة أو شريط البحث (AwesomeBar)."
+
+msgid ""
+"# Purchase an Asset\n"
+"\n"
+"Assets purchases process if done following the standard Purchase cycle. If capital "
+"work in progress is enabled in Asset Category, Asset will be created as soon as "
+"Purchase Receipt is created for it. You can quickly create a Purchase Receipt for "
+"Asset and see its impact on books of accounts."
+msgstr ""
+"# شراء أصل\n"
+"\n"
+"تتم عملية شراء الأصول باتباع دورة الشراء القياسية. وإذا كانت الأعمال الرأسمالية تحت "
+"التنفيذ مفعّلة في فئة الأصول، فسيُنشأ الأصل بمجرد إنشاء إشعار استلام المشتريات له. "
+"يمكنك إنشاء إشعار استلام مشتريات لأصل بسرعة ورؤية أثره في دفاتر الحسابات."
+
+msgid ""
+"# Review Manufacturing Settings\n"
+"\n"
+"In ERPNext, the Manufacturing module’s features are configurable as per your business"
+" needs. Manufacturing Settings is the place where you can set your preferences for:\n"
+"\n"
+"- Capacity planning for allocating jobs to workstations\n"
+"- Raw-material consumption based on BOM or actual\n"
+"- Default values and over-production allowance\n"
+msgstr ""
+"# مراجعة إعدادات التصنيع\n"
+"\n"
+"في ERPNext، يمكن ضبط ميزات وحدة التصنيع حسب احتياجات عملك. وإعدادات التصنيع هي المكان"
+" الذي تحدد فيه تفضيلاتك بشأن:\n"
+"\n"
+"- تخطيط الطاقة الإنتاجية لتوزيع الأعمال على محطات العمل\n"
+"- استهلاك المواد الخام بناءً على قائمة المواد أو الفعلي\n"
+"- القيم الافتراضية وسماحية الإنتاج الزائد\n"
+
+msgid ""
+"# Review Stock Settings\n"
+"\n"
+"In ERPNext, the Stock module’s features are configurable as per your business needs. "
+"Stock Settings is the place where you can set your preferences for:\n"
+"- Default values for Item and Pricing\n"
+"- Default valuation method for inventory valuation\n"
+"- Set preference for serialization and batching of item\n"
+"- Set tolerance for over-receipt and delivery of items"
+msgstr ""
+"# مراجعة إعدادات المخزون\n"
+"\n"
+"في ERPNext، يمكن ضبط ميزات وحدة المخزون حسب احتياجات عملك. وإعدادات المخزون هي المكان"
+" الذي تحدد فيه تفضيلاتك بشأن:\n"
+"- القيم الافتراضية للصنف والتسعير\n"
+"- طريقة التقييم الافتراضية لتقييم المخزون\n"
+"- تفضيلات الترقيم التسلسلي والدفعات للأصناف\n"
+"- سماحية الاستلام والتسليم الزائد للأصناف"
+
+msgid ""
+"# Sales Order\n"
+"\n"
+"A Sales Order is a confirmation of an order from your customer. It is also referred "
+"to as Proforma Invoice.\n"
+"\n"
+"Sales Order at the heart of your sales and purchase transactions. Sales Orders are "
+"linked in Delivery Note, Sales Invoices, Material Request, and Maintenance "
+"transactions. Through Sales Order, you can track fulfillment of the overall deal "
+"towards the customer."
+msgstr ""
+"# أمر البيع\n"
+"\n"
+"أمر البيع هو تأكيد لطلب من زبونك، ويُسمى أيضًا الفاتورة المبدئية.\n"
+"\n"
+"أمر البيع محور معاملات البيع والشراء. وتُربط أوامر البيع في إشعار التسليم وفواتير "
+"المبيعات وطلب المواد ومعاملات الصيانة. ومن خلال أمر البيع، يمكنك تتبع تنفيذ الصفقة "
+"كاملة مع الزبون."
+
+msgid ""
+"# Selling Settings\n"
+"\n"
+"CRM and Selling module’s features are configurable as per your business needs. "
+"Selling Settings is the place where you can set your preferences for:\n"
+" - Customer naming and default values\n"
+" - Billing and shipping preference in sales transactions\n"
+msgstr ""
+"# إعدادات البيع\n"
+"\n"
+"يمكن ضبط ميزات وحدتي إدارة علاقات الزبائن والبيع حسب احتياجات عملك. وإعدادات البيع هي"
+" المكان الذي تحدد فيه تفضيلاتك بشأن:\n"
+" - تسمية الزبائن والقيم الافتراضية\n"
+" - تفضيلات الفوترة والشحن في معاملات البيع\n"
+
+msgid ""
+"# Set Up a Company\n"
+"\n"
+"A company is a legal entity for which you will set up your books of account and "
+"create accounting transactions. In ERPNext, you can create multiple companies, and "
+"establish relationships (group/subsidiary) among them.\n"
+"\n"
+"Within the company master, you can capture various default accounts for that Company "
+"and set crucial settings related to the accounting methodology followed for a "
+"company.\n"
+msgstr ""
+"# إعداد شركة\n"
+"\n"
+"الشركة كيان قانوني تُعِدّ له دفاتر حساباتك وتنشئ له المعاملات المحاسبية. ويمكنك في "
+"ERPNext إنشاء عدة شركات وإقامة علاقات بينها (مجموعة/شركة تابعة).\n"
+"\n"
+"وفي سجل الشركة، يمكنك تحديد الحسابات الافتراضية المختلفة لتلك الشركة وضبط الإعدادات "
+"الأساسية المتعلقة بالمنهجية المحاسبية التي تتبعها.\n"
+
+msgid ""
+"# Setting up Taxes\n"
+"\n"
+"ERPNext lets you configure your taxes so that they are automatically applied in your "
+"buying and selling transactions. You can configure them globally or even on Items. "
+"ERPNext taxes are pre-configured for most regions."
+msgstr ""
+"# إعداد الضرائب\n"
+"\n"
+"يتيح لك ERPNext ضبط ضرائبك بحيث تُطبَّق تلقائيًا في معاملات الشراء والبيع. ويمكنك "
+"ضبطها على مستوى عام أو حتى على الأصناف. والضرائب في ERPNext مضبوطة مسبقًا لمعظم "
+"المناطق."
+
+msgid ""
+"# Setup Routing\n"
+"\n"
+"A Routing stores all Operations along with the description, hourly rate, operation "
+"time, batch size, etc. Click below to learn how the Routing template can be created, "
+"for quick selection in the BOM."
+msgstr ""
+"# إعداد التوجيه\n"
+"\n"
+"يحفظ التوجيه كل العمليات مع الوصف وسعر الساعة ووقت العملية وحجم الدفعة وغيرها. انقر "
+"أدناه لتعرف كيف يُنشأ قالب التوجيه لاختياره بسرعة في قائمة المواد."
+
+msgid ""
+"# Setup a Warehouse\n"
+"The warehouse can be your location/godown/store where you maintain the item's "
+"inventory, and receive/deliver them to various parties.\n"
+"\n"
+"In ERPNext, you can maintain a Warehouse in the tree structure, so that location and "
+"sub-location of an item can be tracked. Also, you can link a Warehouse to a specific "
+"Accounting ledger, where the real-time stock value of that warehouse’s item will be "
+"reflected."
+msgstr ""
+"# إعداد مستودع\n"
+"المستودع هو موقعك أو مخزنك الذي تحفظ فيه مخزون الأصناف، وتستلمها منه أو تسلّمها إلى "
+"أطراف مختلفة.\n"
+"\n"
+"في ERPNext، يمكنك تنظيم المستودعات في هيكل شجري لتتبع موقع الصنف وموقعه الفرعي. "
+"ويمكنك أيضًا ربط المستودع بدفتر أستاذ محاسبي محدد تنعكس فيه قيمة مخزون أصناف ذلك "
+"المستودع لحظيًا."
+
+msgid ""
+"# Track Material Request\n"
+"\n"
+"\n"
+"Also known as Purchase Request or an Indent, is a document identifying a requirement "
+"of a set of items (products or services) for various purposes like procurement, "
+"transfer, issue, or manufacturing. Once the Material Request is validated, a purchase"
+" manager can take the next actions for purchasing items like requesting RFQ from a "
+"supplier or directly placing an order with an identified Supplier.\n"
+"\n"
+msgstr ""
+"# تتبع طلب المواد\n"
+"\n"
+"\n"
+"ويُعرف أيضًا بطلب الشراء الداخلي، وهو مستند يحدد الحاجة إلى مجموعة من الأصناف (منتجات"
+" أو خدمات) لأغراض مختلفة مثل الشراء أو النقل أو الصرف أو التصنيع. وبعد التحقق من طلب "
+"المواد، يمكن لمدير المشتريات اتخاذ الإجراءات التالية لشراء الأصناف، مثل طلب عرض سعر "
+"من مورد أو إصدار أمر مباشرة لمورد محدد.\n"
+"\n"
+
+msgid ""
+"# Update Stock Opening Balance\n"
+"It’s an entry to update the stock balance of an item, in a warehouse, on a date and "
+"time you are going live on ERPNext.\n"
+"\n"
+"Once opening stocks are updated, you can create transactions like manufacturing and "
+"stock deliveries, where this opening stock will be consumed."
+msgstr ""
+"# تحديث الرصيد الافتتاحي للمخزون\n"
+"هو قيد لتحديث رصيد مخزون صنف في مستودع، بتاريخ ووقت بدء تشغيلك الفعلي على ERPNext.\n"
+"\n"
+"وبعد تحديث المخزون الافتتاحي، يمكنك إنشاء معاملات مثل التصنيع والتسليم، حيث سيُستهلك "
+"هذا المخزون الافتتاحي."
+
+msgid ""
+"# Updating Opening Balances\n"
+"\n"
+"Once you close the financial statement in previous accounting software, you can "
+"update the same as opening in your ERPNext's Balance Sheet accounts. This will allow "
+"you to get complete financial statements from ERPNext in the coming years, and "
+"discontinue the parallel accounting system right away."
+msgstr ""
+"# تحديث الأرصدة الافتتاحية\n"
+"\n"
+"بعد إقفال القوائم المالية في برنامج المحاسبة السابق، يمكنك إدخالها كأرصدة افتتاحية في"
+" حسابات قائمة المركز المالي في ERPNext. وسيتيح لك ذلك الحصول على قوائم مالية كاملة من"
+" ERPNext في السنوات القادمة، والتوقف فورًا عن النظام المحاسبي الموازي."
+
+msgid ""
+"# View Warehouse\n"
+"In ERPNext the term 'warehouse' can be thought of as a storage location.\n"
+"\n"
+"Warehouses are arranged in ERPNext in a tree like structure, where multiple sub-"
+"warehouses can be grouped under a single warehouse.\n"
+"\n"
+"In this step we will view the [**Warehouse "
+"Tree**](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse#21-tree-view) to"
+" view the "
+"[**Warehouses**](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse) that "
+"are set by default."
+msgstr ""
+"# عرض المستودعات\n"
+"في ERPNext، يمكن اعتبار مصطلح 'المستودع' موقعًا للتخزين.\n"
+"\n"
+"تُنظَّم المستودعات في ERPNext في هيكل شجري، حيث يمكن تجميع عدة مستودعات فرعية تحت "
+"مستودع واحد.\n"
+"\n"
+"في هذه الخطوة سنعرض [**شجرة "
+"المستودعات**](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse#21-tree-"
+"view) لعرض "
+"[**المستودعات**](https://docs.erpnext.com/docs/user/manual/en/stock/warehouse) "
+"المُعدّة افتراضيًا."
+
+msgid ""
+"## Products and Services\n"
+"\n"
+"Depending on the nature of your business, you might be selling products or services "
+"to your clients or even both. \n"
+"ERPNext is optimized for itemized management of your sales and purchase.\n"
+"\n"
+"The **Item Master**  is where you can add all your sales items. If you are in "
+"services, you can create an Item for each service that you offer. If you run a "
+"manufacturing business, the same master is used for keeping a record of raw "
+"materials, sub-assemblies etc.\n"
+"\n"
+"Completing the Item Master is very essential for the successful implementation of "
+"ERPNext. We have a brief video introducing the item master for you, you can watch it "
+"in the next step."
+msgstr ""
+"## المنتجات والخدمات\n"
+"\n"
+"حسب طبيعة عملك، قد تبيع لزبائنك منتجات أو خدمات أو كليهما. \n"
+"ERPNext مُحسَّن لإدارة مبيعاتك ومشترياتك على مستوى الأصناف.\n"
+"\n"
+"**سجل الأصناف** هو المكان الذي تضيف فيه كل أصناف البيع. إذا كنت تعمل في الخدمات، "
+"يمكنك إنشاء صنف لكل خدمة تقدمها. وإذا كنت تدير نشاطًا تصنيعيًا، فالسجل نفسه يُستخدم "
+"لحفظ المواد الخام والتجميعات الفرعية وغيرها.\n"
+"\n"
+"إكمال سجل الأصناف ضروري جدًا لنجاح تطبيق ERPNext. لدينا فيديو قصير يعرّفك بسجل "
+"الأصناف، يمكنك مشاهدته في الخطوة التالية."
+
+msgid ""
+"## Who is a Customer?\n"
+"\n"
+"A customer, who is sometimes known as a client, buyer, or purchaser is the one who "
+"receives goods, services, products, or ideas, from a seller for a monetary "
+"consideration.\n"
+"\n"
+"Every customer needs to be assigned a unique id. Customer name itself can be the id "
+"or you can set a naming series for ids to be generated in Selling Settings.\n"
+"\n"
+"Just like the supplier, let's quickly create a customer."
+msgstr ""
+"## من هو الزبون؟\n"
+"\n"
+"الزبون، ويُسمى أحيانًا العميل أو المشتري، هو من يتلقى البضائع أو الخدمات أو المنتجات "
+"أو الأفكار من البائع مقابل عِوض مالي.\n"
+"\n"
+"يجب أن يُخصَّص لكل زبون معرّف فريد. ويمكن أن يكون اسم الزبون نفسه هو المعرّف، أو "
+"يمكنك تحديد سلسلة تسمية لتوليد المعرّفات في إعدادات البيع.\n"
+"\n"
+"وكما فعلنا مع المورد، لننشئ زبونًا بسرعة."
+
+msgid ""
+"## Who is a Supplier?\n"
+"\n"
+"Suppliers are companies or individuals who provide you with products or services. "
+"ERPNext has comprehensive features for purchase cycles. \n"
+"\n"
+"Let's quickly create a supplier with the minimal details required. You need the name "
+"of the supplier, assign the supplier to a group, and select the type of the supplier,"
+" viz. Company or Individual."
+msgstr ""
+"## من هو المورد؟\n"
+"\n"
+"الموردون شركات أو أفراد يزودونك بالمنتجات أو الخدمات. وفي ERPNext ميزات شاملة لدورات "
+"الشراء. \n"
+"\n"
+"لننشئ موردًا بسرعة بأقل التفاصيل المطلوبة. تحتاج إلى اسم المورد، وتعيين مجموعة له، "
+"واختيار نوعه، أي شركة أو فرد."
+
+msgid "<span class=\"h4\"><b>Integrations</b></span>"
+msgstr "<span class=\"h4\"><b>التكاملات</b></span>"
+
+msgid "<span class=\"h4\"><b>Settings</b></span>"
+msgstr "<span class=\"h4\"><b>الإعدادات</b></span>"
+
+msgid ""
+"A Sales Order is a confirmation of an order from your customer. It is also referred "
+"to as Proforma Invoice.\n"
+"\n"
+"Sales Order at the heart of your sales and purchase transactions. Sales Orders are "
+"linked in Delivery Note, Sales Invoices, Material Request, and Maintenance "
+"transactions. Through Sales Order, you can track fulfillment of the overall deal "
+"towards the customer."
+msgstr ""
+"أمر البيع هو تأكيد لطلب من زبونك، ويُسمى أيضًا الفاتورة المبدئية.\n"
+"\n"
+"أمر البيع محور معاملات البيع والشراء. وتُربط أوامر البيع في إشعار التسليم وفواتير "
+"المبيعات وطلب المواد ومعاملات الصيانة. ومن خلال أمر البيع، يمكنك تتبع تنفيذ الصفقة "
+"كاملة مع الزبون."
+
+#, python-brace-format
+msgid "A Transaction Deletion Document: {0} is triggered for {0}"
+msgstr "شُغّل مستند حذف المعاملات: {0} لـ {0}"
+
+msgid "Account Balance (From)"
+msgstr "رصيد الحساب (من)"
+
+msgid "Account Balance (To)"
+msgstr "رصيد الحساب (إلى)"
+
+msgid ""
+"Accounting entries are frozen up to this date. Nobody can create or modify entries "
+"except users with the role specified below"
+msgstr ""
+"القيود المحاسبية مجمّدة حتى هذا التاريخ. لا يمكن لأحد إنشاء القيود أو تعديلها إلا "
+"المستخدمون الذين لديهم الدور المحدد أدناه"
+
+msgid "Accounts Missing Error"
+msgstr "خطأ في الحسابات المفقودة"
+
+#, python-brace-format
+msgid "Accounts cannot be removed, as user doesn't have access to all the accounts of {0}."
+msgstr "لا يمكن إزالة الحسابات، لأن المستخدم لا يملك صلاحية الوصول إلى كل حسابات {0}."
+
+msgid "Accounts, Invoices, Taxation, and more."
+msgstr "الحسابات، والفواتير، والضرائب، والمزيد."
+
+msgid "Add an Existing Asset"
+msgstr "إضافة أصل قائم"
+
+msgid "Add an existing Asset"
+msgstr "إضافة أصل قائم"
+
+msgid "Ageing Report based on "
+msgstr "تقرير التقادم بناءً على "
+
+msgid ""
+"An error occured for certain Items while creating Material Requests based on Re-order"
+" level. Please rectify these issues :"
+msgstr ""
+"حدث خطأ في بعض الأصناف أثناء إنشاء طلبات المواد بناءً على مستوى إعادة الطلب. يرجى "
+"تصحيح هذه المشكلات:"
+
+#, python-brace-format
+msgid ""
+"Another Budget record '{0}' already exists against {1} '{2}' and account '{3}' for "
+"fiscal year {4}"
+msgstr "يوجد بالفعل سجل ميزانية آخر '{0}' مقابل {1} '{2}' والحساب '{3}' للسنة المالية {4}"
+
+msgid "Asset Depreciation Details"
+msgstr "تفاصيل إهلاك الأصل"
+
+#, python-brace-format
+msgid ""
+"Asset Depreciation Schedules created:<br>{0}<br><br>Please check, edit if needed, and"
+" submit the Asset."
+msgstr ""
+"أُنشئت جداول إهلاك الأصل:<br>{0}<br><br>يرجى مراجعتها، وتعديلها عند الحاجة، ثم ترحيل "
+"الأصل."
+
+#, python-brace-format
+msgid "Asset updated after cancellation of Asset Repair {0}"
+msgstr "حُدّث الأصل بعد إلغاء إصلاح الأصل {0}"
+
+#, python-brace-format
+msgid "Asset updated after completion of Asset Repair {0}"
+msgstr "حُدّث الأصل بعد إكمال إصلاح الأصل {0}"
+
+#, python-brace-format
+msgid "Assets not created for {0}. You will have to create asset manually."
+msgstr "لم تُنشأ الأصول لـ {0}. سيتعين عليك إنشاء الأصل يدويًا."
+
+msgid "Assets, Depreciations, Repairs, and more."
+msgstr "الأصول، والإهلاكات، والإصلاحات، والمزيد."
+
+#, python-brace-format
+msgid "Asset{is_plural} {assets_link} created for {item_code}"
+msgstr "أُنشئ الأصل{is_plural} {assets_link} للصنف {item_code}"
+
+msgid "Atleast one asset has to be selected."
+msgstr "يجب اختيار أصل واحد على الأقل."
+
+msgid "Atleast one invoice has to be selected."
+msgstr "يجب اختيار فاتورة واحدة على الأقل."
+
+msgid "Atleast one item should be entered with negative quantity in return document"
+msgstr "يجب إدخال صنف واحد على الأقل بكمية سالبة في مستند المرتجع"
+
+msgid "Atleast one of the Selling or Buying must be selected"
+msgstr "يجب اختيار البيع أو الشراء على الأقل"
+
+msgid "Atleast one warehouse is mandatory"
+msgstr "مستودع واحد على الأقل إلزامي"
+
+msgid "Attach .csv file with two columns, one for the old name and one for the new name"
+msgstr "أرفق ملف .csv بعمودين، أحدهما للاسم القديم والآخر للاسم الجديد"
+
+msgid "Automatically Fetch Payment Terms from Order/Quotation"
+msgstr "جلب شروط الدفع تلقائيًا من الأمر/عرض السعر"
+
+#, python-brace-format
+msgid "BOM Creator Item {0} does not exist"
+msgstr "صنف منشئ قائمة المواد {0} غير موجود"
+
+msgid "BOM UoM"
+msgstr "وحدة قياس قائمة المواد"
+
+msgid "Basis for tax calculation"
+msgstr "أساس حساب الضريبة"
+
+msgid "Billable Hours"
+msgstr "الساعات القابلة للفوترة"
+
+#, python-brace-format
+msgid "Books have been closed till the period ending on {0}."
+msgstr "أُقفلت الدفاتر حتى الفترة المنتهية في {0}."
+
+msgid "Browse Apps"
+msgstr "تصفح التطبيقات"
+
+#, python-brace-format
+msgid "By {0}"
+msgstr "بواسطة {0}"
+
+msgctxt "docstatus,=,2"
+msgid "Cancelled"
+msgstr "ملغى"
+
+#, python-brace-format
+msgid ""
+"Cannot cancel this document as it is linked with submitted asset {0}. Please cancel "
+"it to continue."
+msgstr "لا يمكن إلغاء هذا المستند لأنه مرتبط بالأصل المُرحَّل {0}. يرجى إلغاؤه للمتابعة."
+
+msgid "Cannot create a Delivery Trip from Draft documents."
+msgstr "لا يمكن إنشاء رحلة تسليم من مستندات مسودة."
+
+#, python-brace-format
+msgid ""
+"Cannot enqueue multi docs for one company. {0} is already queued/running for company:"
+" {1}"
+msgstr ""
+"لا يمكن وضع عدة مستندات في قائمة الانتظار لشركة واحدة. {0} موجود بالفعل في قائمة "
+"الانتظار أو قيد التشغيل للشركة: {1}"
+
+#, python-brace-format
+msgid "Cannot produce more Item {0} than Sales Order quantity {1}"
+msgstr "لا يمكن إنتاج كمية من الصنف {0} أكبر من كمية أمر البيع {1}"
+
+msgid "Capital Equipments"
+msgstr "المعدات الرأسمالية"
+
+msgid "Chargeble"
+msgstr "قابل للفوترة"
+
+msgid "Check Stock Ledger"
+msgstr "الاطلاع على دفتر أستاذ المخزون"
+
+msgid "Check Stock Projected Qty"
+msgstr "الاطلاع على الكمية المتوقعة للمخزون"
+
+msgid "Check help to setup Routing"
+msgstr "راجع المساعدة لإعداد التوجيه"
+
+msgid "Check if Asset requires Preventive Maintenance or Calibration"
+msgstr "تحقق مما إذا كان الأصل يحتاج إلى صيانة وقائية أو معايرة"
+
+msgid "Cleared auto-assigned serial numbers and batch numbers for manual picking"
+msgstr "مُسحت الأرقام التسلسلية وأرقام الدفعات المعيّنة تلقائيًا للانتقاء اليدوي"
+
+msgid "Closing Stock Balance"
+msgstr "رصيد المخزون الختامي"
+
+msgid "Communication Channels"
+msgstr "قنوات التواصل"
+
+msgid "Company Description for website homepage"
+msgstr "وصف الشركة للصفحة الرئيسية للموقع"
+
+msgid "Company Tagline for website homepage"
+msgstr "شعار الشركة النصي للصفحة الرئيسية للموقع"
+
+msgid "Configure Account Settings"
+msgstr "ضبط إعدادات الحسابات"
+
+msgid "Configure Buying Settings."
+msgstr "ضبط إعدادات الشراء."
+
+msgid "Cost Centers for Budgeting and Analysis"
+msgstr "مراكز التكلفة للميزانية والتحليل"
+
+#, python-brace-format
+msgid "Could not auto update shifts. Shift with shift factor {0} needed."
+msgstr "تعذّر تحديث الورديات تلقائيًا. يلزم وجود وردية بعامل وردية {0}."
+
+msgid "Could not update stock, invoice contains drop shipping item."
+msgstr "تعذّر تحديث المخزون، فالفاتورة تحتوي على صنف شحن مباشر."
+
+msgid "Create Sample Retention Stock Entry"
+msgstr "إنشاء قيد مخزون لاحتفاظ العينات"
+
+msgid "Create Your First Purchase Invoice "
+msgstr "أنشئ أول فاتورة شراء "
+
+msgid "Create Your First Sales Invoice "
+msgstr "أنشئ أول فاتورة مبيعات "
+
+msgid "Create a Customer"
+msgstr "إنشاء زبون"
+
+msgid "Create a Finished Good"
+msgstr "إنشاء منتج نهائي"
+
+msgid "Create a Fixed Asset Item"
+msgstr "إنشاء صنف أصل ثابت"
+
+msgid "Create a Material Transfer Entry"
+msgstr "إنشاء قيد نقل مواد"
+
+msgid "Create a Product"
+msgstr "إنشاء منتج"
+
+msgid "Create a Quotation"
+msgstr "إنشاء عرض سعر"
+
+msgid "Create a Sales Item"
+msgstr "إنشاء صنف مبيعات"
+
+msgid "Create a Sales Order"
+msgstr "إنشاء أمر بيع"
+
+msgid "Create a Supplier"
+msgstr "إنشاء مورد"
+
+msgid "Create a Warehouse"
+msgstr "إنشاء مستودع"
+
+msgid "Create a new Item"
+msgstr "إنشاء صنف جديد"
+
+msgid "Create an Asset"
+msgstr "إنشاء أصل"
+
+msgid "Create an Asset Category"
+msgstr "إنشاء فئة أصول"
+
+msgid "Create an Asset Item"
+msgstr "إنشاء صنف أصل"
+
+msgid "Create an Item"
+msgstr "إنشاء صنف"
+
+msgid "Create and Send Quotation"
+msgstr "إنشاء عرض سعر وإرساله"
+
+msgid "Create first Purchase Order"
+msgstr "إنشاء أول أمر شراء"
+
+msgid "Create your first Bill of Materials"
+msgstr "أنشئ أول قائمة مواد"
+
+msgid "Create your first Quotation"
+msgstr "أنشئ أول عرض سعر"
+
+msgid "Create your first Sales Order"
+msgstr "أنشئ أول أمر بيع"
+
+msgid "Create your first Work Order"
+msgstr "أنشئ أول أمر عمل"
+
+msgid "Cumulative Transaction Threshold"
+msgstr "حد المعاملات التراكمي"
+
+msgid "Current Time"
+msgstr "الوقت الحالي"
+
+msgid "Customer POS Id"
+msgstr "معرّف نقطة البيع للزبون"
+
+msgid "Customize Homepage Sections"
+msgstr "تخصيص أقسام الصفحة الرئيسية"
+
+msgid "Date: "
+msgstr "التاريخ: "
+
+msgid "Default Work In Progress Warehouse"
+msgstr "مستودع الإنتاج تحت التشغيل الافتراضي"
+
+msgid "Define Asset Category"
+msgstr "تعريف فئة الأصول"
+
+msgid "Delivery Note(s) created for the Pick List"
+msgstr "أُنشئت إشعارات التسليم لقائمة الانتقاء"
+
+msgid "Depreciatied Amount"
+msgstr "المبلغ المُهلَك"
+
+msgid "Disable auto setting Grand Total to default Payment Mode"
+msgstr "تعطيل التعيين التلقائي للمجموع الإجمالي على طريقة الدفع الافتراضية"
+
+msgid "Dont Recompute tax"
+msgstr "عدم إعادة حساب الضريبة"
+
+msgctxt "docstatus,=,0"
+msgid "Draft"
+msgstr "مسودة"
+
+#, python-brace-format
+msgid "Due / Reference Date cannot be after {0}"
+msgstr "لا يمكن أن يكون تاريخ الاستحقاق / المرجع بعد {0}"
+
+msgid "Due Date cannot be before Posting / Supplier Invoice Date"
+msgstr "لا يمكن أن يكون تاريخ الاستحقاق قبل تاريخ الترحيل / تاريخ فاتورة المورد"
+
+msgid "Due Date is mandatory"
+msgstr "تاريخ الاستحقاق إلزامي"
+
+msgid "Duplicate Closing Stock Balance"
+msgstr "رصيد مخزون ختامي مكرر"
+
+msgid "Duplicate customer group found in the cutomer group table"
+msgstr "توجد مجموعة زبائن مكررة في جدول مجموعات الزبائن"
+
+msgid "EAN-12"
+msgstr "EAN-12"
+
+msgid "Edit Qty"
+msgstr "تعديل الكمية"
+
+msgid "Electronic Equipments"
+msgstr "معدات إلكترونية"
+
+msgid "Employee Billing Summary"
+msgstr "ملخص فوترة الموظفين"
+
+msgid "Enter name of campaign if source of enquiry is campaign"
+msgstr "أدخل اسم الحملة إذا كان مصدر الاستفسار حملة"
+
+msgid "Enter the Bank Guarantee Number before submittting."
+msgstr "أدخل رقم الضمان المصرفي قبل الترحيل."
+
+msgid "Enter the name of the Beneficiary before submittting."
+msgstr "أدخل اسم المستفيد قبل الترحيل."
+
+msgid "Enter the name of the bank or lending institution before submittting."
+msgstr "أدخل اسم المصرف أو مؤسسة الإقراض قبل الترحيل."
+
+msgid "Error Occured"
+msgstr "حدث خطأ"
+
+#, python-brace-format
+msgid ""
+"Error: This asset already has {0} depreciation periods booked.\n"
+"\t\t\t\tThe `depreciation start` date must be at least {1} periods after the "
+"`available for use` date.\n"
+"\t\t\t\tPlease correct the dates accordingly."
+msgstr ""
+"خطأ: سُجّلت لهذا الأصل بالفعل {0} فترات إهلاك.\n"
+"\t\t\t\tيجب أن يكون تاريخ `بدء الإهلاك` بعد تاريخ `الإتاحة للاستخدام` بما لا يقل عن "
+"{1} فترات.\n"
+"\t\t\t\tيرجى تصحيح التواريخ وفقًا لذلك."
+
+msgid "Exit Full Screen"
+msgstr "الخروج من ملء الشاشة"
+
+msgid "FG Qty from Transferred Raw Materials"
+msgstr "كمية المنتج النهائي من المواد الخام المنقولة"
+
+msgid "Finished Items"
+msgstr "الأصناف النهائية"
+
+#, python-brace-format
+msgid ""
+"Following item {0} is not marked as {1} item. You can enable them as {1} item from "
+"its Item master"
+msgstr "الصنف التالي {0} غير محدد كصنف {1}. يمكنك تفعيله كصنف {1} من سجل الصنف"
+
+#, python-brace-format
+msgid ""
+"Following items {0} are not marked as {1} item. You can enable them as {1} item from "
+"its Item master"
+msgstr "الأصناف التالية {0} غير محددة كأصناف {1}. يمكنك تفعيلها كأصناف {1} من سجل الصنف"
+
+msgid "For Warehouse is required before Submit"
+msgstr "حقل 'لمستودع' مطلوب قبل الترحيل"
+
+#, python-brace-format
+msgid ""
+"For job card {0}, you can only make the 'Material Transfer for Manufacture' type "
+"stock entry"
+msgstr "لبطاقة العمل {0}، يمكنك فقط إنشاء قيد مخزون من نوع 'نقل المواد للتصنيع'"
+
+#, python-brace-format
+msgid "For operation {0}: Quantity ({1}) can not be greter than pending quantity({2})"
+msgstr "للعملية {0}: لا يمكن أن تكون الكمية ({1}) أكبر من الكمية المعلقة ({2})"
+
+msgid "From Date can not be greater than To Date"
+msgstr "لا يمكن أن يكون تاريخ البداية بعد تاريخ النهاية"
+
+msgid "Full Screen"
+msgstr "ملء الشاشة"
+
+msgid "Furnitures and Fixtures"
+msgstr "الأثاث والتجهيزات"
+
+msgid "Generate Closing Stock Balance"
+msgstr "إنشاء رصيد المخزون الختامي"
+
+msgid "Get Invocies"
+msgstr "جلب الفواتير"
+
+msgid "Get Raw Materials for Purchase"
+msgstr "جلب المواد الخام للشراء"
+
+msgid "Get Raw Materials for Transfer"
+msgstr "جلب المواد الخام للنقل"
+
+#, python-brace-format
+msgid ""
+"Gross Purchase Amount Too Low: {0} cannot be depreciated over {1} cycles with a "
+"frequency of {2} depreciations."
+msgstr "مبلغ الشراء الإجمالي منخفض جدًا: لا يمكن إهلاك {0} على {1} دورات بتكرار {2} إهلاكات."
+
+msgid "Gross Purchase Amount is mandatory"
+msgstr "مبلغ الشراء الإجمالي إلزامي"
+
+msgid "Gross Purchase Amount should be <b>equal</b> to purchase amount of one single Asset."
+msgstr "يجب أن يكون مبلغ الشراء الإجمالي <b>مساويًا</b> لمبلغ شراء أصل واحد."
+
+msgid "Hero Image"
+msgstr "الصورة الرئيسية"
+
+msgid "Hero Section"
+msgstr "القسم الرئيسي"
+
+msgid "Hero Section Based On"
+msgstr "القسم الرئيسي مبني على"
+
+msgid "Homepage"
+msgstr "الصفحة الرئيسية"
+
+msgid "Homepage Section"
+msgstr "قسم الصفحة الرئيسية"
+
+msgid "Homepage Section Card"
+msgstr "بطاقة قسم الصفحة الرئيسية"
+
+msgid "Homepage Slideshow"
+msgstr "عرض شرائح الصفحة الرئيسية"
+
+msgid "How to Navigate in ERPNext"
+msgstr "كيفية التنقل في ERPNext"
+
+msgid ""
+"If enabled, the system will create material requests even if the stock exists in the "
+"'Raw Materials Warehouse'."
+msgstr ""
+"عند التفعيل، سينشئ النظام طلبات المواد حتى لو كان المخزون متوفرًا في 'مستودع المواد "
+"الخام'."
+
+msgid ""
+"If this checkbox is enabled, then the system won’t run the MRP for the available sub-"
+"assembly items."
+msgstr ""
+"إذا فُعّل هذا الخيار، فلن يشغّل النظام تخطيط متطلبات المواد (MRP) لأصناف التجميع "
+"الفرعي المتاحة."
+
+msgid "Ignore Available Stock"
+msgstr "تجاهل المخزون المتاح"
+
+msgid "Import Data from Spreadsheet"
+msgstr "استيراد البيانات من جدول بيانات"
+
+msgid "Insurance details"
+msgstr "تفاصيل التأمين"
+
+msgid "Internal Customer"
+msgstr "زبون داخلي"
+
+msgid "Internal Supplier"
+msgstr "مورد داخلي"
+
+msgid "Introduction to Assets"
+msgstr "مقدمة إلى الأصول"
+
+msgid "Introduction to CRM"
+msgstr "مقدمة إلى إدارة علاقات الزبائن"
+
+msgid "Introduction to Selling"
+msgstr "مقدمة إلى البيع"
+
+msgid "Introduction to Stock Entry"
+msgstr "مقدمة إلى قيد المخزون"
+
+msgid "Invalid Filter"
+msgstr "عامل تصفية غير صالح"
+
+msgid "Invalid Gross Purchase Amount"
+msgstr "مبلغ شراء إجمالي غير صالح"
+
+msgid "Inventory, Warehouses, Analysis, and more."
+msgstr "المخزون، والمستودعات، والتحليلات، والمزيد."
+
+msgid "Is Composite Asset"
+msgstr "أصل مركّب"
+
+msgid "Is Existing Asset"
+msgstr "أصل قائم"
+
+#, python-brace-format
+msgid ""
+"Item {0} has no Serial No. Only serilialized items can have delivery based on Serial "
+"No"
+msgstr ""
+"الصنف {0} ليس له رقم تسلسلي. لا يمكن التسليم بناءً على الرقم التسلسلي إلا للأصناف ذات"
+" الأرقام التسلسلية"
+
+msgid "Item, Customer, Supplier and Quotation"
+msgstr "الصنف، والزبون، والمورد، وعرض السعر"
+
+msgid "Lead / Customer / Supplier"
+msgstr "زبون محتمل / زبون / مورد"
+
+msgid "Lead, Opportunity, Customer, and more."
+msgstr "الزبون المحتمل، وفرصة البيع، والزبون، والمزيد."
+
+msgid "Learn Accounting"
+msgstr "تعلّم المحاسبة"
+
+msgid "Learn about  Navigation options"
+msgstr "تعرّف على خيارات التنقل"
+
+msgid ""
+"Learn about <a "
+"href=\"https://docs.erpnext.com/docs/v13/user/manual/en/accounts/articles/common_party_accounting#:~:text=Common%20Party%20Accounting%20in%20ERPNext,Invoice%20against%20a%20primary%20Supplier.\">Common"
+" Party</a>"
+msgstr ""
+"تعرّف على <a "
+"href=\"https://docs.erpnext.com/docs/v13/user/manual/en/accounts/articles/common_party_accounting#:~:text=Common%20Party%20Accounting%20in%20ERPNext,Invoice%20against%20a%20primary%20Supplier.\">الطرف"
+" المشترك</a>"
+
+msgid "Learn how to update opening balances"
+msgstr "تعرّف على طريقة تحديث الأرصدة الافتتاحية"
+
+msgid "Learn more about Chart of Accounts"
+msgstr "اعرف المزيد عن دليل الحسابات"
+
+msgid "Learn more about Production Planning"
+msgstr "اعرف المزيد عن تخطيط الإنتاج"
+
+msgid "Learn more about data migration"
+msgstr "اعرف المزيد عن نقل البيانات"
+
+msgid "Let's Set Up Your Accounts and Taxes."
+msgstr "لنُعِدّ حساباتك وضرائبك."
+
+msgid "Let's Set Up Your CRM."
+msgstr "لنُعِدّ إدارة علاقات الزبائن."
+
+msgid "Let's Set Up the Assets Module."
+msgstr "لنُعِدّ وحدة الأصول."
+
+msgid "Let's Set Up the Buying Module."
+msgstr "لنُعِدّ وحدة الشراء."
+
+msgid "Let's Set Up the Manufacturing Module."
+msgstr "لنُعِدّ وحدة التصنيع."
+
+msgid "Let's Set Up the Selling Module."
+msgstr "لنُعِدّ وحدة البيع."
+
+msgid "Let's Set Up the Stock Module."
+msgstr "لنُعِدّ وحدة المخزون."
+
+msgid "Let's begin your journey with ERPNext"
+msgstr "لنبدأ رحلتك مع ERPNext"
+
+msgid "Let's create a Purchase Receipt"
+msgstr "لننشئ إشعار استلام مشتريات"
+
+msgid "Let's create a new Asset item"
+msgstr "لننشئ صنف أصل جديد"
+
+msgid "Let's review existing Asset Category"
+msgstr "لنراجع فئة الأصول الحالية"
+
+msgid "Let's review your Company"
+msgstr "لنراجع شركتك"
+
+msgid "Let's walk-through Chart of Accounts to review setup"
+msgstr "لنمرّ على دليل الحسابات لمراجعة الإعداد"
+
+msgid "Let’s convert your first Sales Order against a Quotation"
+msgstr "لنحوّل أول عرض سعر إلى أمر بيع"
+
+msgid "Let’s create a Workstation"
+msgstr "لننشئ محطة عمل"
+
+msgid "Let’s create a stock opening entry"
+msgstr "لننشئ قيد مخزون افتتاحي"
+
+msgid "Let’s create an Operation"
+msgstr "لننشئ عملية"
+
+msgid "Let’s create your first  warehouse "
+msgstr "لننشئ أول مستودع لك "
+
+msgid "Let’s create your first Customer"
+msgstr "لننشئ أول زبون لك"
+
+msgid "Let’s create your first Material Request"
+msgstr "لننشئ أول طلب مواد لك"
+
+msgid "Let’s create your first Purchase Invoice"
+msgstr "لننشئ أول فاتورة شراء لك"
+
+msgid "Let’s create your first Purchase Order"
+msgstr "لننشئ أول أمر شراء لك"
+
+msgid "Let’s create your first Quotation"
+msgstr "لننشئ أول عرض سعر لك"
+
+msgid "Let’s create your first Supplier"
+msgstr "لننشئ أول مورد لك"
+
+msgid "Let’s setup your first Letter Head"
+msgstr "لنُعِدّ أول ترويسة لك"
+
+msgid "Let’s walk-through Selling Settings"
+msgstr "لنمرّ على إعدادات البيع"
+
+msgid "Let’s walk-through few Buying Settings"
+msgstr "لنمرّ على بعض إعدادات الشراء"
+
+msgid "Manage Sales Tax Templates"
+msgstr "إدارة قوالب ضرائب المبيعات"
+
+msgid "Manage Stock Movements"
+msgstr "إدارة حركات المخزون"
+
+msgid "Manufacturing module is all set up!"
+msgstr "اكتمل إعداد وحدة التصنيع!"
+
+msgid "Material Request Planning"
+msgstr "تخطيط طلبات المواد"
+
+msgid "Materials Required (Exploded)"
+msgstr "المواد المطلوبة (مفصّلة)"
+
+msgid "Missing Items"
+msgstr "أصناف مفقودة"
+
+msgid "More details"
+msgstr "مزيد من التفاصيل"
+
+msgid "No Items with Bill of Materials to Manufacture"
+msgstr "لا توجد أصناف لها قائمة مواد للتصنيع"
+
+#, python-brace-format
+msgid "No expense accounts found for Purchase Invoice {0}"
+msgstr "لم يتم العثور على حسابات مصروفات لفاتورة الشراء {0}"
+
+msgid "No of Requested SMS"
+msgstr "عدد الرسائل النصية المطلوبة"
+
+msgid "No of Sent SMS"
+msgstr "عدد الرسائل النصية المرسلة"
+
+#, python-brace-format
+msgid "No {0} Accounts found for this company."
+msgstr "لم يتم العثور على حسابات {0} لهذه الشركة."
+
+#, python-brace-format
+msgid "Not authroized since {0} exceeds limits"
+msgstr "غير مصرّح لأن {0} يتجاوز الحدود"
+
+msgid ""
+"Note: Please create Sales Orders from individual Quotations to select from among "
+"Alternative Items."
+msgstr ""
+"ملاحظة: يرجى إنشاء أوامر البيع من عروض الأسعار كلٌّ على حدة لتتمكن من الاختيار من بين"
+" الأصناف البديلة."
+
+msgid "Number of Columns"
+msgstr "عدد الأعمدة"
+
+msgid ""
+"Number of columns for this section. 3 cards will be shown per row if you select 3 "
+"columns."
+msgstr "عدد الأعمدة لهذا القسم. ستُعرض 3 بطاقات في كل صف إذا اخترت 3 أعمدة."
+
+msgid "Office Equipments"
+msgstr "المعدات المكتبية"
+
+msgid "On Converting Opportunity"
+msgstr "عند تحويل فرصة البيع"
+
+msgid "On Purchase Order Submission"
+msgstr "عند ترحيل أمر الشراء"
+
+msgid "On Sales Order Submission"
+msgstr "عند ترحيل أمر البيع"
+
+msgid "On Task Completion"
+msgstr "عند إكمال المهمة"
+
+#, python-brace-format
+msgid "On {0} Creation"
+msgstr "عند إنشاء {0}"
+
+msgid "Only a Stock Manager or System Manager can repair Stock Ledger Entries"
+msgstr "لا يمكن إصلاح قيود دفتر أستاذ المخزون إلا لمدير المخزون أو مدير النظام"
+
+msgid ""
+"Only payment entries with apply tax withholding unchecked will be considered for "
+"checking cumulative threshold breach"
+msgstr ""
+"لن تُحتسب عند التحقق من تجاوز الحد التراكمي إلا قيود الدفع التي لم يُحدَّد فيها تطبيق"
+" الاستقطاع الضريبي"
+
+msgid "Operation & Workstation"
+msgstr "العملية ومحطة العمل"
+
+msgid "Opportunities by lead source"
+msgstr "فرص البيع حسب مصدر الزبون المحتمل"
+
+msgid "Order in which sections should appear. 0 is first, 1 is second and so on."
+msgstr "ترتيب ظهور الأقسام. 0 هو الأول، و1 هو الثاني، وهكذا."
+
+msgid "Outgoing"
+msgstr "صادر"
+
+#, python-brace-format
+msgid "POS invoice {0} created succesfully"
+msgstr "أُنشئت فاتورة نقطة البيع {0} بنجاح"
+
+msgid "Partial Payment in POS Invoice is not allowed."
+msgstr "الدفع الجزئي غير مسموح به في فاتورة نقطة البيع."
+
+msgid "Party Balance"
+msgstr "رصيد الطرف"
+
+msgid "Payment Entry Settings"
+msgstr "إعدادات قيد الدفع"
+
+msgid "Plan to Request Qty"
+msgstr "الكمية المخطط طلبها"
+
+msgid "Please enter Maintaince Details first"
+msgstr "يرجى إدخال تفاصيل الصيانة أولًا"
+
+msgid "Please enter Reqd by Date"
+msgstr "يرجى إدخال تاريخ الطلب"
+
+msgid "Please enter Stock Items consumed during the Repair."
+msgstr "يرجى إدخال أصناف المخزون المستهلكة أثناء الإصلاح."
+
+msgid "Please enter valid email address"
+msgstr "يرجى إدخال عنوان بريد إلكتروني صالح"
+
+#, python-brace-format
+msgid "Please select BOM in BOM field for Item {0}"
+msgstr "يرجى اختيار قائمة المواد في حقل قائمة المواد للصنف {0}"
+
+msgid "Please set Opening Number of Booked Depreciations"
+msgstr "يرجى تعيين العدد الافتتاحي للإهلاكات المسجلة"
+
+msgid "Posting / Transaction Date"
+msgstr "تاريخ الترحيل / المعاملة"
+
+msgid "Prefered Contact Email"
+msgstr "البريد الإلكتروني المفضل للتواصل"
+
+msgid "Prefered Email"
+msgstr "البريد الإلكتروني المفضل"
+
+msgid "Production Planning"
+msgstr "تخطيط الإنتاج"
+
+msgid "Products, Purchases, Analysis, and more."
+msgstr "المنتجات، والمشتريات، والتحليلات، والمزيد."
+
+msgid "Products, Raw Materials, BOM, Work Order, and more."
+msgstr "المنتجات، والمواد الخام، وقائمة المواد، وأمر العمل، والمزيد."
+
+msgid "Products, Sales, Analysis, and more."
+msgstr "المنتجات، والمبيعات، والتحليلات، والمزيد."
+
+msgid "Project Billing Summary"
+msgstr "ملخص فوترة المشاريع"
+
+msgid "Publications"
+msgstr "المنشورات"
+
+msgid "Purchase Receipt Items"
+msgstr "أصناف إشعار استلام المشتريات"
+
+msgid "Purchase an Asset"
+msgstr "شراء أصل"
+
+msgid "Purchase an Asset Item"
+msgstr "شراء صنف أصل"
+
+msgid "Qty As Per BOM"
+msgstr "الكمية حسب قائمة المواد"
+
+msgid "Raw Materials Consumption "
+msgstr "استهلاك المواد الخام "
+
+msgid "Raw Materials Warehouse"
+msgstr "مستودع المواد الخام"
+
+msgid "Read blog"
+msgstr "اقرأ المدونة"
+
+msgid "Reference Detail"
+msgstr "تفاصيل المرجع"
+
+msgid "Regenerate Closing Stock Balance"
+msgstr "إعادة إنشاء رصيد المخزون الختامي"
+
+msgid "Repair Details"
+msgstr "تفاصيل الإصلاح"
+
+msgid "Requested Numbers"
+msgstr "الأرقام المطلوبة"
+
+msgid "Review Fixed Asset Accounts"
+msgstr "مراجعة حسابات الأصول الثابتة"
+
+msgid "Role Allowed to Set Frozen Accounts and Edit Frozen Entries"
+msgstr "الدور المسموح له بتعيين الحسابات المجمدة وتعديل القيود المجمدة"
+
+#, python-brace-format
+msgid "Row #{0}: Accepted Warehouse and Supplier Warehouse cannot be same"
+msgstr "الصف #{0}: لا يمكن أن يكون مستودع القبول ومستودع المورد متطابقين"
+
+#, python-brace-format
+msgid ""
+"Row #{0}: Cannot select Supplier Warehouse while suppling raw materials to "
+"subcontractor"
+msgstr "الصف #{0}: لا يمكن اختيار مستودع المورد أثناء توريد المواد الخام للمقاول من الباطن"
+
+#, python-brace-format
+msgid "Row #{0}: Dates overlapping with other row"
+msgstr "الصف #{0}: التواريخ متداخلة مع صف آخر"
+
+#, python-brace-format
+msgid "Row #{0}: Received Qty must be equal to Accepted + Rejected Qty for Item {1}"
+msgstr "الصف #{0}: يجب أن تساوي الكمية المستلمة مجموع الكمية المقبولة والمرفوضة للصنف {1}"
+
+#, python-brace-format
+msgid "Row #{0}: Rejected Qty can not be entered in Purchase Return"
+msgstr "الصف #{0}: لا يمكن إدخال كمية مرفوضة في مرتجع المشتريات"
+
+#, python-brace-format
+msgid "Row #{0}: Reqd by Date cannot be before Transaction Date"
+msgstr "الصف #{0}: لا يمكن أن يكون تاريخ الطلب قبل تاريخ المعاملة"
+
+#, python-brace-format
+msgid ""
+"Row #{0}: Stock is not reserved for the Item {1} as its delivery is ensured based on "
+"the produced Serial Nos. Reserve the produced Serial Nos against the Sales Order "
+"after manufacture."
+msgstr ""
+"الصف #{0}: لم يُحجز المخزون للصنف {1} لأن تسليمه مضمون بناءً على الأرقام التسلسلية "
+"المنتجة. احجز الأرقام التسلسلية المنتجة مقابل أمر البيع بعد التصنيع."
+
+#, python-brace-format
+msgid "Row #{}: Please asign task to a member."
+msgstr "الصف #{}: يرجى إسناد المهمة إلى عضو."
+
+#, python-brace-format
+msgid ""
+"Row #{}: You cannot add postive quantities in a return invoice. Please remove item {}"
+" to complete the return."
+msgstr ""
+"الصف #{}: لا يمكنك إضافة كميات موجبة في فاتورة مرتجع. يرجى إزالة الصنف {} لإكمال "
+"المرتجع."
+
+#, python-brace-format
+msgid "Row {0}# Item {1} cannot be transferred more than {2} against {3} {4}"
+msgstr "الصف {0}#: لا يمكن نقل الصنف {1} بأكثر من {2} مقابل {3} {4}"
+
+#, python-brace-format
+msgid "Row {0}: Account {1} is a Group Account"
+msgstr "الصف {0}: الحساب {1} حساب مجموعة"
+
+#, python-brace-format
+msgid "Row {0}: Depreciation Start Date is required"
+msgstr "الصف {0}: تاريخ بدء الإهلاك مطلوب"
+
+#, python-brace-format
+msgid "Row {0}: Enter location for the asset item {1}"
+msgstr "الصف {0}: أدخل الموقع لصنف الأصل {1}"
+
+#, python-brace-format
+msgid "Row {0}: Expected Value After Useful Life must be less than Gross Purchase Amount"
+msgstr "الصف {0}: يجب أن تكون القيمة المتوقعة بعد العمر الإنتاجي أقل من مبلغ الشراء الإجمالي"
+
+#, python-brace-format
+msgid ""
+"Row {0}: Total Number of Depreciations cannot be less than or equal to Opening Number"
+" of Booked Depreciations"
+msgstr ""
+"الصف {0}: لا يمكن أن يكون إجمالي عدد الإهلاكات أقل من العدد الافتتاحي للإهلاكات "
+"المسجلة أو مساويًا له"
+
+#, python-brace-format
+msgid "Row {0}: {3} Account {1} does not belong to Company {2}"
+msgstr "الصف {0}: الحساب {3} {1} لا ينتمي إلى الشركة {2}"
+
+#, python-brace-format
+msgid "Row {}: Asset Naming Series is mandatory for the auto creation for item {}"
+msgstr "الصف {}: سلسلة تسمية الأصول إلزامية للإنشاء التلقائي للصنف {}"
+
+msgid "Section Based On"
+msgstr "القسم مبني على"
+
+msgid "Section Cards"
+msgstr "بطاقات القسم"
+
+msgid "Section HTML"
+msgstr "HTML القسم"
+
+msgid "Section Order"
+msgstr "ترتيب القسم"
+
+msgid "Select change amount account"
+msgstr "اختر حساب مبلغ الباقي"
+
+msgid "Sent On"
+msgstr "أُرسل في"
+
+msgid "Sent To"
+msgstr "أُرسل إلى"
+
+msgid "Serial No and Batch for Finished Good"
+msgstr "الرقم التسلسلي والدفعة للمنتج النهائي"
+
+msgid "Set Meta Tags"
+msgstr "تعيين العلامات الوصفية"
+
+msgid "Set Up a Company"
+msgstr "إعداد شركة"
+
+msgid "Set up your Warehouse"
+msgstr "إعداد مستودعك"
+
+msgid "Setting up Taxes"
+msgstr "إعداد الضرائب"
+
+msgid "Setup Your Letterhead"
+msgstr "إعداد ترويستك"
+
+msgid "Setup a Warehouse"
+msgstr "إعداد مستودع"
+
+msgid "Show Account Balance"
+msgstr "إظهار رصيد الحساب"
+
+msgid "Show Party Balance"
+msgstr "إظهار رصيد الطرف"
+
+msgid "Single Transaction Threshold"
+msgstr "حد المعاملة الواحدة"
+
+msgid "Skip Available Sub Assembly Items"
+msgstr "تخطي أصناف التجميع الفرعي المتاحة"
+
+msgid "Social Login"
+msgstr "تسجيل الدخول عبر الشبكات الاجتماعية"
+
+msgid "Softwares"
+msgstr "البرمجيات"
+
+msgid "Split qty cannot be grater than or equal to asset qty"
+msgstr "لا يمكن أن تكون الكمية المقسومة أكبر من كمية الأصل أو مساوية لها"
+
+msgid "Statement of Account"
+msgstr "كشف الحساب"
+
+msgid "Stock Consumed During Repair"
+msgstr "المخزون المستهلك أثناء الإصلاح"
+
+msgid "Stock Consumption Details"
+msgstr "تفاصيل استهلاك المخزون"
+
+msgid "Stock Frozen Upto"
+msgstr "المخزون مجمّد حتى"
+
+msgid ""
+"Stock Ledger report contains every submitted stock transaction. You can use filter to"
+" narrow down ledger entries."
+msgstr ""
+"يحتوي تقرير دفتر أستاذ المخزون على كل معاملة مخزون مُرحَّلة. يمكنك استخدام عامل "
+"التصفية لتضييق قيود الدفتر."
+
+#, python-brace-format
+msgid "Stock cannot be updated against Delivery Note {0}"
+msgstr "لا يمكن تحديث المخزون مقابل إشعار التسليم {0}"
+
+msgid "Sum of Repair Cost and Value of Consumed Stock Items."
+msgstr "مجموع تكلفة الإصلاح وقيمة أصناف المخزون المستهلكة."
+
+#, python-brace-format
+msgid "Supplier Warehouse mandatory for sub-contracted {0}"
+msgstr "مستودع المورد إلزامي لـ {0} المتعاقد عليه من الباطن"
+
+msgid "Tag Line"
+msgstr "الشعار النصي"
+
+msgid "Take a quick walk-through of Accounts Settings"
+msgstr "خذ جولة سريعة على إعدادات الحسابات"
+
+msgid "Take a walk through Stock Settings"
+msgstr "خذ جولة على إعدادات المخزون"
+
+msgid "Take a walk-through of Manufacturing Settings"
+msgstr "خذ جولة على إعدادات التصنيع"
+
+msgid "Target Asset Location"
+msgstr "الموقع المستهدف للأصل"
+
+msgid "Tax will be withheld only for amount exceeding the cumulative threshold"
+msgstr "سيُستقطع الضريبة فقط على المبلغ الذي يتجاوز الحد التراكمي"
+
+msgid "The Accounts Module is all set up!"
+msgstr "اكتمل إعداد وحدة الحسابات!"
+
+msgid "The Assets Module is all set up!"
+msgstr "اكتمل إعداد وحدة الأصول!"
+
+msgid "The Buying Module is all set up!"
+msgstr "اكتمل إعداد وحدة الشراء!"
+
+msgid "The CRM Module is all set up!"
+msgstr "اكتمل إعداد وحدة إدارة علاقات الزبائن!"
+
+msgid "The Selling Module is all set up!"
+msgstr "اكتمل إعداد وحدة البيع!"
+
+msgid "The Stock Module is all set up!"
+msgstr "اكتمل إعداد وحدة المخزون!"
+
+#, python-brace-format
+msgid "The finished product {0} quantity {1} and For Quantity {2} cannot be different"
+msgstr "لا يمكن أن تختلف كمية المنتج النهائي {0} ({1}) عن 'لكمية' ({2})"
+
+#, python-brace-format
+msgid "The {0} {1} created sucessfully"
+msgstr "أُنشئ {0} {1} بنجاح"
+
+msgid "There is nothing to edit."
+msgstr "لا يوجد شيء لتعديله."
+
+msgid "There was an error saving the document."
+msgstr "حدث خطأ أثناء حفظ المستند."
+
+msgid ""
+"This Item is a Template and cannot be used in transactions. Item attributes will be "
+"copied over into the variants unless 'No Copy' is set"
+msgstr ""
+"هذا الصنف قالب ولا يمكن استخدامه في المعاملات. ستُنسخ خصائص الصنف إلى المتغيرات ما لم"
+" يُحدَّد 'عدم النسخ'"
+
+msgid "This PO has been fully subcontracted."
+msgstr "تم التعاقد من الباطن على أمر الشراء هذا بالكامل."
+
+msgid "This is an example website auto-generated from ERPNext"
+msgstr "هذا موقع مثال أُنشئ تلقائيًا من ERPNext"
+
+#, python-brace-format
+msgid ""
+"This schedule was created when Asset {0} was updated after being split into new Asset"
+" {1}."
+msgstr "أُنشئ هذا الجدول عند تحديث الأصل {0} بعد تقسيمه إلى أصل جديد {1}."
+
+#, python-brace-format
+msgid "This schedule was created when Asset {0}'s Asset Repair {1} was cancelled."
+msgstr "أُنشئ هذا الجدول عند إلغاء إصلاح الأصل {1} للأصل {0}."
+
+#, python-brace-format
+msgid "This schedule was created when new Asset {0} was split from Asset {1}."
+msgstr "أُنشئ هذا الجدول عند فصل الأصل الجديد {0} عن الأصل {1}."
+
+msgid "Timesheets help keep track of time, cost and billing for activites done by your team"
+msgstr "تساعد سجلات الدوام على تتبع الوقت والتكلفة والفوترة للأنشطة التي ينجزها فريقك"
+
+msgid "To date cannot be before from date"
+msgstr "لا يمكن أن يكون تاريخ النهاية قبل تاريخ البداية"
+
+msgid "Toggle Recent Orders"
+msgstr "إظهار/إخفاء الطلبات الأخيرة"
+
+#, python-brace-format
+msgid "Total completed quantity: {0}"
+msgstr "إجمالي الكمية المكتملة: {0}"
+
+msgid "Track Material Request"
+msgstr "تتبع طلب المواد"
+
+msgid "Transfered"
+msgstr "تم النقل"
+
+msgid "Trialling"
+msgstr "فترة تجريبية"
+
+msgid "Update Stock Opening Balance"
+msgstr "تحديث الرصيد الافتتاحي للمخزون"
+
+msgid "Updating Opening Balances"
+msgstr "تحديث الأرصدة الافتتاحية"
+
+msgid "Use this field to render any custom HTML in the section."
+msgstr "استخدم هذا الحقل لعرض أي HTML مخصص في القسم."
+
+msgid "Valid Upto date cannot be before Valid From date"
+msgstr "لا يمكن أن يكون تاريخ 'صالح حتى' قبل تاريخ 'صالح من'"
+
+#, python-brace-format
+msgid "Valid Upto date not in Fiscal Year {0}"
+msgstr "تاريخ 'صالح حتى' ليس ضمن السنة المالية {0}"
+
+msgid "View Cost Center Tree"
+msgstr "عرض شجرة مراكز التكلفة"
+
+msgid "View Warehouses"
+msgstr "عرض المستودعات"
+
+msgid ""
+"When a parent warehouse is chosen, the system conducts stock checks against the "
+"associated child warehouses"
+msgstr "عند اختيار مستودع رئيسي، يتحقق النظام من المخزون في المستودعات الفرعية التابعة له"
+
+msgid "Will also apply for variants unless overrridden"
+msgstr "يُطبَّق أيضًا على المتغيرات ما لم يُستبدَل"
+
+msgid ""
+"You can set the filters to narrow the results, then click on Generate New Report to "
+"see the updated report."
+msgstr ""
+"يمكنك تعيين عوامل التصفية لتضييق النتائج، ثم النقر على إنشاء تقرير جديد لرؤية التقرير"
+" المحدّث."
+
+#, python-brace-format
+msgid "You have been invited to collaborate on the project: {0}"
+msgstr "دُعيت للتعاون في المشروع: {0}"
+
+msgid "You must add atleast one item to save it as draft."
+msgstr "يجب إضافة صنف واحد على الأقل لحفظه كمسودة."
+
+msgid "You're ready to start your journey with ERPNext"
+msgstr "أنت جاهز لبدء رحلتك مع ERPNext"
+
+msgid "up to "
+msgstr "حتى "
+
+#, python-brace-format
+msgid "{0} Budget for Account {1} against {2} {3} is {4}. It {5} exceed by {6}"
+msgstr "ميزانية {0} للحساب {1} مقابل {2} {3} هي {4}. وهي {5} تتجاوزها بمقدار {6}"
+
+#, python-brace-format
+msgid "{0} cannot be unreconciled"
+msgstr "لا يمكن إلغاء تسوية {0}"
+
+#, python-brace-format
+msgid "{0} is a mandatory field."
+msgstr "{0} حقل إلزامي."
+
+#, python-brace-format
+msgid "{0} is still in Draft. Please submit it before saving the Asset Repair."
+msgstr "{0} ما زال مسودة. يرجى ترحيله قبل حفظ إصلاح الأصل."
+
+#, python-brace-format
+msgid "{0} is still in Draft. Please submit it before saving the Asset."
+msgstr "{0} ما زال مسودة. يرجى ترحيله قبل حفظ الأصل."
+
+#, python-brace-format
+msgid "{0} not allowed to transact with {1}. Please change the Company."
+msgstr "غير مسموح لـ {0} بالتعامل مع {1}. يرجى تغيير الشركة."
+
+#, python-brace-format
+msgid "{0} {1} is {2}"
+msgstr "{0} {1} هو {2}"
+
+#, python-brace-format
+msgid "{} Assets created for {}"
+msgstr "أُنشئت {} أصول لـ {}"
 
 #~ msgid " Reserve Stock"
 #~ msgstr " حجز المخزون"

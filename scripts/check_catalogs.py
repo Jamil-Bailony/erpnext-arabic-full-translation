@@ -30,6 +30,7 @@ PLACEHOLDER_WHITELIST = {
 	"Set the filters here. For example:",
 	"Only values between [0,1) are allowed.",
 	"Special Characters except",  # literal {{ }} escapes, Arabic conjunction differs
+	"{0} is missing an opening {{",  # literal {{ }} escapes around translated words
 }
 
 TAG = re.compile(r"<\s*(/?)\s*([a-zA-Z][a-zA-Z0-9]*)((?:[^<>\"']|\"[^\"]*\"|'[^']*')*)>")

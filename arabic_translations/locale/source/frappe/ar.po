@@ -54385,3 +54385,964 @@ msgstr "تسجيل الدخول باستخدام {0}"
 msgid "Pass a print format, or use frappe.get_print() for the default print."
 msgstr "مرّر تنسيق طباعة، أو استخدم frappe.get_print() للطباعة الافتراضية."
 
+#, python-brace-format
+msgid ""
+"<div class=\"well\">\n"
+"    Edit list of Series in the box. Rules:\n"
+"    <ul>\n"
+"        <li>Each Series Prefix on a new line.</li>\n"
+"        <li>Allowed special characters are \"/\" and \"-\"</li>\n"
+"        <li>\n"
+"            Optionally, set the number of digits in the series using dot (.)\n"
+"            followed by hashes (#). For example, \".####\" means that the series\n"
+"            will have four digits. Default is five digits.\n"
+"        </li>\n"
+"        <li>\n"
+"            You can also use variables in the series name by putting them\n"
+"            between (.) dots\n"
+"            <br>\n"
+"            Supported Variables:\n"
+"            <ul>\n"
+"                <li><code>.YYYY.</code> - Year in 4 digits</li>\n"
+"                <li><code>.YY.</code> - Year in 2 digits</li>\n"
+"                <li><code>.MM.</code> - Month</li>\n"
+"                <li><code>.DD.</code> - Day of month</li>\n"
+"                <li><code>.WW.</code> - Week of the year</li>\n"
+"                <li><code>.FY.</code> - Fiscal Year</li>\n"
+"                <li>\n"
+"                    <code>.{fieldname}.</code> - fieldname on the document e.g.\n"
+"                    <code>branch</code>\n"
+"                </li>\n"
+"            </ul>\n"
+"        </li>\n"
+"    </ul>\n"
+"    Examples:\n"
+"    <ul>\n"
+"        <li>INV-</li>\n"
+"        <li>INV-10-</li>\n"
+"        <li>INVK-</li>\n"
+"        <li>INV-.YYYY.-.{branch}.-.MM.-.####</li>\n"
+"    </ul>\n"
+"</div>\n"
+"<br>\n"
+msgstr ""
+"<div class=\"well\">\n"
+"    عدّل قائمة السلاسل في المربع. القواعد:\n"
+"    <ul>\n"
+"        <li>كل بادئة سلسلة في سطر جديد.</li>\n"
+"        <li>الأحرف الخاصة المسموح بها هي \"/\" و\"-\"</li>\n"
+"        <li>\n"
+"            يمكنك اختياريًا تحديد عدد خانات السلسلة باستخدام نقطة (.)\n"
+"            تليها علامات (#). مثلًا، \".####\" تعني أن السلسلة\n"
+"            ستتكون من أربع خانات. الافتراضي خمس خانات.\n"
+"        </li>\n"
+"        <li>\n"
+"            يمكنك أيضًا استخدام متغيرات في اسم السلسلة بوضعها\n"
+"            بين نقطتين (.)\n"
+"            <br>\n"
+"            المتغيرات المدعومة:\n"
+"            <ul>\n"
+"                <li><code>.YYYY.</code> - السنة بأربع خانات</li>\n"
+"                <li><code>.YY.</code> - السنة بخانتين</li>\n"
+"                <li><code>.MM.</code> - الشهر</li>\n"
+"                <li><code>.DD.</code> - اليوم من الشهر</li>\n"
+"                <li><code>.WW.</code> - الأسبوع من السنة</li>\n"
+"                <li><code>.FY.</code> - السنة المالية</li>\n"
+"                <li>\n"
+"                    <code>.{fieldname}.</code> - اسم حقل في المستند، مثل\n"
+"                    <code>branch</code>\n"
+"                </li>\n"
+"            </ul>\n"
+"        </li>\n"
+"    </ul>\n"
+"    أمثلة:\n"
+"    <ul>\n"
+"        <li>INV-</li>\n"
+"        <li>INV-10-</li>\n"
+"        <li>INVK-</li>\n"
+"        <li>INV-.YYYY.-.{branch}.-.MM.-.####</li>\n"
+"    </ul>\n"
+"</div>\n"
+"<br>\n"
+
+msgid "<span class=\"h4\"><b>Documents</b></span>"
+msgstr "<span class=\"h4\"><b>المستندات</b></span>"
+
+msgid "<span class=\"h4\"><b>Reports & Masters</b></span>"
+msgstr "<span class=\"h4\"><b>التقارير والبيانات الرئيسية</b></span>"
+
+msgid "<span class=\"h4\"><b>Your Shortcuts</b></span>"
+msgstr "<span class=\"h4\"><b>اختصاراتك</b></span>"
+
+msgid ""
+"<span style=\"font-size: 18px; letter-spacing: 0.18px;\"><b>Components to build your "
+"app</b></span>"
+msgstr ""
+"<span style=\"font-size: 18px; letter-spacing: 0.18px;\"><b>مكونات بناء "
+"تطبيقك</b></span>"
+
+msgid "<span style=\"font-size: 18px; letter-spacing: 0.18px;\"><b>Get started</b><br></span>"
+msgstr "<span style=\"font-size: 18px; letter-spacing: 0.18px;\"><b>ابدأ</b><br></span>"
+
+msgid ""
+"A DocType (Document Type) is used to insert forms in ERPNext. Forms such as Customer,"
+" Orders, and Invoices are Doctypes in the backend. You can also create new DocTypes "
+"to create new forms in ERPNext as per your business needs."
+msgstr ""
+"يُستخدم نوع المستند (DocType) لإدراج النماذج في ERPNext. فالنماذج مثل الزبون والطلبات"
+" والفواتير هي أنواع مستندات في الخلفية. ويمكنك أيضًا إنشاء أنواع مستندات جديدة لإنشاء"
+" نماذج جديدة في ERPNext حسب احتياجات عملك."
+
+msgctxt "Primary action in list view"
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Add Blog Category"
+msgstr "إضافة تصنيف مدونة"
+
+msgid "Add Review"
+msgstr "إضافة مراجعة"
+
+msgid "Allot Points To Assigned Users"
+msgstr "منح النقاط للمستخدمين المُسنَد إليهم"
+
+msgid "Allow Comments"
+msgstr "السماح بالتعليقات"
+
+msgid "Allow Delete"
+msgstr "السماح بالحذف"
+
+msgid "Allow Editing After Submit"
+msgstr "السماح بالتعديل بعد الترحيل"
+
+msgid "Allow Incomplete Forms"
+msgstr "السماح بالنماذج غير المكتملة"
+
+msgid "Allow Multiple Responses"
+msgstr "السماح بردود متعددة"
+
+msgid "Allow Print"
+msgstr "السماح بالطباعة"
+
+msgid "Apply Document Permissions"
+msgstr "تطبيق أذونات المستند"
+
+msgid "Apply Only Once"
+msgstr "التطبيق مرة واحدة فقط"
+
+msgid "Apply this rule only once per document"
+msgstr "طبّق هذه القاعدة مرة واحدة فقط لكل مستند"
+
+msgid "Appreciate"
+msgstr "تقدير"
+
+msgid "Appreciation"
+msgstr "تقدير"
+
+#, python-brace-format
+msgid "Are you sure you want to delete page {0}?"
+msgstr "هل أنت متأكد من حذف الصفحة {0}؟"
+
+msgid "Atleast one field is required in Web Form Fields Table"
+msgstr "يلزم حقل واحد على الأقل في جدول حقول نموذج الويب"
+
+msgid "Atleast one field of Parent Document Type is mandatory"
+msgstr "حقل واحد على الأقل من نوع المستند الأصل إلزامي"
+
+msgid "Blogs, Website View Tracking, and more."
+msgstr "المدونات، وتتبع زيارات الموقع، والمزيد."
+
+msgid "Cannot delete private workspace of other users"
+msgstr "لا يمكن حذف مساحة العمل الخاصة بمستخدمين آخرين"
+
+msgid "Cannot delete public workspace without Workspace Manager role"
+msgstr "لا يمكن حذف مساحة عمل عامة دون دور مدير مساحة العمل"
+
+msgid "Cannot update private workspace of other users"
+msgstr "لا يمكن تحديث مساحة العمل الخاصة بمستخدمين آخرين"
+
+msgid "Change User"
+msgstr "تغيير المستخدم"
+
+msgid "Click here to post bugs and suggestions"
+msgstr "انقر هنا للإبلاغ عن الأخطاء وتقديم الاقتراحات"
+
+msgid "Copy Embed Code"
+msgstr "نسخ شيفرة التضمين"
+
+msgid "Create Blogger"
+msgstr "إنشاء مدون"
+
+msgid "Create Custom Fields"
+msgstr "إنشاء حقول مخصصة"
+
+msgid "Create Duplicate"
+msgstr "إنشاء نسخة مكررة"
+
+#, python-brace-format
+msgctxt "Create a new document from list view"
+msgid "Create a new {0}"
+msgstr "إنشاء {0} جديد"
+
+msgid "Create new forms and views with doctypes. Set up multi-level workflows for approval"
+msgstr ""
+"أنشئ نماذج وطرق عرض جديدة باستخدام أنواع المستندات. واضبط مسارات عمل متعددة المستويات"
+" للموافقة"
+
+#, python-brace-format
+msgctxt "Create a new document from list view"
+msgid "Create your first {0}"
+msgstr "أنشئ أول {0}"
+
+msgid "Criticism"
+msgstr "انتقاد"
+
+msgid "Criticize"
+msgstr "انتقاد"
+
+#, python-brace-format
+msgid "Currently you have {0} review points"
+msgstr "لديك حاليًا {0} من نقاط المراجعة"
+
+msgid "Custom Document Types"
+msgstr "أنواع المستندات المخصصة"
+
+msgid ""
+"Custom Field, Custom Doctype, Naming Series, Role Permission, Workflow, Print "
+"Formats, Reports"
+msgstr ""
+"الحقل المخصص، ونوع المستند المخصص، وسلسلة التسمية، وأذونات الأدوار، وسير العمل، "
+"وتنسيقات الطباعة، والتقارير"
+
+msgid "Customization onboarding is all done!"
+msgstr "اكتمل التأهيل للتخصيص!"
+
+msgid "Customize Print Formats"
+msgstr "تخصيص تنسيقات الطباعة"
+
+msgid "Data missing in table"
+msgstr "بيانات مفقودة في الجدول"
+
+msgid "Delete Workspace"
+msgstr "حذف مساحة العمل"
+
+#, python-brace-format
+msgid "DocTypes can not be modified, please use {0} instead"
+msgstr "لا يمكن تعديل أنواع المستندات، استخدم {0} بدلًا من ذلك"
+
+msgid "Doctype with same route already exist. Please choose different title."
+msgstr "يوجد نوع مستند بالمسار نفسه. يرجى اختيار عنوان مختلف."
+
+msgid "Duplicate Workspace"
+msgstr "تكرار مساحة العمل"
+
+#, python-brace-format
+msgid "Duplicate of {0} named as {1} is created successfully"
+msgstr "أُنشئت نسخة مكررة من {0} باسم {1} بنجاح"
+
+msgid ""
+"Each document created in ERPNext can have a unique ID generated for it, using a "
+"prefix defined for it. Though each document has some prefix pre-configured, you can "
+"further customize it using tools like Naming Series Tool and Document Naming Rule.\n"
+msgstr ""
+"يمكن أن يُنشأ لكل مستند في ERPNext معرّف فريد باستخدام بادئة محددة له. ومع أن لكل "
+"مستند بادئة مضبوطة مسبقًا، يمكنك تخصيصها أكثر باستخدام أدوات مثل أداة سلسلة التسمية "
+"وقاعدة تسمية المستند.\n"
+
+msgid "Edit Workspace"
+msgstr "تعديل مساحة العمل"
+
+msgid "Enable Website Tracking"
+msgstr "تفعيل تتبع الموقع"
+
+#, python-brace-format
+msgid "Enabled scheduled execution for script {0}"
+msgstr "فُعّل التنفيذ المجدول للنص البرمجي {0}"
+
+msgid "Energy Point Log"
+msgstr "سجل نقاط الطاقة"
+
+msgid "Energy Point Rule"
+msgstr "قاعدة نقاط الطاقة"
+
+msgid "Energy Point Settings"
+msgstr "إعدادات نقاط الطاقة"
+
+#, python-brace-format
+msgid "Energy Point Update on {0}"
+msgstr "تحديث نقاط الطاقة في {0}"
+
+msgid "Energy Points"
+msgstr "نقاط الطاقة"
+
+#, python-brace-format
+msgid "Error Code: {0}"
+msgstr "رمز الخطأ: {0}"
+
+msgid ""
+"Every form in ERPNext has a standard set of fields. If you need to capture some "
+"information, but there is no standard Field available for it, you can insert Custom "
+"Field for it.\n"
+"\n"
+"Once custom fields are added, you can use them for reports and analytics charts as "
+"well.\n"
+msgstr ""
+"لكل نموذج في ERPNext مجموعة قياسية من الحقول. وإذا احتجت إلى تسجيل معلومة لا يوجد لها"
+" حقل قياسي، يمكنك إدراج حقل مخصص لها.\n"
+"\n"
+"وبعد إضافة الحقول المخصصة، يمكنك استخدامها في التقارير والمخططات التحليلية أيضًا.\n"
+
+msgid "Feedback Request"
+msgstr "طلب ملاحظات"
+
+msgid "Field To Check"
+msgstr "الحقل المراد فحصه"
+
+msgid "Filter must be a tuple or list (in a list)"
+msgstr "يجب أن يكون عامل التصفية tuple أو list (داخل list)"
+
+#, python-brace-format
+msgid "Filter must have 4 values (doctype, fieldname, operator, value): {0}"
+msgstr "يجب أن يحتوي عامل التصفية على 4 قيم (doctype وfieldname وoperator وvalue): {0}"
+
+msgid "For Document Event"
+msgstr "لحدث المستند"
+
+msgid ""
+"For more information, <a class=\"text-muted\" "
+"href=\"https://docs.frappe.io/erpnext/user/manual/en/linking-emails-to-"
+"document\">click here</a>."
+msgstr ""
+"لمزيد من المعلومات، <a class=\"text-muted\" "
+"href=\"https://docs.frappe.io/erpnext/user/manual/en/linking-emails-to-"
+"document\">انقر هنا</a>."
+
+#, python-brace-format
+msgid "Function {0} is not allowed in this query."
+msgstr "الدالة {0} غير مسموح بها في هذا الاستعلام."
+
+msgid "Generate Custom Reports"
+msgstr "إنشاء تقارير مخصصة"
+
+msgid "Give Review Points"
+msgstr "منح نقاط المراجعة"
+
+#, python-brace-format
+msgid "Hidden columns include: {0}"
+msgstr "تشمل الأعمدة المخفية: {0}"
+
+msgid "Hide Workspace"
+msgstr "إخفاء مساحة العمل"
+
+msgid ""
+"If enabled, the password strength will be enforced based on the Minimum Password "
+"Score value. A value of 2 being medium strong and 4 being very strong."
+msgstr ""
+"عند التفعيل، تُفرض قوة كلمة المرور بناءً على قيمة الحد الأدنى لدرجة كلمة المرور. "
+"القيمة 2 تعني قوة متوسطة و4 تعني قوية جدًا."
+
+msgid ""
+"If the condition is satisfied user will be rewarded with the points. eg. doc.status "
+"== 'Closed'\n"
+msgstr "إذا تحقق الشرط يُكافأ المستخدم بالنقاط. مثال: doc.status == 'Closed'\n"
+
+msgid ""
+"If you have recently restored the site you may need to copy the site config contaning"
+" original Encryption Key."
+msgstr ""
+"إذا كنت قد استعدت الموقع مؤخرًا، فقد تحتاج إلى نسخ إعدادات الموقع التي تحتوي على "
+"مفتاح التشفير الأصلي."
+
+#, python-brace-format
+msgid "If you just want to customize for your site, use {0} instead."
+msgstr "إذا كنت تريد التخصيص لموقعك فقط، فاستخدم {0} بدلًا من ذلك."
+
+msgid ""
+"In ERPNext, you can add your Employees as Users, and give them restricted access. "
+"Tools like Role Permission and User Permission allow you to define rules which give "
+"restricted access to the user to masters and transactions."
+msgstr ""
+"في ERPNext، يمكنك إضافة موظفيك كمستخدمين ومنحهم وصولًا مقيدًا. وتتيح لك أدوات مثل "
+"أذونات الأدوار وأذونات المستخدم تحديد قواعد تقيّد وصول المستخدم إلى البيانات الرئيسية"
+" والمعاملات."
+
+msgid ""
+"In each module, you will find a host of single-click reports, ranging from financial "
+"statements to sales and purchase analytics and stock tracking reports. If a required "
+"new report is not available out-of-the-box, you can create custom reports in ERPNext "
+"by pulling values from the same multiple ERPNext tables.\n"
+msgstr ""
+"ستجد في كل وحدة مجموعة من التقارير الجاهزة بنقرة واحدة، من القوائم المالية إلى "
+"تحليلات المبيعات والمشتريات وتقارير تتبع المخزون. وإذا لم يتوفر تقرير تحتاجه، يمكنك "
+"إنشاء تقارير مخصصة في ERPNext بسحب القيم من جداول ERPNext المتعددة نفسها.\n"
+
+msgid "Intro"
+msgstr "مقدمة"
+
+msgid "Introduction to Website"
+msgstr "مقدمة إلى الموقع"
+
+msgid "Invalid field for grouping"
+msgstr "حقل غير صالح للتجميع"
+
+msgid "Invalid include path"
+msgstr "مسار تضمين غير صالح"
+
+msgid "Last Point Allocation Date"
+msgstr "تاريخ آخر توزيع للنقاط"
+
+msgid "Leaderboard"
+msgstr "لوحة المتصدرين"
+
+msgid "Learn about Standard and Custom Print Formats"
+msgstr "تعرّف على تنسيقات الطباعة القياسية والمخصصة"
+
+msgid "Learn about Web Pages"
+msgstr "تعرّف على صفحات الويب"
+
+msgid "Learn how to add Custom Fields"
+msgstr "تعرّف على طريقة إضافة الحقول المخصصة"
+
+msgid "Learn more about Report Builders"
+msgstr "اعرف المزيد عن منشئ التقارير"
+
+msgid "Learn more about creating new DocTypes"
+msgstr "اعرف المزيد عن إنشاء أنواع مستندات جديدة"
+
+msgid "Let's Set Up Your Website."
+msgstr "لنُعِدّ موقعك الإلكتروني."
+
+msgid "Level Name"
+msgstr "اسم المستوى"
+
+msgid "Linked Documents"
+msgstr "المستندات المرتبطة"
+
+msgid "Loading user profile"
+msgstr "جارٍ تحميل الملف الشخصي للمستخدم"
+
+msgid "Loving Frappe Framework?"
+msgstr "هل أعجبك Frappe Framework؟"
+
+msgid "Manage third party apps"
+msgstr "إدارة تطبيقات الجهات الخارجية"
+
+msgid "Manage your apps"
+msgstr "إدارة تطبيقاتك"
+
+msgid "Marketing Campaign"
+msgstr "حملة تسويقية"
+
+msgid "Maximum Points"
+msgstr "الحد الأقصى للنقاط"
+
+msgid ""
+"Maximum points allowed after multiplying points with the multiplier value\n"
+"(Note: For no limit leave this field empty or set 0)"
+msgstr ""
+"الحد الأقصى للنقاط المسموح بها بعد ضرب النقاط في قيمة المُضاعِف\n"
+"(ملاحظة: لعدم وضع حد اترك هذا الحقل فارغًا أو اجعله 0)"
+
+msgid "Monthly Rank"
+msgstr "الترتيب الشهري"
+
+msgid "Multiplier Field"
+msgstr "حقل المُضاعِف"
+
+msgid "My Profile"
+msgstr "ملفي الشخصي"
+
+#, python-brace-format
+msgid ""
+"Naming Options:\n"
+"<ol><li><b>field:[fieldname]</b> - By Field</li><li><b>autoincrement</b> - Uses "
+"Databases' Auto Increment feature</li><li><b>naming_series:</b> - By Naming Series "
+"(field called naming_series must be present)</li><li><b>Prompt</b> - Prompt user for "
+"a name</li><li><b>[series]</b> - Series by prefix (separated by a dot); for example "
+"PRE.#####</li>\n"
+"<li><b>format:EXAMPLE-{MM}morewords{fieldname1}-{fieldname2}-{#####}</b> - Replace "
+"all braced words (fieldnames, date words (DD, MM, YY), series) with their value. "
+"Outside braces, any characters can be used.</li></ol>"
+msgstr ""
+"خيارات التسمية:\n"
+"<ol><li><b>field:[fieldname]</b> - حسب الحقل</li><li><b>autoincrement</b> - يستخدم "
+"ميزة الزيادة التلقائية في قاعدة البيانات</li><li><b>naming_series:</b> - حسب سلسلة "
+"التسمية (يجب وجود حقل باسم naming_series)</li><li><b>Prompt</b> - يطلب من المستخدم "
+"إدخال اسم</li><li><b>[series]</b> - سلسلة حسب البادئة (مفصولة بنقطة)؛ مثل "
+"PRE.#####</li>\n"
+"<li><b>format:EXAMPLE-{MM}morewords{fieldname1}-{fieldname2}-{#####}</b> - يستبدل كل "
+"الكلمات بين الأقواس المعقوفة (أسماء الحقول، وكلمات التاريخ (DD وMM وYY)، والسلسلة) "
+"بقيمها. ويمكن استخدام أي أحرف خارج الأقواس.</li></ol>"
+
+msgid "Navigate Home"
+msgstr "الانتقال إلى الرئيسية"
+
+msgid "Need Workspace Manager role to hide/unhide public workspaces"
+msgstr "يلزم دور مدير مساحة العمل لإخفاء مساحات العمل العامة أو إظهارها"
+
+msgid "No Data to Show"
+msgstr "لا توجد بيانات لعرضها"
+
+msgid "No Items Found"
+msgstr "لم يتم العثور على عناصر"
+
+msgid "No activities to show"
+msgstr "لا توجد أنشطة لعرضها"
+
+msgid "No changes made on the page"
+msgstr "لم تُجرَ أي تغييرات على الصفحة"
+
+#, python-brace-format
+msgid "Not permitted to sort or group by {0}"
+msgstr "غير مسموح بالفرز أو التجميع حسب {0}"
+
+msgid "OK"
+msgstr "موافق"
+
+#, python-brace-format
+msgid ""
+"One of the child page with name {0} already exist in {1} Section. Please update the "
+"name of the child page first before moving"
+msgstr "توجد صفحة فرعية باسم {0} في القسم {1}. يرجى تحديث اسم الصفحة الفرعية أولًا قبل نقلها"
+
+msgid "Only Workspace Manager can sort or edit this page"
+msgstr "لا يمكن إلا لمدير مساحة العمل فرز هذه الصفحة أو تعديلها"
+
+msgid "Only users involved in the document are listed"
+msgstr "تُعرض فقط أسماء المستخدمين المشاركين في المستند"
+
+msgid "Open a dialog with mandatory fields to create a new record quickly"
+msgstr "فتح نافذة بالحقول الإلزامية لإنشاء سجل جديد بسرعة"
+
+msgid "Page Saved Successfully"
+msgstr "حُفظت الصفحة بنجاح"
+
+#, python-brace-format
+msgid "Page with title {0} already exist."
+msgstr "توجد صفحة بالعنوان {0} بالفعل."
+
+msgctxt "Workspace Category"
+msgid "Personal"
+msgstr "شخصية"
+
+msgid "Please hide the standard navbar items instead of deleting them"
+msgstr "يرجى إخفاء عناصر شريط التنقل القياسية بدلًا من حذفها"
+
+msgid "Please select Company"
+msgstr "يرجى اختيار الشركة"
+
+msgid "Point Allocation Periodicity"
+msgstr "دورية توزيع النقاط"
+
+msgid "Points"
+msgstr "النقاط"
+
+msgid "Points Given"
+msgstr "النقاط الممنوحة"
+
+msgid "Posts"
+msgstr "المنشورات"
+
+msgid ""
+"Print Formats allow you can define looks for documents when printed or converted to "
+"PDF. You can also create a custom Print Format using drag-and-drop tools."
+msgstr ""
+"تتيح لك تنسيقات الطباعة تحديد شكل المستندات عند طباعتها أو تحويلها إلى PDF. ويمكنك "
+"أيضًا إنشاء تنسيق طباعة مخصص باستخدام أدوات السحب والإفلات."
+
+msgctxt "Workspace Category"
+msgid "Public"
+msgstr "عامة"
+
+msgid "Rank"
+msgstr "الترتيب"
+
+msgid "Recent Activity"
+msgstr "النشاط الأخير"
+
+msgid "Reference document has been cancelled"
+msgstr "أُلغي المستند المرجعي"
+
+msgid "Request Account Deletion"
+msgstr "طلب حذف الحساب"
+
+msgid "Reset the password for your account"
+msgstr "إعادة تعيين كلمة مرور حسابك"
+
+msgid "Revert"
+msgstr "تراجع"
+
+msgid "Revert Of"
+msgstr "تراجع عن"
+
+msgid "Reverted"
+msgstr "تم التراجع"
+
+msgid "Review"
+msgstr "مراجعة"
+
+msgid "Review Level"
+msgstr "مستوى المراجعة"
+
+msgid "Review Levels"
+msgstr "مستويات المراجعة"
+
+msgid "Review Points"
+msgstr "نقاط المراجعة"
+
+msgid "Reviews"
+msgstr "المراجعات"
+
+msgid "Rule Name"
+msgstr "اسم القاعدة"
+
+#, python-brace-format
+msgid ""
+"S3 Backup has been queued. You can track the progress <a href='/app/rq-job/{0}' "
+"target='_blank'>here</a>."
+msgstr ""
+"أُضيف النسخ الاحتياطي إلى S3 إلى قائمة الانتظار. يمكنك تتبع التقدم <a href='/app/rq-"
+"job/{0}' target='_blank'>هنا</a>."
+
+msgid "SMTP Settings for outgoing emails"
+msgstr "إعدادات SMTP للبريد الصادر"
+
+msgid "Save Filter"
+msgstr "حفظ عامل التصفية"
+
+msgid "Search Results for"
+msgstr "نتائج البحث عن"
+
+msgid "Select Document"
+msgstr "اختر المستند"
+
+msgid "Select a document to check if it meets conditions."
+msgstr "اختر مستندًا للتحقق مما إذا كان يستوفي الشروط."
+
+msgid "Select a document to preview request data"
+msgstr "اختر مستندًا لمعاينة بيانات الطلب"
+
+msgid "Send a request to delete your account"
+msgstr "أرسل طلبًا لحذف حسابك"
+
+msgid "Setup Approval Workflows"
+msgstr "إعداد مسارات عمل الموافقة"
+
+msgid "Setup Limited Access for a User"
+msgstr "إعداد وصول محدود لمستخدم"
+
+msgid "Setup Naming Series"
+msgstr "إعداد سلسلة التسمية"
+
+msgid "Show Attachments"
+msgstr "إظهار المرفقات"
+
+msgid "Show List"
+msgstr "إظهار القائمة"
+
+msgid "Show More Activity"
+msgstr "إظهار المزيد من النشاط"
+
+msgid "Show Users"
+msgstr "إظهار المستخدمين"
+
+msgid "Standings"
+msgstr "الترتيب العام"
+
+msgid "Star us on GitHub"
+msgstr "ضع نجمة لنا على GitHub"
+
+#, python-brace-format
+msgid "Stats based on last month's performance (from {0} to {1})"
+msgstr "إحصاءات مبنية على أداء الشهر الماضي (من {0} إلى {1})"
+
+#, python-brace-format
+msgid "Stats based on last week's performance (from {0} to {1})"
+msgstr "إحصاءات مبنية على أداء الأسبوع الماضي (من {0} إلى {1})"
+
+msgid "Subqueries are not allowed in this query."
+msgstr "الاستعلامات الفرعية غير مسموح بها في هذا الاستعلام."
+
+msgid "Successfully Done"
+msgstr "تم بنجاح"
+
+#, python-brace-format
+msgid "Successfully {0} 1 record."
+msgstr "تمت عملية {0} على سجل واحد بنجاح."
+
+#, python-brace-format
+msgid ""
+"Successfully {0} {1} record out of {2}. Click on Export Errored Rows, fix the errors "
+"and import again."
+msgstr ""
+"تمت عملية {0} على {1} سجل من أصل {2} بنجاح. انقر على تصدير الصفوف الخطأ، وصحّح "
+"الأخطاء ثم استورد مجددًا."
+
+#, python-brace-format
+msgid ""
+"Successfully {0} {1} records out of {2}. Click on Export Errored Rows, fix the errors"
+" and import again."
+msgstr ""
+"تمت عملية {0} على {1} سجلات من أصل {2} بنجاح. انقر على تصدير الصفوف الخطأ، وصحّح "
+"الأخطاء ثم استورد مجددًا."
+
+#, python-brace-format
+msgid "Successfully {0} {1} records."
+msgstr "تمت عملية {0} على {1} سجلات بنجاح."
+
+msgid "System Notifications"
+msgstr "إشعارات النظام"
+
+msgid "The page you are looking for has gone missing."
+msgstr "الصفحة التي تبحث عنها مفقودة."
+
+msgid "The total column width cannot be more than 10."
+msgstr "لا يمكن أن يتجاوز مجموع عرض الأعمدة 10."
+
+msgid "The user from this field will be rewarded points"
+msgstr "سيُكافأ المستخدم المحدد في هذا الحقل بالنقاط"
+
+msgid "There's nothing here"
+msgstr "لا يوجد شيء هنا"
+
+msgid "This Doctype does not contain latitude and longitude fields"
+msgstr "لا يحتوي نوع المستند هذا على حقلي خط العرض وخط الطول"
+
+msgid "This Doctype does not contain location fields"
+msgstr "لا يحتوي نوع المستند هذا على حقول موقع"
+
+msgid ""
+"This document allows you to edit limited fields. For all kinds of workspace "
+"customization, use the Edit button located on the workspace page"
+msgstr ""
+"يتيح لك هذا المستند تعديل حقول محدودة. ولكل أنواع تخصيص مساحة العمل، استخدم زر "
+"التعديل الموجود في صفحة مساحة العمل"
+
+msgid "This document cannot be reverted"
+msgstr "لا يمكن التراجع عن هذا المستند"
+
+msgid "This document has been reverted"
+msgstr "تم التراجع عن هذا المستند"
+
+msgid "This value specifies the max number of rows that can be rendered in report view. "
+msgstr "تحدد هذه القيمة الحد الأقصى لعدد الصفوف التي يمكن عرضها في عرض التقرير. "
+
+msgid "To User"
+msgstr "إلى المستخدم"
+
+msgid "To manage your authorized third party apps"
+msgstr "لإدارة تطبيقات الجهات الخارجية المصرّح لها"
+
+#, python-brace-format
+msgid "Toggle Section: {0}"
+msgstr "طي/توسيع القسم: {0}"
+
+msgid "Top Performer"
+msgstr "الأفضل أداءً"
+
+msgid "Top Reviewer"
+msgstr "أفضل مُراجِع"
+
+#, python-brace-format
+msgid "Top {0}"
+msgstr "أفضل {0}"
+
+msgid "Type Distribution"
+msgstr "توزيع الأنواع"
+
+msgid "Uncaught Server Exception"
+msgstr "استثناء غير معالَج في الخادم"
+
+msgid "Unhide Workspace"
+msgstr "إظهار مساحة العمل"
+
+msgid "Unknown file encoding. Tried utf-8, windows-1250, windows-1252."
+msgstr "ترميز ملف غير معروف. جُرّبت utf-8 وwindows-1250 وwindows-1252."
+
+msgid "Unsubscribe Param"
+msgstr "معامل إلغاء الاشتراك"
+
+msgid "Update Details"
+msgstr "تحديث التفاصيل"
+
+msgid "Updates"
+msgstr "التحديثات"
+
+msgid "User Field"
+msgstr "حقل المستخدم"
+
+msgid "User Permissions created sucessfully"
+msgstr "أُنشئت أذونات المستخدم بنجاح"
+
+msgid "User Profile"
+msgstr "الملف الشخصي للمستخدم"
+
+#, python-brace-format
+msgid "User not allowed to delete {0}: {1}"
+msgstr "غير مسموح للمستخدم بحذف {0}: {1}"
+
+msgid "Users assigned to the reference document will get points."
+msgstr "سيحصل المستخدمون المُسنَد إليهم المستند المرجعي على النقاط."
+
+msgid "Value missing for"
+msgstr "قيمة مفقودة لـ"
+
+msgid "View Ref"
+msgstr "عرض المرجع"
+
+msgid "Worflow States Don't Exist"
+msgstr "حالات سير العمل غير موجودة"
+
+msgid ""
+"Workflows allow you to define custom rules for the approval process of a particular "
+"document in ERPNext. You can also set complex Workflow Rules and set approval "
+"conditions."
+msgstr ""
+"يتيح لك سير العمل تحديد قواعد مخصصة لعملية الموافقة على مستند معيّن في ERPNext. "
+"ويمكنك أيضًا ضبط قواعد سير عمل معقدة وتحديد شروط الموافقة."
+
+msgid "Workspace not found"
+msgstr "لم يتم العثور على مساحة العمل"
+
+#, python-brace-format
+msgid "Workspace {0} Created Successfully"
+msgstr "أُنشئت مساحة العمل {0} بنجاح"
+
+#, python-brace-format
+msgid "Workspace {0} Deleted Successfully"
+msgstr "حُذفت مساحة العمل {0} بنجاح"
+
+#, python-brace-format
+msgid "Workspace {0} Edited Successfully"
+msgstr "عُدّلت مساحة العمل {0} بنجاح"
+
+msgid "You can only edit your own private workspace."
+msgstr "يمكنك تعديل مساحة العمل الخاصة بك فقط."
+
+msgid "You cannot give review points to yourself"
+msgstr "لا يمكنك منح نقاط المراجعة لنفسك"
+
+msgid "You do not have enough points"
+msgstr "ليس لديك نقاط كافية"
+
+msgid "You do not have enough review points"
+msgstr "ليس لديك نقاط مراجعة كافية"
+
+#, python-brace-format
+msgid "You gained {0} point"
+msgstr "حصلت على {0} نقطة"
+
+#, python-brace-format
+msgid "You gained {0} points"
+msgstr "حصلت على {0} نقاط"
+
+msgid "Your website is all set up!"
+msgstr "اكتمل إعداد موقعك الإلكتروني!"
+
+#, python-brace-format
+msgid "gained by {0} via automatic rule {1}"
+msgstr "حصل عليها {0} عبر القاعدة التلقائية {1}"
+
+msgid "only."
+msgstr "فقط."
+
+#, python-brace-format
+msgid "via automatic rule {0} on {1}"
+msgstr "عبر القاعدة التلقائية {0} في {1}"
+
+#, python-brace-format
+msgid "{0} Modules"
+msgstr "وحدات {0}"
+
+#, python-brace-format
+msgid "{0} appreciated on {1}"
+msgstr "قدّر {0} في {1}"
+
+#, python-brace-format
+msgid "{0} appreciated your work on {1} with {2} point"
+msgstr "قدّر {0} عملك على {1} بـ {2} نقطة"
+
+#, python-brace-format
+msgid "{0} appreciated your work on {1} with {2} points"
+msgstr "قدّر {0} عملك على {1} بـ {2} نقاط"
+
+#, python-brace-format
+msgid "{0} appreciated {1}"
+msgstr "قدّر {0} {1}"
+
+#, python-brace-format
+msgid "{0} appreciation point for {1}"
+msgstr "{0} نقطة تقدير لـ {1}"
+
+#, python-brace-format
+msgid "{0} appreciation points for {1}"
+msgstr "{0} نقاط تقدير لـ {1}"
+
+#, python-brace-format
+msgid "{0} criticism point for {1}"
+msgstr "{0} نقطة انتقاد لـ {1}"
+
+#, python-brace-format
+msgid "{0} criticism points for {1}"
+msgstr "{0} نقاط انتقاد لـ {1}"
+
+#, python-brace-format
+msgid "{0} criticized on {1}"
+msgstr "انتقد {0} في {1}"
+
+#, python-brace-format
+msgid "{0} criticized your work on {1} with {2} point"
+msgstr "انتقد {0} عملك على {1} بـ {2} نقطة"
+
+#, python-brace-format
+msgid "{0} criticized your work on {1} with {2} points"
+msgstr "انتقد {0} عملك على {1} بـ {2} نقاط"
+
+#, python-brace-format
+msgid "{0} criticized {1}"
+msgstr "انتقد {0} {1}"
+
+#, python-brace-format
+msgid "{0} gained {1} point for {2} {3}"
+msgstr "حصل {0} على {1} نقطة مقابل {2} {3}"
+
+#, python-brace-format
+msgid "{0} gained {1} points"
+msgstr "حصل {0} على {1} نقاط"
+
+#, python-brace-format
+msgid "{0} gained {1} points for {2} {3}"
+msgstr "حصل {0} على {1} نقاط مقابل {2} {3}"
+
+#, python-brace-format
+msgid "{0} gave {1} points"
+msgstr "منح {0} {1} نقاط"
+
+#, python-brace-format
+msgid "{0} has no versions tracked."
+msgstr "لا توجد إصدارات متتبَّعة لـ {0}."
+
+#, python-brace-format
+msgid ""
+"{0} must begin and end with a letter and can only contain letters,\n"
+"\t\t\t\thyphen or underscore."
+msgstr ""
+"{0} يجب أن يبدأ وينتهي بحرف، ولا يحتوي إلا على أحرف\n"
+"\t\t\t\tأو شرطة أو شرطة سفلية."
+
+#, python-brace-format
+msgid "{0} reverted your point on {1}"
+msgstr "تراجع {0} عن نقطتك في {1}"
+
+#, python-brace-format
+msgid "{0} reverted your points on {1}"
+msgstr "تراجع {0} عن نقاطك في {1}"
+
+#, python-brace-format
+msgid "{0} reverted {1}"
+msgstr "تراجع {0} عن {1}"
+
+#, python-brace-format
+msgid "{} Active"
+msgstr "{} نشط"
+

@@ -9368,8 +9368,8 @@ msgid ""
 "No salary slip found to submit for the above selected criteria OR salary slip already"
 " submitted"
 msgstr ""
-"لم يتم العثور على قسيمة راتب لاعتمادها وفق المعايير المحددة أعلاه، أو أن قسيمة الراتب "
-"اعتُمدت بالفعل"
+"لم يتم العثور على قسيمة راتب لاعتمادها وفق المعايير المحددة أعلاه، أو أن قسيمة الراتب"
+" اعتُمدت بالفعل"
 
 #: frontend/src/views/salary_slip/Dashboard.vue:50
 msgid "No salary slips found"
@@ -20874,4 +20874,176 @@ msgstr "تاريخ الميلاد"
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "section"
 msgstr "القسم"
+
+msgid ""
+"<h3>Data Import</h3>\n"
+"\n"
+"Data import is the tool to migrate your existing data like Employee, Customer, "
+"Supplier, and a lot more to our ERPNext system.\n"
+"Go through the video for a detailed explanation of this tool."
+msgstr ""
+"<h3>استيراد البيانات</h3>\n"
+"\n"
+"استيراد البيانات هو الأداة التي تنقل بها بياناتك الحالية، مثل الموظفين والزبائن "
+"والموردين وغيرها الكثير، إلى نظام ERPNext.\n"
+"شاهد الفيديو لشرح مفصل لهذه الأداة."
+
+msgid ""
+"<h3>Employee</h3>\n"
+"\n"
+"An individual who works and is recognized for his rights and duties in your company "
+"is your Employee. You can manage the Employee master. It captures the demographic, "
+"personal and professional details, joining and leave details, etc."
+msgstr ""
+"<h3>الموظف</h3>\n"
+"\n"
+"الموظف هو كل فرد يعمل في شركتك وتُعترف له بحقوق وعليه واجبات. يمكنك إدارة سجل الموظف "
+"الذي يحفظ بياناته الديموغرافية والشخصية والمهنية، وتفاصيل الالتحاق والمغادرة، وغيرها."
+
+msgid ""
+"<h3>HR Settings</h3>\n"
+"\n"
+"Hr Settings consists of major settings related to Employee Lifecycle, Leave "
+"Management, etc. Click on Explore, to explore Hr Settings."
+msgstr ""
+"<h3>إعدادات الموارد البشرية</h3>\n"
+"\n"
+"تضم إعدادات الموارد البشرية أهم الإعدادات المتعلقة بدورة حياة الموظف وإدارة الإجازات "
+"وغيرها. انقر على استكشاف لاستكشاف إعدادات الموارد البشرية."
+
+msgid ""
+"<h3>Holiday List.</h3>\n"
+"\n"
+"Holiday List is a list which contains the dates of holidays. Most organizations have "
+"a standard Holiday List for their employees. However, some of them may have different"
+" holiday lists based on different Locations or Departments. In ERPNext, you can "
+"configure multiple Holiday Lists."
+msgstr ""
+"<h3>قائمة العطلات.</h3>\n"
+"\n"
+"قائمة العطلات قائمة تحتوي على تواريخ العطلات. لدى معظم المؤسسات قائمة عطلات قياسية "
+"لموظفيها، لكن بعضها قد يعتمد قوائم عطلات مختلفة حسب المواقع أو الأقسام. ويمكنك في "
+"ERPNext ضبط عدة قوائم عطلات."
+
+msgid ""
+"<h3>Leave Allocation</h3>\n"
+"\n"
+"Leave Allocation enables you to allocate a specific number of leaves of a particular "
+"type to an Employee so that, an employee will be able to create a Leave Application "
+"only if Leaves are allocated. "
+msgstr ""
+"<h3>تخصيص الإجازات</h3>\n"
+"\n"
+"يتيح لك تخصيص الإجازات منح الموظف عددًا محددًا من الإجازات من نوع معيّن، فلا يستطيع "
+"الموظف إنشاء طلب إجازة إلا إذا خُصصت له إجازات. "
+
+msgid ""
+"<h3>Leave Application</h3>\n"
+"\n"
+"Leave Application is a formal document created by an Employee to apply for Leaves for"
+" a particular time period based on there leave allocation and leave type according to"
+" there need."
+msgstr ""
+"<h3>طلب الإجازة</h3>\n"
+"\n"
+"طلب الإجازة مستند رسمي ينشئه الموظف لطلب إجازة لفترة محددة، بحسب الإجازات المخصصة له "
+"ونوع الإجازة الذي يحتاجه."
+
+msgid ""
+"<h3>Leave Type</h3>\n"
+"\n"
+"Leave type is defined based on many factors and features like encashment, earned "
+"leaves, partially paid, without pay and, a lot more. To check other options and to "
+"define your leave type click on Show Tour."
+msgstr ""
+"<h3>نوع الإجازة</h3>\n"
+"\n"
+"يُعرَّف نوع الإجازة بناءً على عوامل وخصائص كثيرة، مثل صرف البدل، والإجازات المكتسبة، "
+"والمدفوعة جزئيًا، وبدون أجر، وغيرها الكثير. للاطلاع على الخيارات الأخرى وتعريف نوع "
+"إجازتك، انقر على عرض الجولة."
+
+#, python-brace-format
+msgid ""
+"Advance Account is mandatory. Please set the <a "
+"href=\"/app/company/{0}#default_employee_advance_account\" target=\"_blank\">Default "
+"Employee Advance Account</a> in the Company record {0} and submit this document."
+msgstr ""
+"حساب السلفة إلزامي. يرجى تعيين <a "
+"href=\"/app/company/{0}#default_employee_advance_account\" target=\"_blank\">حساب "
+"سلفة الموظف الافتراضي</a> في سجل الشركة {0} ثم اعتماد هذا المستند."
+
+msgid "Attendance Dashboard"
+msgstr "لوحة معلومات الحضور"
+
+#, python-brace-format
+msgid ""
+"Cannot create Expense Claim for Employee Advance {0}. The advance currency {1} "
+"differs from the company's default currency {2}."
+msgstr ""
+"لا يمكن إنشاء مطالبة مصروفات لسلفة الموظف {0}. عملة السلفة {1} تختلف عن العملة "
+"الافتراضية للشركة {2}."
+
+#, python-brace-format
+msgid "Could not find any salary slip(s) for the employee {0}"
+msgstr "تعذّر العثور على أي قسيمة راتب للموظف {0}"
+
+msgid "Create & Assign Salary Structure"
+msgstr "إنشاء هيكل الراتب وتعيينه"
+
+msgid "Create Department"
+msgstr "إنشاء قسم"
+
+msgid "Create Designation"
+msgstr "إنشاء مسمى وظيفي"
+
+msgid "Create Leave Allocation"
+msgstr "إنشاء تخصيص إجازة"
+
+msgid "Create Leave Application"
+msgstr "إنشاء طلب إجازة"
+
+msgid "Employee Lifecycle Dashboard"
+msgstr "لوحة معلومات دورة حياة الموظف"
+
+#, python-brace-format
+msgid "Employee advance account {0} should be of type {1}"
+msgstr "يجب أن يكون حساب سلفة الموظف {0} من النوع {1}"
+
+msgid "Employee, Leaves, and more."
+msgstr "الموظفون، والإجازات، والمزيد."
+
+msgid "Expense Claims Dashboard"
+msgstr "لوحة معلومات مطالبات المصروفات"
+
+msgid "Explore"
+msgstr "استكشاف"
+
+msgid "Let's Set Up the Human Resource Module. "
+msgstr "لنُعِدّ وحدة الموارد البشرية. "
+
+msgid "Let's Set Up the Payroll Module. "
+msgstr "لنُعِدّ وحدة الرواتب. "
+
+msgid "Recruitment Dashboard"
+msgstr "لوحة معلومات التوظيف"
+
+msgid "Review Payroll Settings"
+msgstr "مراجعة إعدادات الرواتب"
+
+msgid "Salary, Compensation, and more."
+msgstr "الرواتب، والتعويضات، والمزيد."
+
+msgid "The Human Resource Module is all set up!"
+msgstr "اكتمل إعداد وحدة الموارد البشرية!"
+
+msgid "The Payroll Module is all set up!"
+msgstr "اكتمل إعداد وحدة الرواتب!"
+
+#, python-brace-format
+msgid ""
+"The selected currency {0} differs from the company's default currency {1}. This "
+"advance will not be available for Expense Claims. Do you want to proceed?"
+msgstr ""
+"العملة المحددة {0} تختلف عن العملة الافتراضية للشركة {1}. لن تكون هذه السلفة متاحة "
+"لمطالبات المصروفات. هل تريد المتابعة؟"
 
