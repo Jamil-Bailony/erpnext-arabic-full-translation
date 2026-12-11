@@ -428,7 +428,7 @@ msgstr ""
 msgid ""
 "A download link with your data will be sent to the email address associated with your"
 " account."
-msgstr "سيتم إرسال رابط تحميل لبياناتك إلى عنوان البريد الإلكتروني المرتبط بحسابك."
+msgstr "سيتم إرسال رابط تنزيل لبياناتك إلى عنوان البريد الإلكتروني المرتبط بحسابك."
 
 #. Description of the 'Software Version' (Data) field in DocType 'OAuth Client'
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
@@ -580,7 +580,7 @@ msgstr "يسمح بعرض عنوان URL الأساسي لمفتاح تسجيل 
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:52
 msgid "Allows printing or PDF download of documents."
-msgstr "يسمح بطباعة المستندات أو تحميلها بصيغة PDF."
+msgstr "يسمح بطباعة المستندات أو تنزيلها بصيغة PDF."
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:77
 msgid "Allows sharing document access with other users."
@@ -930,9 +930,7 @@ msgstr "يجب أن تعيد طريقة get_list المخصصة لـ {0} كائ�
 #: frappe/core/doctype/data_import/data_import.py:76
 #, python-brace-format
 msgid "Data Import is not allowed for {0}. Enable 'Allow Import' in DocType settings."
-msgstr ""
-"استيراد البيانات غير مسموح به لـ {0}. قم بتفعيل 'السماح بالاستيراد' في إعدادات نوع "
-"المستند."
+msgstr "استيراد البيانات غير مسموح به لـ {0}. فعّل 'السماح بالاستيراد' في إعدادات نوع المستند."
 
 #: frappe/public/js/frappe/form/controls/duration.js:27
 msgctxt "Duration"
@@ -1049,7 +1047,7 @@ msgstr ""
 
 #: frappe/core/doctype/prepared_report/prepared_report.js:49
 msgid "Download as CSV"
-msgstr "تحميل بتنسيق CSV"
+msgstr "تنزيل بتنسيق CSV"
 
 #: frappe/public/js/frappe/form/grid.js:238
 msgid "Duplicate row"
@@ -1357,15 +1355,15 @@ msgid ""
 "If enabled, only System Managers can upload public files. Other users can't see the "
 "checkbox <i>Is Private</i> in the upload dialog."
 msgstr ""
-"في حالة تمكينه، يمكن لمديري النظام فقط تحميل الملفات العامة. لن يتمكن المستخدمون "
-"الآخرون من رؤية خانة الاختيار <i>خاص</i> في حوار التحميل."
+"عند تفعيله، يمكن لمديري النظام فقط رفع الملفات العامة. لن يتمكن المستخدمون الآخرون من "
+"رؤية خانة الاختيار <i>خاص</i> في حوار الرفع."
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:83
 msgid ""
 "If the user enables the mask property for the phone number field, the value will be "
 "displayed in a masked format (e.g., 811XXXXXXX)."
 msgstr ""
-"إذا قام المستخدم بتمكين خاصية القناع لحقل رقم الهاتف، فسيتم عرض القيمة بتنسيق مقنع "
+"إذا قام المستخدم بتفعيل خاصية القناع لحقل رقم الهاتف، فسيتم عرض القيمة بتنسيق مقنع "
 "(مثلاً: 811XXXXXXX)."
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:63
@@ -1373,7 +1371,7 @@ msgid ""
 "If the user has access to Employee and Report is enabled, they can view Employee-"
 "based reports."
 msgstr ""
-"إذا كان لدى المستخدم حق الوصول إلى \"الموظف\" وتم تمكين \"التقرير\"، فيمكنه عرض "
+"إذا كان لدى المستخدم حق الوصول إلى \"الموظف\" وتم تفعيل \"التقرير\"، فيمكنه عرض "
 "التقارير القائمة على الموظفين."
 
 #: frappe/templates/emails/user_invitation_cancelled.html:8
@@ -1866,7 +1864,7 @@ msgstr "مديرو النظام فقط يمكنهم جعل هذا الملف ع�
 #. in DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Only allow System Managers to upload public files"
-msgstr "السماح لمديري النظام فقط بتحميل الملفات العامة"
+msgstr "السماح لمديري النظام فقط برفع الملفات العامة"
 
 #: frappe/public/js/frappe/ui/keyboard.js:367
 msgid "Open console"
@@ -1943,7 +1941,7 @@ msgstr "يرجى تحديد الحقل الذي سيتم إرفاق الملفا
 
 #: frappe/templates/emails/file_backup_notification.html:4
 msgid "Please use following links to download file backup."
-msgstr "يرجى استخدام الروابط التالية لتحميل نسخة الملفات الاحتياطية."
+msgstr "يرجى استخدام الروابط التالية لتنزيل نسخة الملفات الاحتياطية."
 
 #. Label of the policy_uri (Data) field in DocType 'OAuth Client'
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
@@ -2159,7 +2157,7 @@ msgstr "إرسال كـ HTML خام"
 
 #: frappe/public/js/frappe/file_uploader/FileUploader.vue:641
 msgid "Server error during upload. The file might be corrupted."
-msgstr "خطأ في الخادم أثناء التحميل. قد يكون الملف تالفاً."
+msgstr "خطأ في الخادم أثناء الرفع. قد يكون الملف تالفاً."
 
 #. Label of the session_created (Datetime) field in DocType 'User Session
 #. Display'
@@ -2307,7 +2305,7 @@ msgstr "ينشئ إجراءات في مهمة خلفية"
 
 #: frappe/core/doctype/user/user.js:515
 msgid "Store the API secret securely. It won't be displayed again."
-msgstr "قم بتخزين سر API بشكل آمن. لن يتم عرضه مرة أخرى."
+msgstr "خزّن سر API بشكل آمن. لن يتم عرضه مرة أخرى."
 
 #. Option for the 'Icon Style' (Select) field in DocType 'Desktop Settings'
 #: frappe/desk/doctype/desktop_settings/desktop_settings.json
@@ -2411,7 +2409,7 @@ msgid ""
 "The report you requested has been generated.<br><br>Click here to download:<br><a "
 "href='{0}'>{0}</a><br><br>This link will expire in {1} hours."
 msgstr ""
-"تم إنشاء التقرير الذي طلبته.<br><br>اضغط هنا للتحميل:<br><a "
+"تم إنشاء التقرير الذي طلبته.<br><br>اضغط هنا للتنزيل:<br><a "
 "href='{0}'>{0}</a><br><br>ستنتهي صلاحية هذا الرابط خلال {1} ساعة."
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:43
@@ -2478,7 +2476,7 @@ msgstr ""
 
 #: frappe/core/doctype/file/file.py:407
 msgid "This PDF cannot be uploaded as it contains unsafe content."
-msgstr "لا يمكن تحميل ملف PDF هذا لأنه يحتوي على محتوى غير آمن."
+msgstr "لا يمكن رفع ملف PDF هذا لأنه يحتوي على محتوى غير آمن."
 
 #: frappe/desk/doctype/number_card/number_card.js:484
 msgctxt "Number Card"
@@ -2486,8 +2484,8 @@ msgid ""
 "This card is visible only to Administrator and System Managers by default. Set a "
 "DocType to share with users who have read access."
 msgstr ""
-"هذه البطاقة مرئية فقط للمسؤول ومديري النظام بشكل افتراضي. قم بتعيين نوع مستند "
-"لمشاركتها مع المستخدمين الذين لديهم حق القراءة."
+"هذه البطاقة مرئية فقط للمسؤول ومديري النظام بشكل افتراضي. عيّن نوع مستند لمشاركتها مع "
+"المستخدمين الذين لديهم حق القراءة."
 
 #: frappe/core/doctype/submission_queue/submission_queue.py:171
 #, python-brace-format
@@ -2532,7 +2530,7 @@ msgstr "نصيحة: جرب الكونسول المنسدل الجديد باست
 #. 'Website Settings'
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "To use Google Indexing, enable <a href=\"/desk/google-settings\">Google Settings</a>."
-msgstr "لاستخدام أرشفة جوجل، قم بتمكين <a href=\"/desk/google-settings\">إعدادات جوجل</a>."
+msgstr "لاستخدام أرشفة جوجل، فعّل <a href=\"/desk/google-settings\">إعدادات جوجل</a>."
 
 #. Label of the token_endpoint_auth_method (Select) field in DocType 'OAuth
 #. Client'
@@ -2798,7 +2796,7 @@ msgstr "يمكنك أن تطلب من فريقك إعادة إرسال الدع�
 
 #: frappe/handler.py:184
 msgid "You can only upload JPG, PNG, GIF, PDF, TXT, CSV or Microsoft documents."
-msgstr "يمكنك فقط تحميل ملفات JPG أو PNG أو GIF أو PDF أو TXT أو CSV أو مستندات Microsoft."
+msgstr "يمكنك فقط رفع ملفات JPG أو PNG أو GIF أو PDF أو TXT أو CSV أو مستندات Microsoft."
 
 #: frappe/share.py:241
 #, python-brace-format
@@ -2868,7 +2866,7 @@ msgid ""
 "ready. Additionally, you will get notified when the file is available for download."
 msgstr ""
 "جارٍ إنشاء ملف CSV الخاص بك وسيظهر في قسم المرفقات بمجرد جاهزيته. بالإضافة إلى ذلك، "
-"ستتلقى إشعاراً عندما يكون الملف متاحاً للتحميل."
+"ستتلقى إشعاراً عندما يكون الملف متاحاً للتنزيل."
 
 #: frappe/desk/utils.py:105
 #, python-brace-format
@@ -2891,7 +2889,7 @@ msgid ""
 "Your report is being generated in the background. You will receive an email on {0} "
 "with a download link once it is ready."
 msgstr ""
-"جارٍ إنشاء تقريرك في الخلفية. ستتلقى بريداً إلكترونياً على {0} يحتوي على رابط تحميل "
+"جارٍ إنشاء تقريرك في الخلفية. ستتلقى بريداً إلكترونياً على {0} يحتوي على رابط تنزيل "
 "بمجرد جاهزيته."
 
 #. Option for the 'PDF Generator' (Select) field in DocType 'Print Format'
@@ -2903,7 +2901,7 @@ msgstr "كروم"
 
 #: frappe/public/js/frappe/ui/toolbar/awesome_bar.js:41
 msgid "esc"
-msgstr "هروب"
+msgstr "Esc"
 
 #: frappe/public/js/frappe/form/controls/link.js:626
 #: frappe/public/js/frappe/form/controls/link.js:631
@@ -3065,7 +3063,7 @@ msgstr "{0} قام بإزالة {1} من الصفوف من {2}"
 #: frappe/model/document.py:1851
 #, python-brace-format
 msgid "{0} row #{1}:"
-msgstr "{0} الصف رقم {1}:"
+msgstr "{0} الصف #{1}:"
 
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:304
 #, python-brace-format
@@ -3396,8 +3394,8 @@ msgid ""
 "<div class=\"alert\">Please don't update it as it can mess up your form. Use the "
 "Customize Form View and Custom Fields to set properties!</div>"
 msgstr ""
-"<div class=\"alert\">يرجى عدم تحديثه لأنه قد يتسبب في فوضى في النموذج الخاص بك. "
-"استخدم عرض تخصيص النموذج والحقول المخصصة لتعيين الخصائص!</div>"
+"<div class=\"alert\">يرجى عدم تحديثه لأنه قد يُفسد النموذج. استخدم «تخصيص النموذج» "
+"والحقول المخصصة لتعيين الخصائص!</div>"
 
 #. Content of the 'Help HTML' (HTML) field in DocType 'Document Naming
 #. Settings'
@@ -3446,44 +3444,44 @@ msgid ""
 "</div>\n"
 "<br>\n"
 msgstr ""
-"<div class=\"well\">\n"
-"    عدّل قائمة السلاسل في المربع. القواعد:\n"
-"    <ul>\n"
-"        <li>كل بادئة سلسلة في سطر جديد.</li>\n"
-"        <li>الأحرف الخاصة المسموح بها هي \"/\" و \"-\".</li>\n"
-"        <li>\n"
-"            اختياريًا، قم بتعيين عدد الأرقام في السلسلة باستخدام نقطة (.)\n"
-"            تليها علامات الهاش (#). على سبيل المثال، \".####\" تعني أن السلسلة\n"
-"            ستحتوي على أربعة أرقام. الافتراضي هو خمسة أرقام.\n"
-"        </li>\n"
-"        <li>\n"
-"            يمكنك أيضًا استخدام المتغيرات في اسم السلسلة عن طريق وضعها\n"
-"            بين نقاط (.)\n"
-"            <br>\n"
-"            المتغيرات المدعومة:\n"
-"            <ul>\n"
-"                <li><code>.YYYY.</code> - السنة بأربعة أرقام</li>\n"
-"                <li><code>.YY.</code> - السنة برقمين</li>\n"
-"                <li><code>.MM.</code> - الشهر</li>\n"
-"                <li><code>.DD.</code> - يوم الشهر</li>\n"
-"                <li><code>.WW.</code> - أسبوع السنة</li>\n"
-"                <li>\n"
-"                    <code>.{fieldname}.</code> - اسم الحقل في المستند، على سبيل "
-"المثال\n"
-"                    <code>branch</code>\n"
-"                </li>\n"
-"                <li><code>.FY.</code> - السنة المالية (يتطلب تثبيت ERPNext)</li>\n"
-"                <li><code>.ABBR.</code> - اختصار الشركة (يتطلب تثبيت ERPNext)</li>\n"
-"            </ul>\n"
-"        </li>\n"
-"    </ul>\n"
-"    أمثلة:\n"
-"    <ul>\n"
-"        <li>INV-</li>\n"
-"        <li>INV-10-</li>\n"
-"        <li>INVK-</li>\n"
-"        <li>INV-.YYYY.-.{branch}.-.MM.-.####</li>\n"
-"    </ul>\n"
+"<div class=\"well\">\n "
+"   عدّل قائمة السلاسل في المربع. القواعد:\n "
+"   <ul>\n "
+"       <li>كل بادئة سلسلة في سطر جديد.</li>\n "
+"       <li>الأحرف الخاصة المسموح بها هي \"/\" و \"-\".</li>\n "
+"       <li>\n "
+"           اختياريًا، عيّن عدد الأرقام في السلسلة باستخدام نقطة (.)\n "
+"           تليها علامات الهاش (#). على سبيل المثال، \".####\" تعني أن السلسلة\n "
+"           ستحتوي على أربعة أرقام. الافتراضي هو خمسة أرقام.\n "
+"       </li>\n "
+"       <li>\n "
+"           يمكنك أيضًا استخدام المتغيرات في اسم السلسلة عن طريق وضعها\n "
+"           بين نقاط (.)\n "
+"           <br>\n "
+"           المتغيرات المدعومة:\n "
+"           <ul>\n "
+"               <li><code>.YYYY.</code> - السنة بأربعة أرقام</li>\n "
+"               <li><code>.YY.</code> - السنة برقمين</li>\n "
+"               <li><code>.MM.</code> - الشهر</li>\n "
+"               <li><code>.DD.</code> - يوم الشهر</li>\n "
+"               <li><code>.WW.</code> - أسبوع السنة</li>\n "
+"               <li>\n "
+"                   <code>.{fieldname}.</code> - اسم الحقل في المستند، على سبيل "
+"المثال\n "
+"                   <code>branch</code>\n "
+"               </li>\n "
+"               <li><code>.FY.</code> - السنة المالية (يتطلب تثبيت ERPNext)</li>\n "
+"               <li><code>.ABBR.</code> - اختصار الشركة (يتطلب تثبيت ERPNext)</li>\n "
+"           </ul>\n "
+"       </li>\n "
+"   </ul>\n "
+"   أمثلة:\n "
+"   <ul>\n "
+"       <li>INV-</li>\n "
+"       <li>INV-10-</li>\n "
+"       <li>INVK-</li>\n "
+"       <li>INV-.YYYY.-.{branch}.-.MM.-.####</li>\n "
+"   </ul>\n"
 "</div>\n"
 "<br>\n"
 
@@ -3659,7 +3657,7 @@ msgid ""
 "context.project = frappe.get_doc(\"Project\", frappe.form_dict.name)\n"
 "</code></pre></div>"
 msgstr ""
-"<p>قم بتعيين السياق قبل عرض القالب. مثال:</p><p>\n"
+"<p>عيّن السياق قبل عرض القالب. مثال:</p><p>\n"
 "</p><div><pre><code>\n"
 "context.project = frappe.get_doc(\"Project\", frappe.form_dict.name)\n"
 "</code></pre></div>"
@@ -3744,7 +3742,7 @@ msgid ""
 "future update. Modify it using {0} instead."
 msgstr ""
 "<strong>تحذير:</strong> هذا الحقل تم إنشاؤه بواسطة النظام وقد يتم الكتابة فوقه في "
-"تحديث مستقبلي. قم بتعديله باستخدام {0} بدلاً من ذلك."
+"تحديث مستقبلي. عدّله باستخدام {0} بدلاً من ذلك."
 
 #. Option for the 'Condition' (Select) field in DocType 'Document Naming Rule
 #. Condition'
@@ -5597,7 +5595,7 @@ msgstr "هل أنت متأكد أنك تريد المتابعة؟"
 
 #: frappe/core/doctype/rq_job/rq_job_list.js:25
 msgid "Are you sure you want to re-enable scheduler?"
-msgstr "هل أنت متأكد أنك تريد إعادة تمكين المجدول؟"
+msgstr "هل أنت متأكد أنك تريد إعادة تفعيل المجدول؟"
 
 #: frappe/core/doctype/communication/communication.js:163
 #, python-brace-format
@@ -5645,8 +5643,8 @@ msgid ""
 "As a best practice, do not assign the same set of permission rule to different Roles."
 " Instead, set multiple Roles to the same User."
 msgstr ""
-"كأفضل ممارسة، لا تقم بتعيين نفس مجموعة قواعد الأذونات لأدوار مختلفة. بدلاً من ذلك، قم"
-" بتعيين أدوار متعددة لنفس المستخدم."
+"كأفضل ممارسة، لا تقم بتعيين نفس مجموعة قواعد الأذونات لأدوار مختلفة. بدلاً من ذلك، "
+"عيّن أدوار متعددة لنفس المستخدم."
 
 #: frappe/desk/form/assign_to.py:107
 msgid ""
@@ -6162,7 +6160,7 @@ msgstr "متابعة المستندات التي تنشئها تلقائيًا"
 
 #: frappe/automation/doctype/auto_repeat/auto_repeat.py:227
 msgid "Auto repeat failed. Please enable auto repeat after fixing the issues."
-msgstr "فشل التكرار التلقائي. يرجى تمكين التكرار التلقائي بعد إصلاح المشكلات."
+msgstr "فشل التكرار التلقائي. يرجى تفعيل التكرار التلقائي بعد إصلاح المشكلات."
 
 #. Option for the 'Type' (Select) field in DocType 'DocField'
 #. Option for the 'Field Type' (Select) field in DocType 'Custom Field'
@@ -6911,8 +6909,8 @@ msgid ""
 "Build your own reports, print formats, and dashboards. Create personalized workspaces"
 " for easier navigation"
 msgstr ""
-"قم ببناء تقاريرك الخاصة وتنسيقات الطباعة ولوحات المعلومات. أنشئ مساحات عمل مخصصة "
-"لتسهيل التنقل"
+"ابنِ تقاريرك الخاصة وتنسيقات الطباعة ولوحات المعلومات. أنشئ مساحات عمل مخصصة لتسهيل "
+"التنقل"
 
 #: frappe/workflow/doctype/workflow/workflow_list.js:18
 #, python-brace-format
@@ -7478,7 +7476,7 @@ msgstr "لا يمكن تعديل الحقول القياسية"
 #: frappe/automation/doctype/auto_repeat/auto_repeat.py:127
 #, python-brace-format
 msgid "Cannot enable {0} for a non-submittable doctype"
-msgstr "لا يمكن تمكين {0} لنوع مستند غير قابل للترحيل"
+msgstr "لا يمكن تفعيل {0} لنوع مستند غير قابل للترحيل"
 
 #: frappe/core/doctype/file/file.py:252
 #, python-brace-format
@@ -9144,7 +9142,7 @@ msgstr "إنشاء أو تحرير سير العمل"
 #: frappe/public/js/frappe/list/list_view.js:504
 #, python-brace-format
 msgid "Create your first {0}"
-msgstr "قم بإنشاء أول {0}"
+msgstr "أنشئ أول {0}"
 
 #: frappe/workflow/doctype/workflow/workflow.js:16
 msgid "Create your workflow visually using the Workflow Builder."
@@ -10047,7 +10045,7 @@ msgstr "الصفحة الرئيسية الافتراضية للبوابة"
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/custom/doctype/customize_form/customize_form.json
 msgid "Default Print Format"
-msgstr "صيغة الطباعة الافتراضية"
+msgstr "تنسيق الطباعة الافتراضي"
 
 #. Label of the default_print_language (Link) field in DocType 'Print Format'
 #: frappe/printing/doctype/print_format/print_format.json
@@ -10351,7 +10349,7 @@ msgstr "خيارات المحدد"
 msgid ""
 "Delimiter detection failed. Try to enable custom delimiters and adjust the delimiter "
 "options as per your data."
-msgstr "فشل اكتشاف المحدد. حاول تمكين المحددات المخصصة وضبط خيارات المحدد حسب بياناتك."
+msgstr "فشل اكتشاف المحدد. حاول تفعيل المحددات المخصصة وضبط خيارات المحدد حسب بياناتك."
 
 #: frappe/public/js/frappe/views/reports/report_utils.js:296
 msgid "Delimiter must be a single character"
@@ -10795,7 +10793,7 @@ msgstr "عدم إنشاء مستخدم جديد إذا لم يكن المستخ�
 
 #: frappe/public/js/frappe/form/grid.js:1177
 msgid "Do not edit headers which are preset in the template"
-msgstr "لا تقم بتحرير الرؤوس التي يتم ضبطها مسبقا في القالب"
+msgstr "لا تعدّل الترويسات المعيّنة مسبقًا في القالب"
 
 #: frappe/integrations/doctype/s3_backup_settings/s3_backup_settings.py:69
 #, python-brace-format
@@ -11450,7 +11448,7 @@ msgstr "تنزيل"
 #: frappe/public/js/frappe/views/reports/report_utils.js:237
 msgctxt "Export report"
 msgid "Download"
-msgstr "تحميل"
+msgstr "تنزيل"
 
 #. Label of a Link in the Tools Workspace
 #: frappe/automation/workspace/tools/tools.json frappe/desk/page/backups/backups.js:4
@@ -11518,7 +11516,7 @@ msgstr "اسحب وأفلت قسمًا هنا من علامة تبويب أخر�
 
 #: frappe/public/js/frappe/file_uploader/FileUploader.vue:14
 msgid "Drag and drop files here or upload from"
-msgstr "اسحب وأفلت الملفات هنا أو قم بالتحميل من"
+msgstr "اسحب وأفلت الملفات هنا أو ارفعها من"
 
 #: frappe/public/js/print_format_builder/ConfigureColumns.vue:76
 msgid ""
@@ -12231,7 +12229,7 @@ msgstr "تفعيل"
 #. 'Geolocation Settings'
 #: frappe/integrations/doctype/geolocation_settings/geolocation_settings.json
 msgid "Enable Address Autocompletion"
-msgstr "تمكين الإكمال التلقائي للعنوان"
+msgstr "تفعيل الإكمال التلقائي للعنوان"
 
 #: frappe/automation/doctype/auto_repeat/auto_repeat.py:119
 #, python-brace-format
@@ -12241,18 +12239,18 @@ msgstr "فعّل (السماح بالتكرار التلقائي) لنوع ال�
 #. Label of the enable_auto_reply (Check) field in DocType 'Email Account'
 #: frappe/email/doctype/email_account/email_account.json
 msgid "Enable Auto Reply"
-msgstr "تمكين الرد التلقائي"
+msgstr "تفعيل الرد التلقائي"
 
 #. Label of the enabled (Check) field in DocType 'S3 Backup Settings'
 #: frappe/integrations/doctype/s3_backup_settings/s3_backup_settings.json
 msgid "Enable Automatic Backup"
-msgstr "تمكين النسخ الاحتياطي التلقائي"
+msgstr "تفعيل النسخ الاحتياطي التلقائي"
 
 #. Label of the enable_automatic_linking (Check) field in DocType 'Email
 #. Account'
 #: frappe/email/doctype/email_account/email_account.json
 msgid "Enable Automatic Linking in Documents"
-msgstr "تمكين الربط التلقائي في المستندات"
+msgstr "تفعيل الربط التلقائي في المستندات"
 
 #. Label of the enable_comments (Check) field in DocType 'Web Page'
 #: frappe/website/doctype/web_page/web_page.json
@@ -12262,31 +12260,31 @@ msgstr "تفعيل التعليقات"
 #. Label of the enable_email_notification (Check) field in DocType 'Blog Post'
 #: frappe/website/doctype/blog_post/blog_post.json
 msgid "Enable Email Notification"
-msgstr "تمكين إشعار البريد الإلكتروني"
+msgstr "تفعيل إشعار البريد الإلكتروني"
 
 #. Label of the enable_email_notifications (Check) field in DocType
 #. 'Notification Settings'
 #: frappe/desk/doctype/notification_settings/notification_settings.json
 msgid "Enable Email Notifications"
-msgstr "تمكين إشعارات البريد الإلكتروني"
+msgstr "تفعيل إشعارات البريد الإلكتروني"
 
 #: frappe/integrations/doctype/google_calendar/google_calendar.py:106
 #: frappe/integrations/doctype/google_contacts/google_contacts.py:36
 #: frappe/website/doctype/website_settings/website_settings.py:129
 msgid "Enable Google API in Google Settings."
-msgstr "تمكين Google API في إعدادات Google."
+msgstr "تفعيل Google API في إعدادات Google."
 
 #. Label of the enable_google_indexing (Check) field in DocType 'Website
 #. Settings'
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Enable Google indexing"
-msgstr "تمكين فهرسة جوجل"
+msgstr "تفعيل فهرسة جوجل"
 
 #. Label of the enable_incoming (Check) field in DocType 'Email Account'
 #: frappe/email/doctype/email_account/email_account.json
 #: frappe/email/doctype/email_account/email_account.py:224
 msgid "Enable Incoming"
-msgstr "تمكين الوارد"
+msgstr "تفعيل الوارد"
 
 #. Label of the enable_onboarding (Check) field in DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
@@ -12299,40 +12297,40 @@ msgstr "تفعيل الإعداد الأولي"
 #: frappe/email/doctype/email_account/email_account.json
 #: frappe/email/doctype/email_account/email_account.py:232
 msgid "Enable Outgoing"
-msgstr "تمكين البريد الصادر"
+msgstr "تفعيل البريد الصادر"
 
 #. Label of the enable_password_policy (Check) field in DocType 'System
 #. Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Enable Password Policy"
-msgstr "تمكين سياسة كلمة المرور"
+msgstr "تفعيل سياسة كلمة المرور"
 
 #. Label of the enable_prepared_report (Check) field in DocType 'Role
 #. Permission for Page and Report'
 #: frappe/core/doctype/role_permission_for_page_and_report/role_permission_for_page_and_report.json
 msgid "Enable Prepared Report"
-msgstr "تمكين التقرير المعد"
+msgstr "تفعيل التقرير المعد"
 
 #. Label of the enable_print_server (Check) field in DocType 'Print Settings'
 #: frappe/printing/doctype/print_settings/print_settings.json
 msgid "Enable Print Server"
-msgstr "تمكين خادم الطباعة"
+msgstr "تفعيل خادم الطباعة"
 
 #. Label of the enable_push_notification_relay (Check) field in DocType 'Push
 #. Notification Settings'
 #: frappe/integrations/doctype/push_notification_settings/push_notification_settings.json
 msgid "Enable Push Notification Relay"
-msgstr "تمكين ترحيل إشعارات الدفع"
+msgstr "تفعيل خادم وسيط الإشعارات الفورية"
 
 #. Label of the enable_rate_limit (Check) field in DocType 'Server Script'
 #: frappe/core/doctype/server_script/server_script.json
 msgid "Enable Rate Limit"
-msgstr "تمكين حد المعدل"
+msgstr "تفعيل حد المعدل"
 
 #. Label of the enable_raw_printing (Check) field in DocType 'Print Settings'
 #: frappe/printing/doctype/print_settings/print_settings.json
 msgid "Enable Raw Printing"
-msgstr "تمكين الطباعة الخام"
+msgstr "تفعيل الطباعة الخام"
 
 #: frappe/core/doctype/report/report.js:39
 msgid "Enable Report"
@@ -12341,11 +12339,11 @@ msgstr "تفعيل التقرير"
 #. Label of the enable_scheduler (Check) field in DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Enable Scheduled Jobs"
-msgstr "تمكين المهام المجدولة"
+msgstr "تفعيل المهام المجدولة"
 
 #: frappe/core/doctype/rq_job/rq_job_list.js:23
 msgid "Enable Scheduler"
-msgstr "تمكين المجدول"
+msgstr "تفعيل المجدول"
 
 #. Label of the enable_security (Check) field in DocType 'Webhook'
 #: frappe/integrations/doctype/webhook/webhook.json
@@ -12356,16 +12354,16 @@ msgstr "تفعيل الأمان"
 #. Key'
 #: frappe/integrations/doctype/social_login_key/social_login_key.json
 msgid "Enable Social Login"
-msgstr "تمكين تسجيل الدخول الاجتماعي"
+msgstr "تفعيل تسجيل الدخول الاجتماعي"
 
 #. Label of the enable_social_sharing (Check) field in DocType 'Blog Settings'
 #: frappe/website/doctype/blog_settings/blog_settings.json
 msgid "Enable Social Sharing"
-msgstr "تمكين المشاركة الاجتماعية"
+msgstr "تفعيل المشاركة الاجتماعية"
 
 #: frappe/website/doctype/website_settings/website_settings.js:139
 msgid "Enable Tracking Page Views"
-msgstr "تمكين تتبع مشاهدات الصفحة"
+msgstr "تفعيل تتبع مشاهدات الصفحة"
 
 #. Label of the enable_two_factor_auth (Check) field in DocType 'System
 #. Settings'
@@ -12385,7 +12383,7 @@ msgstr "فعّل وضع المطوّر لإنشاء قالب ويب قياسي"
 #. 'Blog Post'
 #: frappe/website/doctype/blog_post/blog_post.json
 msgid "Enable email notification for any comment or likes received on your Blog Post."
-msgstr "تمكين إشعار البريد الإلكتروني لأي تعليق أو إعجاب يتم تلقيه على منشور مدونتك."
+msgstr "تفعيل إشعار البريد الإلكتروني لأي تعليق أو إعجاب يتم تلقيه على منشور مدونتك."
 
 #. Description of the 'Modal Trigger' (Check) field in DocType 'Form Tour
 #. Step'
@@ -12394,14 +12392,14 @@ msgid ""
 "Enable if on click\n"
 "opens modal."
 msgstr ""
-"تمكين إذا كان عند النقر\n"
+"تفعيل إذا كان عند النقر\n"
 "يفتح نافذة منبثقة."
 
 #. Label of the enable_view_tracking (Check) field in DocType 'Website
 #. Settings'
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Enable in-app website tracking"
-msgstr "تمكين تتبع الموقع داخل التطبيق"
+msgstr "تفعيل تتبع الموقع داخل التطبيق"
 
 #. Label of the enabled (Check) field in DocType 'Language'
 #. Label of the enabled (Check) field in DocType 'User'
@@ -12431,7 +12429,7 @@ msgstr "مفعّل"
 
 #: frappe/core/doctype/rq_job/rq_job_list.js:29
 msgid "Enabled Scheduler"
-msgstr "تم تمكين المجدول"
+msgstr "تم تفعيل المجدول"
 
 #: frappe/email/doctype/email_account/email_account.py:1014
 #, python-brace-format
@@ -12444,14 +12442,14 @@ msgstr "فُعّل صندوق الوارد للمستخدم {0}"
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/custom/doctype/customize_form/customize_form.json
 msgid "Enables Calendar and Gantt views."
-msgstr "يمكّن عروض التقويم وجانت."
+msgstr "يفعّل عروض التقويم وجانت."
 
 #: frappe/email/doctype/email_account/email_account.js:295
 msgid ""
 "Enabling auto reply on an incoming email account will send automated replies to all "
 "the synchronized emails. Do you wish to continue?"
 msgstr ""
-"سيؤدي تمكين الرد التلقائي على حساب بريد إلكتروني وارد إلى إرسال ردود آلية إلى جميع "
+"سيؤدي تفعيل الرد التلقائي على حساب بريد إلكتروني وارد إلى إرسال ردود آلية إلى جميع "
 "رسائل البريد الإلكتروني المتزامنة. هل ترغب في المتابعة؟"
 
 #. Description of a DocType
@@ -12461,7 +12459,7 @@ msgid ""
 "notifications for all installed apps through Firebase Cloud Messaging. This server "
 "only stores user tokens and error logs, and no messages are saved."
 msgstr ""
-"سيؤدي تمكين هذا إلى تسجيل موقعك على خادم ترحيل مركزي لإرسال إشعارات الدفع لجميع "
+"سيؤدي تفعيل هذا إلى تسجيل موقعك على خادم وسيط مركزي لإرسال الإشعارات الفورية لجميع "
 "التطبيقات المثبتة من خلال Firebase Cloud Messaging. يخزن هذا الخادم رموز المستخدم "
 "وسجلات الأخطاء فقط، ولا يتم حفظ أي رسائل."
 
@@ -12473,7 +12471,7 @@ msgid ""
 "notifications for all installed apps through Firebase Cloud Messaging. This server "
 "only stores user tokens and error logs, and no messages are saved. "
 msgstr ""
-"سيؤدي تمكين هذا إلى تسجيل موقعك على خادم ترحيل مركزي لإرسال إشعارات الدفع لجميع "
+"سيؤدي تفعيل هذا إلى تسجيل موقعك على خادم وسيط مركزي لإرسال الإشعارات الفورية لجميع "
 "التطبيقات المثبتة من خلال Firebase Cloud Messaging. يخزن هذا الخادم رموز المستخدم "
 "وسجلات الأخطاء فقط، ولا يتم حفظ أي رسائل. "
 
@@ -12483,7 +12481,7 @@ msgstr ""
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/custom/doctype/customize_form/customize_form.json
 msgid "Enabling this will submit documents in background"
-msgstr "سيؤدي تمكين هذا إلى ترحيل المستندات في الخلفية"
+msgstr "سيؤدي تفعيل هذا إلى ترحيل المستندات في الخلفية"
 
 #. Label of the encrypt_backup (Check) field in DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
@@ -12548,7 +12546,7 @@ msgstr "ينتهي في"
 #. Option for the 'Type' (Select) field in DocType 'Notification Log'
 #: frappe/desk/doctype/notification_log/notification_log.json
 msgid "Energy Point"
-msgstr "نقطة الطاقة"
+msgstr "نقطة طاقة"
 
 #. Label of the enqueued_by (Data) field in DocType 'Submission Queue'
 #: frappe/core/doctype/submission_queue/submission_queue.json
@@ -13209,7 +13207,7 @@ msgstr "فشل حذف {0} مستندات: {1}"
 #: frappe/core/doctype/rq_job/rq_job_list.js:33
 #, python-brace-format
 msgid "Failed to enable scheduler: {0}"
-msgstr "فشل تمكين المجدول: {0}"
+msgstr "فشل تفعيل المجدول: {0}"
 
 #: frappe/email/doctype/notification/notification.py:99
 #: frappe/integrations/doctype/webhook/webhook.py:127
@@ -13498,7 +13496,7 @@ msgstr "اسم الحقل '{0}' يتعارض مع {1} بالاسم {2} في {3}"
 #: frappe/core/doctype/doctype/doctype.py:1075
 #, python-brace-format
 msgid "Fieldname called {0} must exist to enable autonaming"
-msgstr "يجب أن يكون اسم الحقل المسمى {0} موجودًا لتمكين التسمية التلقائية"
+msgstr "يجب أن يكون اسم الحقل المسمى {0} موجودًا لتفعيل التسمية التلقائية"
 
 #: frappe/database/schema.py:127 frappe/database/schema.py:363
 #, python-brace-format
@@ -13570,7 +13568,7 @@ msgstr "يجب تعيين حقول `file_name` أو `file_url` للملف"
 
 #: frappe/model/db_query.py:144
 msgid "Fields must be a list or tuple when as_list is enabled"
-msgstr "يجب أن تكون الحقول قائمة أو صفًا عند تمكين as_list"
+msgstr "يجب أن تكون الحقول قائمة أو صفًا عند تفعيل as_list"
 
 #. Description of the 'Search Fields' (Data) field in DocType 'Customize Form'
 #: frappe/custom/doctype/customize_form/customize_form.json
@@ -13898,7 +13896,7 @@ msgstr "يجب أن يكون عمود البيانات الأول فارغًا."
 
 #: frappe/website/doctype/website_slideshow/website_slideshow.js:7
 msgid "First set the name and save the record."
-msgstr "أولا قم بتعيين الاسم وحفظ السجل."
+msgstr "عيّن الاسم أولًا ثم احفظ السجل."
 
 #: frappe/public/js/workflow_builder/WorkflowBuilder.vue:304
 msgid "Fit"
@@ -14945,7 +14943,7 @@ msgstr "منتقي Google Drive"
 #. Settings'
 #: frappe/integrations/doctype/google_settings/google_settings.json
 msgid "Google Drive Picker Enabled"
-msgstr "تمكين منتقي Google Drive"
+msgstr "تفعيل منتقي Google Drive"
 
 #. Label of the font (Data) field in DocType 'Print Format'
 #. Label of the google_font (Data) field in DocType 'Website Theme'
@@ -15798,14 +15796,14 @@ msgid ""
 "If enabled,  user can login from any IP Address using Two Factor Auth, this can also "
 "be set for all users in System Settings"
 msgstr ""
-"في حالة التمكين، يمكن للمستخدم تسجيل الدخول من أي عنوان IP باستخدام المصادقة "
+"في حالة التفعيل، يمكن للمستخدم تسجيل الدخول من أي عنوان IP باستخدام المصادقة "
 "الثنائية، كما يمكن تعيين ذلك لجميع المستخدمين في إعدادات النظام"
 
 #. Description of the 'Anonymous responses' (Check) field in DocType 'Web
 #. Form'
 #: frappe/website/doctype/web_form/web_form.json
 msgid "If enabled, all responses on the web form will be submitted anonymously"
-msgstr "إذا تم تمكينه، سيتم إرسال جميع الردود على نموذج الويب بشكل مجهول"
+msgstr "عند تفعيله، سيتم إرسال جميع الردود على نموذج الويب بشكل مجهول"
 
 #. Description of the 'Bypass restricted IP Address check If Two Factor Auth
 #. Enabled' (Check) field in DocType 'System Settings'
@@ -15820,18 +15818,18 @@ msgstr ""
 #. Description of the 'Track Changes' (Check) field in DocType 'DocType'
 #: frappe/core/doctype/doctype/doctype.json
 msgid "If enabled, changes to the document are tracked and shown in timeline"
-msgstr "في حالة التمكين، يتم تعقب التغييرات في المستند وعرضها في المخطط الزمني"
+msgstr "في حالة التفعيل، يتم تعقب التغييرات في المستند وعرضها في المخطط الزمني"
 
 #. Description of the 'Track Views' (Check) field in DocType 'DocType'
 #: frappe/core/doctype/doctype/doctype.json
 msgid "If enabled, document views are tracked, this can happen multiple times"
-msgstr "في حالة التمكين، يتم تعقب طرق عرض المستندات، وقد يحدث ذلك عدة مرات"
+msgstr "في حالة التفعيل، يتم تعقب طرق عرض المستندات، وقد يحدث ذلك عدة مرات"
 
 #. Description of the 'Track Seen' (Check) field in DocType 'DocType'
 #: frappe/core/doctype/doctype/doctype.json
 msgid "If enabled, the document is marked as seen, the first time a user opens it"
 msgstr ""
-"في حالة التمكين، يتم تمييز المستند على أنه مرئي، وهي المرة الأولى التي يقوم فيها "
+"في حالة التفعيل، يتم تمييز المستند على أنه مرئي، وهي المرة الأولى التي يقوم فيها "
 "المستخدم بفتحها"
 
 #. Description of the 'Send System Notification' (Check) field in DocType
@@ -15841,7 +15839,7 @@ msgid ""
 "If enabled, the notification will show up in the notifications dropdown on the top "
 "right corner of the navigation bar."
 msgstr ""
-"في حالة التمكين، سيظهر الإشعار في القائمة المنسدلة للإشعارات أعلى الزاوية اليمنى من "
+"في حالة التفعيل، سيظهر الإشعار في القائمة المنسدلة للإشعارات أعلى الزاوية اليمنى من "
 "شريط التنقل."
 
 #. Description of the 'Enable Password Policy' (Check) field in DocType
@@ -15852,8 +15850,8 @@ msgid ""
 "If enabled, the password strength will be enforced based on the Minimum Password "
 "Score value. A value of 1 being very weak and 4 being very strong."
 msgstr ""
-"إذا تم تمكينه، سيتم فرض قوة كلمة المرور بناءً على قيمة الحد الأدنى لدرجة كلمة المرور."
-" قيمة 1 تعني ضعيفًا جدًا و 4 تعني قويًا جدًا."
+"عند تفعيله، سيتم فرض قوة كلمة المرور بناءً على قيمة الحد الأدنى لدرجة كلمة المرور. "
+"قيمة 1 تعني ضعيفًا جدًا و 4 تعني قويًا جدًا."
 
 #. Description of the 'Bypass Two Factor Auth for users who login from
 #. restricted IP Address' (Check) field in DocType 'System Settings'
@@ -15862,7 +15860,7 @@ msgid ""
 "If enabled, users who login from Restricted IP Address, won't be prompted for Two "
 "Factor Auth"
 msgstr ""
-"في حالة التمكين، لن تتم مطالبة المستخدمين الذين يقومون بتسجيل الدخول من عنوان IP "
+"في حالة التفعيل، لن تتم مطالبة المستخدمين الذين يقومون بتسجيل الدخول من عنوان IP "
 "المقيد بـ Two Factor Auth"
 
 #. Description of the 'Notify Users On Every Login' (Check) field in DocType
@@ -15872,8 +15870,8 @@ msgid ""
 "If enabled, users will be notified every time they login. If not enabled, users will "
 "only be notified once."
 msgstr ""
-"إذا تم تمكينه، فسيتم إشعار المستخدمين في كل مرة يسجلون فيها الدخول. إذا لم يتم "
-"تمكينه، فسيتم إشعار المستخدمين مرة واحدة فقط."
+"عند تفعيله، فسيتم إشعار المستخدمين في كل مرة يسجلون فيها الدخول. إذا لم يتم تفعيله، "
+"فسيتم إشعار المستخدمين مرة واحدة فقط."
 
 #. Description of the 'Backup Path' (Data) field in DocType 'S3 Backup
 #. Settings'
@@ -16150,7 +16148,7 @@ msgstr "يتم انتحال شخصية {0}"
 
 #: frappe/core/doctype/log_settings/log_settings.py:56
 msgid "Implement `clear_old_logs` method to enable auto error clearing."
-msgstr "قم بتنفيذ طريقة `clear_old_logs` لتمكين مسح الأخطاء التلقائي."
+msgstr "نفّذ طريقة `clear_old_logs` لتفعيل مسح الأخطاء التلقائي."
 
 #. Option for the 'Grant Type' (Select) field in DocType 'OAuth Client'
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
@@ -17285,7 +17283,7 @@ msgstr "نوع العنصر"
 
 #: frappe/utils/nestedset.py:229
 msgid "Item cannot be added to its own descendants"
-msgstr "البند لا يمكن أن تضاف إلى أحفادها"
+msgstr "لا يمكن إضافة العنصر إلى العناصر المتفرعة منه"
 
 #. Option for the 'Print Format Type' (Select) field in DocType 'Print Format'
 #: frappe/printing/doctype/print_format/print_format.json
@@ -18589,7 +18587,7 @@ msgstr "سجّل الدخول واعرض في المتصفح"
 #: frappe/website/doctype/web_form/web_form.js:367
 #, python-brace-format
 msgid "Login is required to see web form list view. Enable {0} to see list settings"
-msgstr "تسجيل الدخول مطلوب لرؤية عرض قائمة نموذج الويب. قم بتمكين {0} لرؤية إعدادات القائمة"
+msgstr "تسجيل الدخول مطلوب لرؤية عرض قائمة نموذج الويب. فعّل {0} لرؤية إعدادات القائمة"
 
 #: frappe/templates/includes/login/login.js:69
 msgid "Login link sent to your email"
@@ -18710,7 +18708,7 @@ msgstr "يبدو أنك لم تغير القيمة"
 
 #: frappe/www/third_party_apps.html:59
 msgid "Looks like you haven’t added any third party apps."
-msgstr "يبدو أنك لم تقم بإضافة أي تطبيقات طرف ثالث."
+msgstr "يبدو أنك لم تُضف أي تطبيقات طرف ثالث."
 
 #: frappe/public/js/frappe/ui/notifications/notifications.js:315
 msgid "Looks like you haven’t received any notifications."
@@ -19310,7 +19308,7 @@ msgstr "الطريقة مطلوبة لإنشاء بطاقة رقمية"
 #. Option for the 'Position' (Select) field in DocType 'Form Tour Step'
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
 msgid "Mid Center"
-msgstr "وسط المركز"
+msgstr "المنتصف"
 
 #. Label of the middle_name (Data) field in DocType 'Contact'
 #. Label of the middle_name (Data) field in DocType 'User'
@@ -20194,7 +20192,7 @@ msgstr "تتوفر {} إصدارات جديدة للتطبيقات التالي�
 #: frappe/core/doctype/user/user.py:802
 #, python-brace-format
 msgid "Newly created user {0} has no roles enabled."
-msgstr "المستخدم الذي تم إنشاؤه حديثًا {0} ليس لديه أي أدوار ممكّنة."
+msgstr "المستخدم الذي تم إنشاؤه حديثًا {0} ليس لديه أي أدوار مفعّلة."
 
 #. Label of a Card Break in the Tools Workspace
 #. Label of a Link in the Tools Workspace
@@ -20488,7 +20486,7 @@ msgstr "لا يوجد طابعة متاحة."
 
 #: frappe/core/doctype/rq_worker/rq_worker_list.js:3
 msgid "No RQ Workers connected. Try restarting the bench."
-msgstr "لا توجد وحدات عمل RQ متصلة. حاول إعادة تشغيل المقعد."
+msgstr "لا توجد وحدات عمل RQ متصلة. حاول إعادة تشغيل bench."
 
 #: frappe/public/js/frappe/form/link_selector.js:135
 msgid "No Results"
@@ -20911,7 +20909,7 @@ msgstr "غير مسموح لـ {0}: {1}"
 msgid ""
 "Not allowed to attach {0} document, please enable Allow Print For {0} in Print "
 "Settings"
-msgstr "غير مسموح بإرفاق مستند {0}، يرجى تمكين السماح بالطباعة لـ {0} في إعدادات الطباعة"
+msgstr "غير مسموح بإرفاق مستند {0}، يرجى تفعيل السماح بالطباعة لـ {0} في إعدادات الطباعة"
 
 #: frappe/core/doctype/doctype/doctype.py:334
 msgid "Not allowed to create custom Virtual DocType."
@@ -20939,7 +20937,7 @@ msgstr "ليس في وضع المطوّر"
 
 #: frappe/core/doctype/doctype/doctype.py:329
 msgid "Not in Developer Mode! Set in site_config.json or make 'Custom' DocType."
-msgstr "ليس في وضع المطور! يقع في site_config.json أو جعل نوع المستند \"مخصص\"."
+msgstr "لست في وضع المطوّر! فعّله في site_config.json أو اجعل نوع المستند «مخصصًا»."
 
 #: frappe/core/doctype/system_settings/system_settings.py:212
 #: frappe/public/js/frappe/request.js:159 frappe/public/js/frappe/request.js:170
@@ -21306,7 +21304,7 @@ msgid ""
 "OAuth has been enabled but not authorised. Please use \"Authorise API Access\" button"
 " to do the same."
 msgstr ""
-"تم تمكين OAuth ولكن لم يتم تفويضه. يرجى استخدام زر \"تفويض الوصول إلى API\" للقيام "
+"تم تفعيل OAuth ولكن لم يتم تفويضه. يرجى استخدام زر \"تفويض الوصول إلى API\" للقيام "
 "بذلك."
 
 #. Option for the 'Method' (Select) field in DocType 'Recorder'
@@ -21562,7 +21560,7 @@ msgstr "مسموح فقط بتصدير التخصيصات في وضع المطو
 #. Settings'
 #: frappe/integrations/doctype/s3_backup_settings/s3_backup_settings.json
 msgid "Only change this if you want to use other S3 compatible object storage backends."
-msgstr "قم بتغيير هذا فقط إذا كنت تريد استخدام وحدات تخزين كائنات أخرى متوافقة مع S3."
+msgstr "غيّر هذا فقط إذا كنت تريد استخدام وحدات تخزين كائنات أخرى متوافقة مع S3."
 
 #: frappe/model/document.py:1231
 msgid "Only draft documents can be discarded"
@@ -22875,7 +22873,7 @@ msgid ""
 "Please enable atleast one Social Login Key or LDAP or Login With Email Link before "
 "disabling username/password based login."
 msgstr ""
-"يرجى تمكين مفتاح تسجيل دخول اجتماعي واحد على الأقل أو LDAP أو رابط تسجيل الدخول "
+"يرجى تفعيل مفتاح تسجيل دخول اجتماعي واحد على الأقل أو LDAP أو رابط تسجيل الدخول "
 "بالبريد الإلكتروني قبل تعطيل تسجيل الدخول المستند إلى اسم المستخدم/كلمة المرور."
 
 #: frappe/desk/doctype/notification_log/notification_log.js:45
@@ -22894,7 +22892,7 @@ msgstr "يرجى السماح بالنوافذ المنبثقة في متصفح�
 #: frappe/integrations/google_oauth.py:53
 #, python-brace-format
 msgid "Please enable {} before continuing."
-msgstr "يرجى تمكين {} قبل المتابعة."
+msgstr "يرجى تفعيل {} قبل المتابعة."
 
 #: frappe/utils/oauth.py:191
 msgid "Please ensure that your profile has an email address"
@@ -22914,11 +22912,11 @@ msgstr "يرجى إدخال عنوان URL الأساسي"
 
 #: frappe/integrations/doctype/social_login_key/social_login_key.py:86
 msgid "Please enter Client ID before social login is enabled"
-msgstr "يرجى إدخال معرف العميل قبل تمكين تسجيل الدخول الاجتماعي"
+msgstr "يرجى إدخال معرف العميل قبل تفعيل تسجيل الدخول الاجتماعي"
 
 #: frappe/integrations/doctype/social_login_key/social_login_key.py:89
 msgid "Please enter Client Secret before social login is enabled"
-msgstr "يرجى إدخال العميل السري قبل تمكين تسجيل الدخول الاجتماعي"
+msgstr "يرجى إدخال العميل السري قبل تفعيل تسجيل الدخول الاجتماعي"
 
 #: frappe/integrations/doctype/connected_app/connected_app.js:8
 msgid "Please enter OpenID Configuration URL"
@@ -23799,8 +23797,8 @@ msgid ""
 "one allowed file type. If unset, all file extensions are allowed. Example: "
 "<br>CSV<br>JPG<br>PNG"
 msgstr ""
-"قدم قائمة بامتدادات الملفات المسموح بها لتحميل الملفات. يجب أن يحتوي كل سطر على نوع "
-"ملف واحد مسموح به. إذا لم يتم تعيينه، فسيتم السماح بجميع امتدادات الملفات. مثال: "
+"قدم قائمة بامتدادات الملفات المسموح بها لرفع الملفات. يجب أن يحتوي كل سطر على نوع ملف "
+"واحد مسموح به. إذا لم يتم تعيينه، فسيتم السماح بجميع امتدادات الملفات. مثال: "
 "<br>CSV<br>JPG<br>PNG"
 
 #. Label of the provider (Data) field in DocType 'User Social Login'
@@ -24769,13 +24767,13 @@ msgstr "مرفوض"
 
 #: frappe/integrations/doctype/push_notification_settings/push_notification_settings.py:30
 msgid "Relay Server URL missing"
-msgstr "رابط خادم الترحيل (Relay) مفقود"
+msgstr "رابط الخادم الوسيط (Relay) مفقود"
 
 #. Label of the section_break_qgjr (Section Break) field in DocType 'Push
 #. Notification Settings'
 #: frappe/integrations/doctype/push_notification_settings/push_notification_settings.json
 msgid "Relay Settings"
-msgstr "إعدادات الترحيل"
+msgstr "إعدادات الخادم الوسيط"
 
 #. Group in Package's connections
 #: frappe/core/doctype/package/package.json
@@ -25206,7 +25204,7 @@ msgstr "لم يتم حفظ التقرير (كانت هناك أخطاء)"
 
 #: frappe/public/js/frappe/views/reports/query_report.js:1940
 msgid "Report with more than 10 columns looks better in Landscape mode."
-msgstr "التقرير مع أكثر من 10 أعمدة تبدو أفضل في وضع أفقي."
+msgstr "يبدو التقرير الذي يحتوي على أكثر من 10 أعمدة أفضل في الوضع الأفقي."
 
 #: frappe/public/js/frappe/ui/toolbar/search_utils.js:251
 #: frappe/public/js/frappe/ui/toolbar/search_utils.js:252
@@ -25881,7 +25879,7 @@ msgstr "الصف {0}: غير مسموح بإلغاء (إلزامي) للحقول
 #: frappe/custom/doctype/customize_form/customize_form.py:341
 #, python-brace-format
 msgid "Row {0}: Not allowed to enable Allow on Submit for standard fields"
-msgstr "الصف {0}: غير مسموح بتمكين 'السماح عند الترحيل' للحقول القياسية"
+msgstr "الصف {0}: غير مسموح بتفعيل 'السماح عند الترحيل' للحقول القياسية"
 
 #. Label of the rows_added_section (Section Break) field in DocType 'Audit
 #. Trail'
@@ -26318,7 +26316,7 @@ msgstr "حالة المجدول"
 
 #: frappe/utils/scheduler.py:249
 msgid "Scheduler can not be re-enabled when maintenance mode is active."
-msgstr "لا يمكن إعادة تمكين المجدول عندما يكون وضع الصيانة نشطًا."
+msgstr "لا يمكن إعادة تفعيل المجدول عندما يكون وضع الصيانة نشطًا."
 
 #: frappe/core/doctype/data_import/data_import.py:106
 msgid "Scheduler is inactive. Cannot import data."
@@ -26754,7 +26752,7 @@ msgstr "حدد تنسيق طباعة"
 
 #: frappe/printing/page/print_format_builder/print_format_builder.js:82
 msgid "Select Print Format to Edit"
-msgstr "حدد تنسيق طباعة إلى تحرير"
+msgstr "اختر تنسيق الطباعة لتعديله"
 
 #. Label of the report_name (Link) field in DocType 'Form Tour'
 #: frappe/desk/doctype/form_tour/form_tour.json
@@ -27277,7 +27275,7 @@ msgstr "سكربت خادم"
 
 #: frappe/utils/safe_exec.py:94
 msgid "Server Scripts are disabled. Please enable server scripts from bench configuration."
-msgstr "السكريبتات النصية للخادم معطلة. يرجى تمكين السكريبتات النصية للخادم من تكوين المنصة."
+msgstr "السكريبتات النصية للخادم معطلة. يرجى تفعيل السكريبتات النصية للخادم من تكوين المنصة."
 
 #: frappe/core/doctype/server_script/server_script.js:37
 msgid "Server Scripts feature is not available on this site."
@@ -27477,7 +27475,7 @@ msgstr "معين بواسطة المستخدم"
 
 #: frappe/public/js/frappe/utils/dashboard_utils.js:162
 msgid "Set dynamic filter values in JavaScript for the required fields here."
-msgstr "قم بتعيين قيم عامل التصفية الديناميكي في JavaScript للحقول المطلوبة هنا."
+msgstr "عيّن قيم عامل التصفية الديناميكي في JavaScript للحقول المطلوبة هنا."
 
 #. Description of the 'Precision' (Select) field in DocType 'DocField'
 #. Description of the 'Precision' (Select) field in DocType 'Custom Field'
@@ -27525,7 +27523,7 @@ msgid ""
 "}]\n"
 "</code></pre>"
 msgstr ""
-"قم بتعيين عوامل التصفية هنا. على سبيل المثال:\n"
+"عيّن عوامل التصفية هنا. على سبيل المثال:\n"
 "<pre class=\"small text-muted\"><code>\n"
 "[{\n"
 "\tfieldname: \"company\",\n"
@@ -27559,8 +27557,8 @@ msgid ""
 "\t\"route\": [\"query-report\", \"Permitted Documents For User\"]\n"
 "}</code></pre>"
 msgstr ""
-"قم بتعيين المسار إلى دالة مدرجة في القائمة البيضاء والتي ستعيد البيانات لبطاقة "
-"الأرقام بالتنسيق:\n"
+"عيّن المسار إلى دالة مدرجة في القائمة البيضاء والتي ستعيد البيانات لبطاقة الأرقام "
+"بالتنسيق:\n"
 "\n"
 "<pre class=\"small text-muted\"><code>\n"
 "{\n"
@@ -28534,7 +28532,7 @@ msgstr "قائمة الشريط الجانبي القياسية"
 
 #: frappe/website/doctype/web_form/web_form.js:40
 msgid "Standard Web Forms can not be modified, duplicate the Web Form instead."
-msgstr "لا يمكن تعديل نماذج الويب القياسية، قم بتكرار نموذج الويب بدلاً من ذلك."
+msgstr "لا يمكن تعديل نماذج الويب القياسية، كرّر نموذج الويب بدلاً من ذلك."
 
 #: frappe/website/doctype/web_page/web_page.js:92
 msgid "Standard rich text editor with controls"
@@ -28814,7 +28812,7 @@ msgstr "الصفوف المتتالية من المفاتيح يسهل تخمي�
 #. DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Strip EXIF tags from uploaded images"
-msgstr "إزالة علامات EXIF من الصور المحملة"
+msgstr "إزالة علامات EXIF من الصور المرفوعة"
 
 #: frappe/public/js/frappe/form/controls/password.js:89
 msgid "Strong"
@@ -29815,7 +29813,7 @@ msgstr "لا يمكن أن يكون تاريخ الجدولة التالي بع�
 
 #: frappe/integrations/doctype/push_notification_settings/push_notification_settings.py:29
 msgid "The Push Relay Server URL key (`push_relay_server_url`) is missing in your site config"
-msgstr "مفتاح عنوان URL لخادم ترحيل الدفع (`push_relay_server_url`) مفقود في تكوين موقعك"
+msgstr "مفتاح رابط خادم وسيط الإشعارات (`push_relay_server_url`) مفقود من إعدادات موقعك"
 
 #: frappe/website/doctype/personal_data_deletion_request/personal_data_deletion_request.py:367
 msgid ""
@@ -30172,7 +30170,7 @@ msgstr "مصادقة الجهات الخارجية"
 
 #: frappe/geo/doctype/currency/currency.js:8
 msgid "This Currency is disabled. Enable to use in transactions"
-msgstr "تم تعطيل هذه العملات. تمكين لاستخدامها في المعاملات"
+msgstr "تم تعطيل هذه العملات. تفعيل لاستخدامها في المعاملات"
 
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:390
 msgid "This Kanban Board will be private"
@@ -30226,8 +30224,8 @@ msgid ""
 "This doctype has pending migrations, run 'bench migrate' before modifying the doctype"
 " to avoid losing changes."
 msgstr ""
-"نوع المستند هذا لديه عمليات ترحيل معلقة، قم بتشغيل 'bench migrate' قبل تعديل نوع "
-"المستند لتجنب فقدان التغييرات."
+"نوع المستند هذا لديه عمليات ترحيل معلقة، شغّل 'bench migrate' قبل تعديل نوع المستند "
+"لتجنب فقدان التغييرات."
 
 #: frappe/model/delete_doc.py:112
 msgid ""
@@ -30271,7 +30269,7 @@ msgid ""
 "\t\t\t\tPlease contact your system manager to enable this by installing pycups!"
 msgstr ""
 "لا يمكن استخدام هذه الميزة بسبب فقدان التبعيات.\n"
-"\t\t\t\tيرجى الاتصال بمسؤول النظام لتمكين ذلك عن طريق تثبيت pycups!"
+"\t\t\t\tيرجى الاتصال بمسؤول النظام لتفعيل ذلك عن طريق تثبيت pycups!"
 
 #: frappe/public/js/frappe/form/templates/form_sidebar.html:23
 msgid "This feature is brand new and still experimental"
@@ -30286,8 +30284,8 @@ msgid ""
 "This file is public and can be accessed by anyone, even without logging in. Mark it "
 "private to limit access."
 msgstr ""
-"هذا الملف عام ويمكن لأي شخص الوصول إليه، حتى بدون تسجيل الدخول. قم بتمييزه كخاص "
-"لتقييد الوصول."
+"هذا الملف عام ويمكن لأي شخص الوصول إليه، حتى بدون تسجيل الدخول. ميّزه كخاص لتقييد "
+"الوصول."
 
 #: frappe/core/doctype/file/file.js:20
 msgid "This file is public. It can be accessed without authentication."
@@ -30799,7 +30797,7 @@ msgstr ""
 
 #: frappe/email/doctype/auto_email_report/auto_email_report.py:107
 msgid "To allow more reports update limit in System Settings."
-msgstr "للسماح بمزيد من التقارير، قم بتحديث الحد في إعدادات النظام."
+msgstr "للسماح بمزيد من التقارير، حدّث الحد في إعدادات النظام."
 
 #. Label of the section_break_10 (Section Break) field in DocType
 #. 'Communication'
@@ -30820,17 +30818,17 @@ msgstr ""
 #: frappe/automation/doctype/auto_repeat/auto_repeat.js:35
 #, python-brace-format
 msgid "To configure Auto Repeat, enable \"Allow Auto Repeat\" from {0}."
-msgstr "لتهيئة التكرار التلقائي، قم بتمكين \"السماح بالتكرار التلقائي\" من {0}."
+msgstr "لتهيئة التكرار التلقائي، فعّل \"السماح بالتكرار التلقائي\" من {0}."
 
 #: frappe/www/login.html:76
 #, python-brace-format
 msgid "To enable it follow the instructions in the following link: {0}"
-msgstr "لتمكينه، اتبع التعليمات في الرابط التالي: {0}"
+msgstr "لتفعيله، اتبع التعليمات في الرابط التالي: {0}"
 
 #: frappe/core/doctype/server_script/server_script.js:38
 #, python-brace-format
 msgid "To enable server scripts, read the {0}."
-msgstr "لتمكين نصوص الخادم البرمجية، اقرأ {0}."
+msgstr "لتفعيل نصوص الخادم البرمجية، اقرأ {0}."
 
 #: frappe/desk/doctype/onboarding_step/onboarding_step.js:18
 msgid "To export this step as JSON, link it in a Onboarding document and save the document."
@@ -30866,23 +30864,23 @@ msgstr "لتعيين الدور {0} للمستخدم {1}، يرجى تعيين �
 #: frappe/integrations/doctype/google_calendar/google_calendar.js:8
 #, python-brace-format
 msgid "To use Google Calendar, enable {0}."
-msgstr "لاستخدام تقويم Google، قم بتمكين {0}."
+msgstr "لاستخدام تقويم Google، فعّل {0}."
 
 #: frappe/integrations/doctype/google_contacts/google_contacts.js:8
 #, python-brace-format
 msgid "To use Google Contacts, enable {0}."
-msgstr "لاستخدام جهات اتصال Google، قم بتمكين {0}."
+msgstr "لاستخدام جهات اتصال Google، فعّل {0}."
 
 #: frappe/integrations/doctype/google_drive/google_drive.js:8
 #, python-brace-format
 msgid "To use Google Drive, enable {0}."
-msgstr "لاستخدام Google Drive، قم بتمكين {0}."
+msgstr "لاستخدام Google Drive، فعّل {0}."
 
 #. Description of the 'Enable Google indexing' (Check) field in DocType
 #. 'Website Settings'
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "To use Google Indexing, enable <a href=\"/app/google-settings\">Google Settings</a>."
-msgstr "لاستخدام فهرسة جوجل، قم بتمكين <a href=\"/app/google-settings\">إعدادات جوجل</a>."
+msgstr "لاستخدام فهرسة جوجل، فعّل <a href=\"/app/google-settings\">إعدادات جوجل</a>."
 
 #. Description of the 'Slack Channel' (Link) field in DocType 'Notification'
 #: frappe/email/doctype/notification/notification.json
@@ -31886,7 +31884,7 @@ msgstr "ترقية الخطة"
 
 #: frappe/public/js/frappe/list/list_sidebar.js:331
 msgid "Upgrade your support experience with Frappe Helpdesk"
-msgstr "قم بترقية تجربة الدعم الخاصة بك باستخدام Frappe Helpdesk"
+msgstr "طوّر تجربة الدعم الخاصة بك باستخدام Frappe Helpdesk"
 
 #: frappe/public/js/frappe/file_uploader/file_uploader.bundle.js:131
 #: frappe/public/js/frappe/file_uploader/file_uploader.bundle.js:132
@@ -33300,8 +33298,8 @@ msgid ""
 "enable this if you wish to collect files from user without having them to log in, for"
 " example in job applications web form."
 msgstr ""
-"عند التمكين، سيتيح ذلك للضيوف تحميل الملفات إلى التطبيق الخاص بك، يمكنك تمكين هذا إذا"
-" كنت ترغب في جمع الملفات من المستخدم دون الحاجة إلى تسجيل الدخول، على سبيل المثال في "
+"عند التفعيل، سيتيح ذلك للضيوف رفع الملفات إلى التطبيق الخاص بك، يمكنك تفعيل هذا إذا "
+"كنت ترغب في جمع الملفات من المستخدم دون الحاجة إلى تسجيل الدخول، على سبيل المثال في "
 "نموذج ويب تطبيقات الوظائف."
 
 #. Description of the 'Store Attached PDF Document' (Check) field in DocType
@@ -33311,8 +33309,8 @@ msgid ""
 "When sending document using email, store the PDF on Communication. Warning: This can "
 "increase your storage usage."
 msgstr ""
-"عند إرسال مستند باستخدام البريد الإلكتروني، قم بتخزين ملف الـ PDF. تحذير: قد يؤدي ذلك"
-" إلى زيادة استخدام مساحة التخزين لديك."
+"عند إرسال مستند باستخدام البريد الإلكتروني، خزّن ملف الـ PDF. تحذير: قد يؤدي ذلك إلى "
+"زيادة استخدام مساحة التخزين لديك."
 
 #. Description of the 'Force Web Capture Mode for Uploads' (Check) field in
 #. DocType 'System Settings'
@@ -33322,9 +33320,8 @@ msgid ""
 "unchecked, the default behavior is to use the mobile native camera when use from a "
 "mobile is detected."
 msgstr ""
-"عند تحميل الملفات، افرض استخدام التقاط الصور المستند إلى الويب. إذا لم يتم تحديد هذا،"
-" فإن السلوك الافتراضي هو استخدام كاميرا الجوال الأصلية عند اكتشاف الاستخدام من "
-"الجوال."
+"عند رفع الملفات، افرض استخدام التقاط الصور المستند إلى الويب. إذا لم يتم تحديد هذا، "
+"فإن السلوك الافتراضي هو استخدام كاميرا الجوال الأصلية عند اكتشاف الاستخدام من الجوال."
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:18
 msgid ""
@@ -33382,7 +33379,7 @@ msgstr "سيكون معرف تسجيل الدخول"
 
 #: frappe/printing/page/print_format_builder/print_format_builder.js:424
 msgid "Will only be shown if section headings are enabled"
-msgstr "سيتم عرض فقط إذا تم تمكين عناوين المقطع"
+msgstr "سيتم عرض فقط عند تفعيل عناوين المقطع"
 
 #. Description of the 'Run Jobs only Daily if Inactive For (Days)' (Int) field
 #. in DocType 'System Settings'
@@ -33391,8 +33388,8 @@ msgid ""
 "Will run scheduled jobs only once a day for inactive sites. Set it to 0 to avoid "
 "automatically disabling the scheduler."
 msgstr ""
-"سيتم تشغيل المهام المجدولة مرة واحدة فقط يوميًا للمواقع غير النشطة. قم بتعيينها إلى 0"
-" لتجنب تعطيل المجدول تلقائيًا."
+"سيتم تشغيل المهام المجدولة مرة واحدة فقط يوميًا للمواقع غير النشطة. عيّنها إلى 0 "
+"لتجنب تعطيل المجدول تلقائيًا."
 
 #: frappe/public/js/frappe/form/print_utils.js:15
 msgid "With Letter head"
@@ -33849,7 +33846,7 @@ msgstr ""
 
 #: frappe/core/doctype/installed_applications/installed_applications.py:60
 msgid "You are only allowed to update order, do not remove or add apps."
-msgstr "مسموح لك فقط بتحديث الترتيب، لا تقم بإزالة أو إضافة تطبيقات."
+msgstr "مسموح لك فقط بتحديث الترتيب، لا تُزِل تطبيقات ولا تُضِف أخرى."
 
 #: frappe/email/doctype/email_account/email_account.js:284
 msgid ""
@@ -33929,11 +33926,11 @@ msgstr "يمكنك فقط تعيين 3 أنواع مستندات مخصصة في
 
 #: frappe/handler.py:182
 msgid "You can only upload JPG, PNG, PDF, TXT, CSV or Microsoft documents."
-msgstr "يمكنك فقط تحميل مستندات JPG أو PNG أو PDF أو TXT أو CSV أو Microsoft."
+msgstr "يمكنك فقط رفع مستندات JPG أو PNG أو PDF أو TXT أو CSV أو Microsoft."
 
 #: frappe/core/doctype/data_export/exporter.py:199
 msgid "You can only upload upto 5000 records in one go. (may be less in some cases)"
-msgstr "يمكنك تحميل فقط حتى 5000 دفعة واحدة. (قد يكون أقل في بعض الحالات)"
+msgstr "يمكنك رفع 5000 سجل كحد أقصى في المرة الواحدة. (قد يكون أقل في بعض الحالات)"
 
 #: frappe/website/doctype/web_page/web_page.js:92
 msgid "You can select one from the following,"
@@ -34094,7 +34091,7 @@ msgstr "لقد تلقيت إعجابًا ❤️ على منشور مدونتك"
 
 #: frappe/twofactor.py:432
 msgid "You have to enable Two Factor Auth from System Settings."
-msgstr "يجب عليك تمكين المصادقة الثنائية من إعدادات النظام."
+msgstr "يجب عليك تفعيل المصادقة الثنائية من إعدادات النظام."
 
 #: frappe/public/js/frappe/model/create_new.js:328
 msgid "You have unsaved changes in this form. Please save before you continue."
@@ -34111,12 +34108,12 @@ msgstr "لديك {0} غير مقروءة"
 
 #: frappe/public/js/frappe/views/dashboard/dashboard_view.js:192
 msgid "You haven't added any Dashboard Charts or Number Cards yet."
-msgstr "لم تقم بإضافة أي مخططات لوحة معلومات أو بطاقات أرقام حتى الآن."
+msgstr "لم تُضف أي مخططات لوحة معلومات أو بطاقات أرقام بعد."
 
 #: frappe/public/js/frappe/list/list_view.js:498
 #, python-brace-format
 msgid "You haven't created a {0} yet"
-msgstr "لم تقم بإنشاء {0} حتى الآن"
+msgstr "لم تُنشئ {0} بعد"
 
 #: frappe/rate_limiter.py:166
 msgid "You hit the rate limit because of too many requests. Please try after sometime."
@@ -36002,8 +35999,8 @@ msgid ""
 "{0}: Failed to attach new recurring document. To enable attaching document in the "
 "auto repeat notification email, enable {1} in Print Settings"
 msgstr ""
-"{0}: فشل في إرفاق وثيقة متكررة جديدة. لتمكين إرفاق المستند في رسالة البريد الإلكتروني"
-" لإشعار التكرار التلقائي، قم بتمكين {1} في إعدادات الطباعة"
+"{0}: فشل في إرفاق وثيقة متكررة جديدة. لتفعيل إرفاق المستند في رسالة البريد الإلكتروني "
+"لإشعار التكرار التلقائي، فعّل {1} في إعدادات الطباعة"
 
 #: frappe/core/doctype/doctype/doctype.py:1425
 #, python-brace-format
@@ -36161,7 +36158,7 @@ msgstr "لا يمكن أن يكون حقل {} فارغًا."
 #: frappe/email/doctype/email_account/email_account.py:230
 #, python-brace-format
 msgid "{} has been disabled. It can only be enabled if {} is checked."
-msgstr "تم تعطيل {}. لا يمكن تمكينه إلا إذا تم تحديد {}."
+msgstr "تم تعطيل {}. لا يمكن تفعيله إلا إذا تم تحديد {}."
 
 #: frappe/utils/data.py:134
 #, python-brace-format
@@ -36186,7 +36183,7 @@ msgstr "لم يتم العثور على {} في المسار! هذا مطلوب 
 #: frappe/public/js/frappe/file_uploader/FileBrowser.vue:5
 #: frappe/public/js/frappe/file_uploader/WebLink.vue:4
 msgid "← Back to upload files"
-msgstr "← رجوع لتحميل الملفات"
+msgstr "← رجوع لرفع الملفات"
 
 msgid ""
 "<a href=\"https://docs.frappe.io/framework/user/en/api/rest#1-token-based-"
@@ -37791,7 +37788,7 @@ msgstr "عيّن {0} إلى"
 
 #, python-brace-format
 msgid "set {0} to {1} in row #{2}"
-msgstr "عيّن {0} إلى {1} في الصف رقم {2}"
+msgstr "عيّن {0} إلى {1} في الصف #{2}"
 
 msgid "submitted this document"
 msgstr "رحّل هذا المستند"
@@ -50900,7 +50897,7 @@ msgstr "سياق {0}"
 
 #, python-brace-format
 msgid "{0} created"
-msgstr "{0} تم إنشاؤه"
+msgstr "أُنشئ {0}"
 
 #, python-brace-format
 msgid "{0} deleted"
