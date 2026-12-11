@@ -5143,7 +5143,7 @@ msgstr "دفعات مقدمة"
 #: erpnext/accounts/doctype/advance_taxes_and_charges/advance_taxes_and_charges.json
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 msgid "Advance Taxes and Charges"
-msgstr "الضرائب والرسوم المقدمة"
+msgstr "ضرائب ورسوم الدفعة المقدمة"
 
 #. Label of the advance_voucher_no (Dynamic Link) field in DocType 'Journal
 #. Entry Account'
@@ -8573,7 +8573,7 @@ msgstr "مستكشف قائمة مواد"
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/bom_explosion_item/bom_explosion_item.json
 msgid "BOM Explosion Item"
-msgstr "تفكيك أصناف قائمة المواد"
+msgstr "صنف قائمة المواد المفصّلة"
 
 #: erpnext/manufacturing/report/bom_operations_time/bom_operations_time.js:20
 #: erpnext/manufacturing/report/bom_operations_time/bom_operations_time.py:101
@@ -8659,7 +8659,7 @@ msgstr "سعر أو معدل قائمة مكونات المواد"
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/bom_scrap_item/bom_scrap_item.json
 msgid "BOM Scrap Item"
-msgstr "الصنف الخردة بقائمة المواد"
+msgstr "صنف خردة قائمة المواد"
 
 #. Label of a Link in the Manufacturing Workspace
 #. Name of a report
@@ -9658,7 +9658,7 @@ msgstr "التقييم حسب الدفعة"
 #. Reconciliation Item'
 #: erpnext/stock/doctype/stock_reconciliation_item/stock_reconciliation_item.json
 msgid "Before reconciliation"
-msgstr "قبل المصالحة"
+msgstr "قبل التسوية"
 
 #. Label of the start (Int) field in DocType 'Task'
 #: erpnext/projects/doctype/task/task.json
@@ -15728,7 +15728,7 @@ msgstr "مقدَّم من الزبون"
 #. Entry Detail'
 #: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
 msgid "Customer Provided Item Cost"
-msgstr "تكلفة السلعة المقدمة من الزبون"
+msgstr "تكلفة الصنف المقدَّم من الزبون"
 
 #: erpnext/setup/doctype/company/company.py:485
 msgid "Customer Service"
@@ -17257,7 +17257,7 @@ msgstr "إعدادات التسليم"
 #: erpnext/stock/doctype/delivery_stop/delivery_stop.json
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.json
 msgid "Delivery Stop"
-msgstr "توقف التسليم"
+msgstr "محطة التسليم"
 
 #. Label of the delivery_service_stops (Section Break) field in DocType
 #. 'Delivery Trip'
@@ -18591,7 +18591,7 @@ msgstr "فئات رخصة القيادة"
 #: erpnext/setup/doctype/driver/driver.json
 #: erpnext/setup/doctype/driving_license_category/driving_license_category.json
 msgid "Driving License Category"
-msgstr "رخصة قيادة الفئة"
+msgstr "فئة رخصة القيادة"
 
 #. Label of the drop_ar_procedures (Button) field in DocType 'Accounts
 #. Settings'
@@ -19018,7 +19018,7 @@ msgstr "تفاصيل البريد الإلكتروني"
 #. Name of a DocType
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Email Digest"
-msgstr "ملخص مرسل عن طريق الإيميل"
+msgstr "ملخص البريد الإلكتروني"
 
 #. Name of a DocType
 #: erpnext/setup/doctype/email_digest_recipient/email_digest_recipient.json
@@ -19028,7 +19028,7 @@ msgstr "مستلم ملخص البريد الإلكتروني"
 #. Label of the settings (Section Break) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Email Digest Settings"
-msgstr "إعدادات الملخصات المرسلة عبر الإيميل"
+msgstr "إعدادات ملخص البريد الإلكتروني"
 
 #: erpnext/setup/doctype/email_digest/email_digest.js:15
 #, python-brace-format
@@ -19061,7 +19061,7 @@ msgstr "تم إرسال البريد الإلكتروني بنجاح."
 #. Label of the email_sent_to (Data) field in DocType 'Delivery Stop'
 #: erpnext/stock/doctype/delivery_stop/delivery_stop.json
 msgid "Email sent to"
-msgstr "تم إرسال الإيميل إلى"
+msgstr "أُرسل البريد الإلكتروني إلى"
 
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.py:446
 #, python-brace-format
@@ -20889,7 +20889,7 @@ msgstr "صنف المنتج النهائي"
 #: erpnext/buying/report/subcontracted_item_to_be_received/subcontracted_item_to_be_received.py:37
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_scrap_item/subcontracting_inward_order_scrap_item.json
 msgid "Finished Good Item Code"
-msgstr "انتهى رمز السلعة جيدة"
+msgstr "رمز صنف المنتج التام"
 
 #: erpnext/public/js/utils.js:848
 msgid "Finished Good Item Qty"
@@ -24936,7 +24936,7 @@ msgstr "مذكرة تركيب"
 #. Name of a DocType
 #: erpnext/selling/doctype/installation_note_item/installation_note_item.json
 msgid "Installation Note Item"
-msgstr "ملاحظة تثبيت الإغلاق"
+msgstr "صنف مذكرة التركيب"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:639
 #, python-brace-format
@@ -26501,7 +26501,7 @@ msgstr "سمة صنف"
 #: erpnext/stock/doctype/item_attribute_value/item_attribute_value.json
 #: erpnext/stock/doctype/item_variant/item_variant.json
 msgid "Item Attribute Value"
-msgstr "قيمة مواصفة الصنف"
+msgstr "قيمة سمة الصنف"
 
 #. Label of the item_attribute_values (Table) field in DocType 'Item Attribute'
 #: erpnext/stock/doctype/item_attribute/item_attribute.json
@@ -26752,7 +26752,7 @@ msgstr "رمز الصنف (المنتج النهائي)"
 
 #: erpnext/stock/doctype/serial_no/serial_no.py:83
 msgid "Item Code cannot be changed for Serial No."
-msgstr "لا يمكن تغيير رمز السلعة للرقم التسلسلي"
+msgstr "لا يمكن تغيير رمز الصنف للرقم التسلسلي."
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:455
 #, python-brace-format
@@ -26768,7 +26768,7 @@ msgstr "رمز الصنف: {0} غير متوفر ضمن المستودع {1}."
 #. Name of a DocType
 #: erpnext/stock/doctype/item_customer_detail/item_customer_detail.json
 msgid "Item Customer Detail"
-msgstr "تفاصيل الزبون لهذا الصنف"
+msgstr "تفاصيل زبون الصنف"
 
 #. Name of a DocType
 #: erpnext/stock/doctype/item_default/item_default.json
@@ -26943,7 +26943,7 @@ msgstr "افتراضيات مجموعة الأصناف"
 #. Label of the item_group_name (Data) field in DocType 'Item Group'
 #: erpnext/setup/doctype/item_group/item_group.json
 msgid "Item Group Name"
-msgstr "اسم مجموعة السلعة"
+msgstr "اسم مجموعة الأصناف"
 
 #: erpnext/setup/doctype/item_group/item_group.js:82
 msgid "Item Group Tree"
@@ -27187,12 +27187,12 @@ msgstr "مصنّع صنف"
 #: erpnext/subcontracting/doctype/subcontracting_receipt_supplied_item/subcontracting_receipt_supplied_item.json
 #: erpnext/support/doctype/warranty_claim/warranty_claim.json
 msgid "Item Name"
-msgstr "اسم السلعة"
+msgstr "اسم الصنف"
 
 #. Label of the item_naming_by (Select) field in DocType 'Stock Settings'
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Item Naming By"
-msgstr "تسمية السلعة بواسطة"
+msgstr "تسمية الصنف حسب"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:451
 msgid "Item Out of Stock"
@@ -27276,7 +27276,7 @@ msgstr "مرجع الصنف"
 #: erpnext/stock/doctype/item_reorder/item_reorder.json
 #: erpnext/stock/doctype/material_request_item/material_request_item.json
 msgid "Item Reorder"
-msgstr "الصنف إعادة ترتيب"
+msgstr "إعادة طلب الصنف"
 
 #. Label of the item_row (Data) field in DocType 'Item Wise Tax Detail'
 #: erpnext/accounts/doctype/item_wise_tax_detail/item_wise_tax_detail.json
@@ -27403,7 +27403,7 @@ msgstr "متغير صنف"
 #. Name of a DocType
 #: erpnext/stock/doctype/item_variant_attribute/item_variant_attribute.json
 msgid "Item Variant Attribute"
-msgstr "وصف متغير الصنف"
+msgstr "سمة متغير الصنف"
 
 #. Name of a report
 #. Label of a Link in the Stock Workspace
@@ -27531,7 +27531,7 @@ msgstr "الصنف يجب إضافته مستخدما مفتاح \"احصل عل
 #: erpnext/buying/report/subcontracted_item_to_be_received/subcontracted_item_to_be_received.py:42
 #: erpnext/selling/doctype/sales_order/sales_order.js:1638
 msgid "Item name"
-msgstr "اسم السلعة"
+msgstr "اسم الصنف"
 
 #. Label of the operation (Link) field in DocType 'BOM Item'
 #: erpnext/manufacturing/doctype/bom_item/bom_item.json
@@ -29299,7 +29299,7 @@ msgstr "تفاصيل جدول الصيانة"
 #. Name of a DocType
 #: erpnext/maintenance/doctype/maintenance_schedule_item/maintenance_schedule_item.json
 msgid "Maintenance Schedule Item"
-msgstr "جدول صيانة صنف"
+msgstr "صنف جدول الصيانة"
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:367
 msgid ""
@@ -29974,7 +29974,7 @@ msgstr "جدول إنتاج رئيسي"
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/master_production_schedule_item/master_production_schedule_item.json
 msgid "Master Production Schedule Item"
-msgstr "صنف من أصناف جدول الإنتاج الرئيسي"
+msgstr "صنف جدول الإنتاج الرئيسي"
 
 #. Label of a Card Break in the CRM Workspace
 #: erpnext/crm/workspace/crm/crm.json
@@ -30132,7 +30132,7 @@ msgstr "تفاصيل طلب مواد"
 #: erpnext/subcontracting/doctype/subcontracting_order_item/subcontracting_order_item.json
 #: erpnext/subcontracting/doctype/subcontracting_order_service_item/subcontracting_order_service_item.json
 msgid "Material Request Item"
-msgstr "صنف المواد المطلوبة"
+msgstr "صنف طلب المواد"
 
 #: erpnext/buying/report/procurement_tracker/procurement_tracker.py:25
 msgid "Material Request No"
@@ -30144,7 +30144,7 @@ msgstr "رقم طلب المواد"
 #: erpnext/manufacturing/doctype/material_request_plan_item/material_request_plan_item.json
 #: erpnext/stock/doctype/material_request_item/material_request_item.json
 msgid "Material Request Plan Item"
-msgstr "المادة طلب خطة الصنف"
+msgstr "صنف خطة طلب المواد"
 
 #. Label of the material_request_type (Select) field in DocType 'Item Reorder'
 #: erpnext/manufacturing/notification/material_request_receipt_notification/material_request_receipt_notification.html:1
@@ -30946,7 +30946,7 @@ msgstr "طريقة دفع"
 #. Name of a DocType
 #: erpnext/accounts/doctype/mode_of_payment_account/mode_of_payment_account.json
 msgid "Mode of Payment Account"
-msgstr "طريقة حساب الدفع"
+msgstr "حساب طريقة الدفع"
 
 #: erpnext/accounts/doctype/pos_closing_entry/closing_voucher_details.html:35
 msgid "Mode of Payments"
@@ -32205,7 +32205,7 @@ msgstr "المهام غير المكتملة"
 #: erpnext/quality_management/doctype/non_conformance/non_conformance.json
 #: erpnext/quality_management/workspace/quality/quality.json
 msgid "Non Conformance"
-msgstr "غير مطابقة"
+msgstr "عدم مطابقة"
 
 #. Label of the non_depreciable_category (Check) field in DocType 'Asset
 #. Category'
@@ -32346,7 +32346,7 @@ msgstr "ملاحظة: تاريخ الاستحقاق يتجاوز أيام الا
 #. Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Note: Email will not be sent to disabled users"
-msgstr "ملاحظة: لن يتم إرسال الإيميل إلى المستخدم الغير نشط"
+msgstr "ملاحظة: لن يُرسَل البريد الإلكتروني إلى المستخدمين المعطّلين"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:754
 #, python-brace-format
@@ -33079,7 +33079,7 @@ msgstr "أداة إنشاء فاتورة افتتاحية"
 #. Name of a DocType
 #: erpnext/accounts/doctype/opening_invoice_creation_tool_item/opening_invoice_creation_tool_item.json
 msgid "Opening Invoice Creation Tool Item"
-msgstr "أداة إنشاء فاتورة صنف افتتاحية"
+msgstr "صنف أداة إنشاء الفواتير الافتتاحية"
 
 #: erpnext/accounts/doctype/opening_invoice_creation_tool/opening_invoice_creation_tool.py:100
 msgid "Opening Invoice Item"
@@ -33412,7 +33412,7 @@ msgstr "فرصة من"
 #: erpnext/crm/doctype/opportunity_item/opportunity_item.json
 #: erpnext/selling/doctype/quotation/quotation.json
 msgid "Opportunity Item"
-msgstr "فرصة السلعة"
+msgstr "صنف الفرصة"
 
 #. Label of the lost_reason (Link) field in DocType 'Lost Reason Detail'
 #. Name of a DocType
@@ -34121,7 +34121,7 @@ msgstr "فاتورة نقطة بيع"
 #: erpnext/accounts/doctype/pos_invoice_item/pos_invoice_item.json
 #: erpnext/accounts/doctype/sales_invoice_item/sales_invoice_item.json
 msgid "POS Invoice Item"
-msgstr "صنف فاتورة نقاط البيع"
+msgstr "صنف فاتورة نقطة البيع"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/pos_invoice_merge_log/pos_invoice_merge_log.json
@@ -34131,7 +34131,7 @@ msgstr "سجل دمج فواتير نقطة بيع"
 #. Name of a DocType
 #: erpnext/accounts/doctype/pos_invoice_reference/pos_invoice_reference.json
 msgid "POS Invoice Reference"
-msgstr "مرجع فاتورة نقاط البيع"
+msgstr "مرجع فاتورة نقطة البيع"
 
 #: erpnext/accounts/doctype/pos_closing_entry/pos_closing_entry.py:117
 msgid "POS Invoice is already consolidated"
@@ -34177,7 +34177,7 @@ msgstr "تفاصيل صنف نقطة البيع"
 #. Name of a DocType
 #: erpnext/accounts/doctype/pos_item_group/pos_item_group.json
 msgid "POS Item Group"
-msgstr "مجموعة المواد لنقطة البيع"
+msgstr "مجموعة أصناف نقطة البيع"
 
 #. Label of the pos_item_selector_section (Section Break) field in DocType 'POS
 #. Profile'
@@ -34222,7 +34222,7 @@ msgstr "تم إلغاء قيد افتتاح نقطة البيع. يرجى تحد
 #. Name of a DocType
 #: erpnext/accounts/doctype/pos_payment_method/pos_payment_method.json
 msgid "POS Payment Method"
-msgstr "طريقة الدفع في نقاط البيع"
+msgstr "طريقة الدفع في نقطة البيع"
 
 #. Label of the pos_profile (Link) field in DocType 'POS Closing Entry'
 #. Label of the pos_profile (Link) field in DocType 'POS Invoice'
@@ -34244,7 +34244,7 @@ msgstr "ملف نقطة بيع"
 #. Name of a DocType
 #: erpnext/accounts/doctype/pos_profile_user/pos_profile_user.json
 msgid "POS Profile User"
-msgstr "نقاط البيع الشخصية الملف الشخصي"
+msgstr "مستخدم ملف نقطة البيع"
 
 #: erpnext/accounts/doctype/pos_closing_entry/pos_closing_entry.py:122
 #: erpnext/accounts/doctype/pos_closing_entry/pos_closing_entry.py:187
@@ -35183,7 +35183,7 @@ msgstr "إيقاف المهمة مؤقتًا"
 #. Name of a DocType
 #: erpnext/support/doctype/pause_sla_on_status/pause_sla_on_status.json
 msgid "Pause SLA On Status"
-msgstr "إيقاف مؤقت لحالة SLA"
+msgstr "إيقاف اتفاقية مستوى الخدمة مؤقتًا عند الحالة"
 
 #. Option for the 'Status' (Select) field in DocType 'Process Payment
 #. Reconciliation'
@@ -35369,7 +35369,7 @@ msgstr "خصم قيد الدفع"
 #. Name of a DocType
 #: erpnext/accounts/doctype/payment_entry_reference/payment_entry_reference.json
 msgid "Payment Entry Reference"
-msgstr "قيد الدفع المرجعي"
+msgstr "مرجع قيد الدفع"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:453
 msgid "Payment Entry already exists"
@@ -35542,12 +35542,12 @@ msgstr "تسوية مدفوعات"
 #. Name of a DocType
 #: erpnext/accounts/doctype/payment_reconciliation_allocation/payment_reconciliation_allocation.json
 msgid "Payment Reconciliation Allocation"
-msgstr "تخصيص تسوية الدفع"
+msgstr "تخصيص تسوية المدفوعات"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/payment_reconciliation_invoice/payment_reconciliation_invoice.json
 msgid "Payment Reconciliation Invoice"
-msgstr "فاتورة تسوية الدفع"
+msgstr "فاتورة تسوية المدفوعات"
 
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.js:139
 #, python-brace-format
@@ -35557,7 +35557,7 @@ msgstr "وظيفة تسوية الدفع: {0} قيد التشغيل لهذا ا�
 #. Name of a DocType
 #: erpnext/accounts/doctype/payment_reconciliation_payment/payment_reconciliation_payment.json
 msgid "Payment Reconciliation Payment"
-msgstr "دفع المصالحة الدفع"
+msgstr "دفعة تسوية المدفوعات"
 
 #. Label of the section_break_jpd0 (Section Break) field in DocType 'Accounts
 #. Settings'
@@ -35887,7 +35887,7 @@ msgstr "عملات مربوطة"
 #. Name of a DocType
 #: erpnext/accounts/doctype/pegged_currency_details/pegged_currency_details.json
 msgid "Pegged Currency Details"
-msgstr "تفاصيل العملة المرتبطة"
+msgstr "تفاصيل العملات المربوطة"
 
 #: erpnext/setup/doctype/email_digest/templates/default.html:93
 msgid "Pending Activities"
@@ -36269,7 +36269,7 @@ msgstr "قائمة الانتقاء غير مكتملة"
 #: erpnext/stock/doctype/delivery_note_item/delivery_note_item.json
 #: erpnext/stock/doctype/pick_list_item/pick_list_item.json
 msgid "Pick List Item"
-msgstr "اختيار صنف القائمة"
+msgstr "صنف قائمة الانتقاء"
 
 #. Label of the pick_manually (Check) field in DocType 'Pick List'
 #: erpnext/stock/doctype/pick_list/pick_list.json
@@ -36426,7 +36426,7 @@ msgstr "سر منقوشة"
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.json
 msgid "Plaid Settings"
-msgstr "إعدادات منقوشة"
+msgstr "إعدادات Plaid"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:227
 msgid "Plaid transactions sync error"
@@ -38329,7 +38329,7 @@ msgstr "قائمة الأسعار والعملة"
 #. Name of a DocType
 #: erpnext/stock/doctype/price_list_country/price_list_country.json
 msgid "Price List Country"
-msgstr "قائمة الأسعار البلد"
+msgstr "بلد قائمة الأسعار"
 
 #. Label of the price_list_currency (Link) field in DocType 'POS Invoice'
 #. Label of the price_list_currency (Link) field in DocType 'Purchase Invoice'
@@ -38423,7 +38423,7 @@ msgstr "قائمة الأسعار اسم"
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Price List Rate"
-msgstr "سعر السلعة حسب قائمة الأسعار"
+msgstr "سعر قائمة الأسعار"
 
 #. Label of the base_price_list_rate (Currency) field in DocType 'POS Invoice
 #. Item'
@@ -38516,7 +38516,7 @@ msgstr "قاعدة تسعير"
 #: erpnext/accounts/doctype/pricing_rule_brand/pricing_rule_brand.json
 #: erpnext/accounts/doctype/promotional_scheme/promotional_scheme.json
 msgid "Pricing Rule Brand"
-msgstr "قاعدة تسعير العلامة التجارية"
+msgstr "العلامة التجارية لقاعدة التسعير"
 
 #. Label of the pricing_rules (Table) field in DocType 'POS Invoice'
 #. Name of a DocType
@@ -38549,14 +38549,14 @@ msgstr "تعليمات قاعدة التسعير"
 #: erpnext/accounts/doctype/pricing_rule_item_code/pricing_rule_item_code.json
 #: erpnext/accounts/doctype/promotional_scheme/promotional_scheme.json
 msgid "Pricing Rule Item Code"
-msgstr "قاعدة صنف التسعير"
+msgstr "رمز صنف قاعدة التسعير"
 
 #. Name of a DocType
 #. Label of the item_groups (Table) field in DocType 'Promotional Scheme'
 #: erpnext/accounts/doctype/pricing_rule_item_group/pricing_rule_item_group.json
 #: erpnext/accounts/doctype/promotional_scheme/promotional_scheme.json
 msgid "Pricing Rule Item Group"
-msgstr "مجموعة قاعدة التسعير"
+msgstr "مجموعة أصناف قاعدة التسعير"
 
 #: erpnext/accounts/doctype/promotional_scheme/promotional_scheme.py:251
 #, python-brace-format
@@ -38881,7 +38881,7 @@ msgstr "سجل معالجة تسوية المدفوعات"
 #. Name of a DocType
 #: erpnext/accounts/doctype/process_payment_reconciliation_log_allocations/process_payment_reconciliation_log_allocations.json
 msgid "Process Payment Reconciliation Log Allocations"
-msgstr "تخصيصات سجل معالجة تسوية الدفع"
+msgstr "تخصيصات سجل معالجة تسوية المدفوعات"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/process_period_closing_voucher/process_period_closing_voucher.json
@@ -38891,7 +38891,7 @@ msgstr "معالجة قيد إقفال الفترة"
 #. Name of a DocType
 #: erpnext/accounts/doctype/process_period_closing_voucher_detail/process_period_closing_voucher_detail.json
 msgid "Process Period Closing Voucher Detail"
-msgstr "تفاصيل معالجة سند إقفال الفترة"
+msgstr "تفاصيل معالجة قيد إقفال الفترة"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.json
@@ -38906,7 +38906,7 @@ msgstr "معالجة كشف الحسابات (نسخة كربونية)"
 #. Name of a DocType
 #: erpnext/accounts/doctype/process_statement_of_accounts_customer/process_statement_of_accounts_customer.json
 msgid "Process Statement Of Accounts Customer"
-msgstr "بيان العملية لحسابات الزبائن"
+msgstr "زبون معالجة كشوف الحسابات"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/process_subscription/process_subscription.json
@@ -39148,7 +39148,7 @@ msgstr "تم ترحيل خطة الإنتاج بالفعل"
 #: erpnext/manufacturing/doctype/production_plan_sub_assembly_item/production_plan_sub_assembly_item.json
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 msgid "Production Plan Item"
-msgstr "خطة إنتاج السلعة"
+msgstr "صنف خطة الإنتاج"
 
 #. Label of the prod_plan_references (Table) field in DocType 'Production Plan'
 #. Name of a DocType
@@ -39160,7 +39160,7 @@ msgstr "مرجع صنف خطة الإنتاج"
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/production_plan_material_request/production_plan_material_request.json
 msgid "Production Plan Material Request"
-msgstr "خطة إنتاج طلب المواد"
+msgstr "طلب مواد خطة الإنتاج"
 
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/production_plan_material_request_warehouse/production_plan_material_request_warehouse.json
@@ -39175,7 +39175,7 @@ msgstr "كمية خطة الإنتاج"
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/production_plan_sales_order/production_plan_sales_order.json
 msgid "Production Plan Sales Order"
-msgstr "خطة الإنتاج لأمر المبيعات"
+msgstr "أمر بيع خطة الإنتاج"
 
 #. Label of the production_plan_sub_assembly_item (Data) field in DocType
 #. 'Purchase Order Item'
@@ -39507,7 +39507,7 @@ msgstr "خصم سعر المخطط الترويجي"
 #: erpnext/accounts/doctype/promotional_scheme/promotional_scheme.json
 #: erpnext/accounts/doctype/promotional_scheme_product_discount/promotional_scheme_product_discount.json
 msgid "Promotional Scheme Product Discount"
-msgstr "خصم المنتج خطة ترويجية"
+msgstr "خصم منتج المخطط الترويجي"
 
 #. Label of the prompt_qty (Check) field in DocType 'Pick List'
 #: erpnext/stock/doctype/pick_list/pick_list.json
@@ -39521,7 +39521,7 @@ msgstr "تجهيز العروض"
 #: erpnext/setup/setup_wizard/data/sales_stage.txt:7
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:438
 msgid "Proposal/Price Quote"
-msgstr "اقتراح / سعر الاقتباس"
+msgstr "مقترح / عرض سعر"
 
 #. Label of the prorate (Check) field in DocType 'Subscription Settings'
 #: erpnext/accounts/doctype/subscription_settings/subscription_settings.json
@@ -39540,12 +39540,12 @@ msgstr "زبون مرتقب"
 #. Name of a DocType
 #: erpnext/crm/doctype/prospect_lead/prospect_lead.json
 msgid "Prospect Lead"
-msgstr "زبون محتمل رئيسي"
+msgstr "زبون محتمل للزبون المرتقب"
 
 #. Name of a DocType
 #: erpnext/crm/doctype/prospect_opportunity/prospect_opportunity.json
 msgid "Prospect Opportunity"
-msgstr "فرصة زبون محتمل"
+msgstr "فرصة الزبون المرتقب"
 
 #. Label of the prospect_owner (Link) field in DocType 'Prospect'
 #: erpnext/crm/doctype/prospect/prospect.json
@@ -39770,7 +39770,7 @@ msgstr "فاتورة شراء"
 #. Name of a DocType
 #: erpnext/accounts/doctype/purchase_invoice_advance/purchase_invoice_advance.json
 msgid "Purchase Invoice Advance"
-msgstr "عربون فاتورة الشراء"
+msgstr "دفعة مقدمة لفاتورة الشراء"
 
 #. Name of a DocType
 #. Label of the purchase_invoice_item (Data) field in DocType 'Purchase Invoice
@@ -39781,7 +39781,7 @@ msgstr "عربون فاتورة الشراء"
 #: erpnext/assets/doctype/asset/asset.json
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 msgid "Purchase Invoice Item"
-msgstr "أصناف فاتورة المشتريات"
+msgstr "صنف فاتورة الشراء"
 
 #. Name of a report
 #. Label of a Link in the Financial Reports Workspace
@@ -39904,7 +39904,7 @@ msgstr "صنف أمر الشراء"
 #. Name of a DocType
 #: erpnext/buying/doctype/purchase_order_item_supplied/purchase_order_item_supplied.json
 msgid "Purchase Order Item Supplied"
-msgstr "الأصناف المزوده بأمر الشراء"
+msgstr "صنف مورَّد لأمر الشراء"
 
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:975
 #, python-brace-format
@@ -40055,12 +40055,12 @@ msgstr "تفاصيل إشعار استلام مشتريات"
 #: erpnext/stock/doctype/landed_cost_item/landed_cost_item.json
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 msgid "Purchase Receipt Item"
-msgstr "أصناف استلام الشراء"
+msgstr "صنف إشعار استلام المشتريات"
 
 #. Name of a DocType
 #: erpnext/buying/doctype/purchase_receipt_item_supplied/purchase_receipt_item_supplied.json
 msgid "Purchase Receipt Item Supplied"
-msgstr "شراء السلعة استلام الموردة"
+msgstr "صنف مورَّد لإشعار استلام المشتريات"
 
 #. Label of the purchase_receipt_no (Link) field in DocType 'Stock Entry'
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
@@ -40134,7 +40134,7 @@ msgstr "فئة اقتطاع ضريبة الشراء"
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation.json
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.json
 msgid "Purchase Taxes and Charges"
-msgstr "الضرائب والرسوم الشراء"
+msgstr "ضرائب ورسوم المشتريات"
 
 #. Label of the purchase_taxes_and_charges_template (Link) field in DocType
 #. 'Payment Entry'
@@ -40629,7 +40629,7 @@ msgstr "هدف الجودة"
 #. Name of a DocType
 #: erpnext/quality_management/doctype/quality_goal_objective/quality_goal_objective.json
 msgid "Quality Goal Objective"
-msgstr "هدف جودة الهدف"
+msgstr "غاية هدف الجودة"
 
 #. Label of the quality_inspection (Link) field in DocType 'POS Invoice Item'
 #. Label of the quality_inspection (Link) field in DocType 'Purchase Invoice
@@ -40683,7 +40683,7 @@ msgstr "مجموعة معايير فحص الجودة"
 #. Name of a DocType
 #: erpnext/stock/doctype/quality_inspection_reading/quality_inspection_reading.json
 msgid "Quality Inspection Reading"
-msgstr "جودة التفتيش القراءة"
+msgstr "قراءة فحص الجودة"
 
 #. Label of the inspection_required (Check) field in DocType 'BOM'
 #: erpnext/manufacturing/doctype/bom/bom.json
@@ -41146,7 +41146,7 @@ msgstr "مبلغ عرض السعر"
 #. Name of a DocType
 #: erpnext/selling/doctype/quotation_item/quotation_item.json
 msgid "Quotation Item"
-msgstr "صنف المناقصة"
+msgstr "صنف عرض السعر"
 
 #. Name of a DocType
 #. Label of the order_lost_reason (Data) field in DocType 'Quotation Lost
@@ -41161,7 +41161,7 @@ msgstr "سبب خسارة عرض سعر"
 #. Name of a DocType
 #: erpnext/setup/doctype/quotation_lost_reason_detail/quotation_lost_reason_detail.json
 msgid "Quotation Lost Reason Detail"
-msgstr "اقتباس تفاصيل سبب فقد"
+msgstr "تفاصيل سبب خسارة عرض السعر"
 
 #. Label of the quotation_number (Data) field in DocType 'Supplier Quotation'
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation.json
@@ -41207,7 +41207,7 @@ msgstr "عروض مسعرة: "
 #. Supplier'
 #: erpnext/buying/doctype/request_for_quotation_supplier/request_for_quotation_supplier.json
 msgid "Quote Status"
-msgstr "حالة المناقصة"
+msgstr "حالة عرض السعر"
 
 #: erpnext/selling/report/quotation_trends/quotation_trends.py:57
 msgid "Quoted Amount"
@@ -43017,12 +43017,12 @@ msgstr "طلب عرض سعر"
 #: erpnext/buying/doctype/request_for_quotation_item/request_for_quotation_item.json
 #: erpnext/buying/doctype/supplier_quotation_item/supplier_quotation_item.json
 msgid "Request for Quotation Item"
-msgstr "طلب تسعيرة الصنف"
+msgstr "صنف طلب عرض السعر"
 
 #. Name of a DocType
 #: erpnext/buying/doctype/request_for_quotation_supplier/request_for_quotation_supplier.json
 msgid "Request for Quotation Supplier"
-msgstr "طلب تسعيرة مزود"
+msgstr "مورد طلب عرض السعر"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:1084
 msgid "Request for Raw Materials"
@@ -45673,7 +45673,7 @@ msgstr "تم استيفاء اتفاقية مستوى الخدمة في"
 #. Name of a DocType
 #: erpnext/support/doctype/sla_fulfilled_on_status/sla_fulfilled_on_status.json
 msgid "SLA Fulfilled On Status"
-msgstr "حالة استيفاء اتفاقية مستوى الخدمة في"
+msgstr "استيفاء اتفاقية مستوى الخدمة عند الحالة"
 
 #. Label of the pause_sla_on (Table) field in DocType 'Service Level Agreement'
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.json
@@ -45916,7 +45916,7 @@ msgstr "رقم فاتورة المبيعات"
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 #: erpnext/accounts/doctype/sales_invoice_payment/sales_invoice_payment.json
 msgid "Sales Invoice Payment"
-msgstr "دفع فاتورة المبيعات"
+msgstr "دفعة فاتورة المبيعات"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/sales_invoice_reference/sales_invoice_reference.json
@@ -46456,7 +46456,7 @@ msgstr "فئة اقتطاع ضريبة المبيعات"
 #: erpnext/selling/doctype/sales_order/sales_order.json
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 msgid "Sales Taxes and Charges"
-msgstr "الضرائب على المبيعات والرسوم"
+msgstr "ضرائب ورسوم المبيعات"
 
 #. Label of the sales_taxes_and_charges_template (Link) field in DocType
 #. 'Payment Entry'
@@ -48854,7 +48854,7 @@ msgstr "قاعدة شحن"
 #. Name of a DocType
 #: erpnext/accounts/doctype/shipping_rule_condition/shipping_rule_condition.json
 msgid "Shipping Rule Condition"
-msgstr "حالة قاعدة الشحن"
+msgstr "شرط قاعدة الشحن"
 
 #. Label of the rule_conditions_section (Section Break) field in DocType
 #. 'Shipping Rule'
@@ -50186,7 +50186,7 @@ msgstr "جرد المخزون"
 #. Name of a DocType
 #: erpnext/stock/doctype/stock_reconciliation_item/stock_reconciliation_item.json
 msgid "Stock Reconciliation Item"
-msgstr "جرد أصناف المخزون"
+msgstr "صنف جرد المخزون"
 
 #: erpnext/stock/doctype/item/item.py:653
 msgid "Stock Reconciliations"
@@ -50881,7 +50881,7 @@ msgstr "صنف أمر تعاقد وارد من الباطن"
 #. Name of a DocType
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_received_item/subcontracting_inward_order_received_item.json
 msgid "Subcontracting Inward Order Received Item"
-msgstr "صنف تم استلامه من الباطن"
+msgstr "صنف مستلَم لأمر تعاقد وارد من الباطن"
 
 #. Name of a DocType
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_scrap_item/subcontracting_inward_order_scrap_item.json
@@ -50891,7 +50891,7 @@ msgstr "صنف خردة أمر تعاقد وارد من الباطن"
 #. Name of a DocType
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_service_item/subcontracting_inward_order_service_item.json
 msgid "Subcontracting Inward Order Service Item"
-msgstr "صنف خدمة طلب داخلي للتعاقد من الباطن"
+msgstr "صنف خدمة أمر تعاقد وارد من الباطن"
 
 #. Label of the section_break_zwh6 (Section Break) field in DocType 'Selling
 #. Settings'
@@ -50986,7 +50986,7 @@ msgstr "أمر شراء تعاقد من الباطن"
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
 #: erpnext/subcontracting/workspace/subcontracting/subcontracting.json
 msgid "Subcontracting Receipt"
-msgstr "إيصال التعاقد من الباطن"
+msgstr "إيصال استلام التعاقد من الباطن"
 
 #. Label of the subcontracting_receipt_item (Data) field in DocType 'Purchase
 #. Receipt Item'
@@ -51701,7 +51701,7 @@ msgstr "مقارنة عروض أسعار الموردين"
 #: erpnext/buying/doctype/purchase_order_item/purchase_order_item.json
 #: erpnext/buying/doctype/supplier_quotation_item/supplier_quotation_item.json
 msgid "Supplier Quotation Item"
-msgstr "المورد اقتباس الإغلاق"
+msgstr "صنف عرض سعر المورد"
 
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.py:482
 #, python-brace-format
@@ -52009,7 +52009,7 @@ msgstr "يجب أن يكون الأصل المستهدف {0} أصلًا مركب
 #. Name of a DocType
 #: erpnext/setup/doctype/target_detail/target_detail.json
 msgid "Target Detail"
-msgstr "تفاصل الهدف"
+msgstr "تفاصيل الهدف"
 
 #: erpnext/accounts/doctype/fiscal_year/fiscal_year_dashboard.py:12
 #: erpnext/accounts/doctype/monthly_distribution/monthly_distribution_dashboard.py:13
@@ -52446,7 +52446,7 @@ msgstr "نوع الضريبة"
 #. Name of a DocType
 #: erpnext/accounts/doctype/tax_withholding_account/tax_withholding_account.json
 msgid "Tax Withholding Account"
-msgstr "حساب حجب الضرائب"
+msgstr "حساب الاستقطاع الضريبي"
 
 #. Label of the tax_withholding_category (Link) field in DocType 'Journal
 #. Entry'
@@ -52506,7 +52506,7 @@ msgstr "قيود اقتطاع الضرائب"
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 #: erpnext/accounts/doctype/tax_withholding_entry/tax_withholding_entry.json
 msgid "Tax Withholding Entry"
-msgstr "قيد اقتطاع الضريبة"
+msgstr "قيد الاستقطاع الضريبي"
 
 #. Label of the tax_withholding_group (Link) field in DocType 'Journal Entry'
 #. Label of the tax_withholding_group (Link) field in DocType 'Payment Entry'
@@ -52536,7 +52536,7 @@ msgstr "مجموعة استقطاع ضريبي"
 #. Rate'
 #: erpnext/accounts/doctype/tax_withholding_rate/tax_withholding_rate.json
 msgid "Tax Withholding Rate"
-msgstr "سعر الخصم الضريبي"
+msgstr "نسبة الاستقطاع الضريبي"
 
 #. Label of the section_break_8 (Section Break) field in DocType 'Tax
 #. Withholding Category'
@@ -53026,7 +53026,7 @@ msgstr "إقليم"
 #. Name of a DocType
 #: erpnext/accounts/doctype/territory_item/territory_item.json
 msgid "Territory Item"
-msgstr "صنف المنطقة"
+msgstr "صنف الإقليم"
 
 #. Label of the territory_manager (Link) field in DocType 'Territory'
 #: erpnext/setup/doctype/territory/territory.json
@@ -57258,7 +57258,7 @@ msgstr "الصلاحية في أيام"
 
 #: erpnext/selling/doctype/quotation/quotation.py:366
 msgid "Validity period of this quotation has ended."
-msgstr "انتهت فترة صلاحية هذا الاقتباس."
+msgstr "انتهت فترة صلاحية عرض السعر هذا."
 
 #. Option for the 'Consider Tax or Charge for' (Select) field in DocType
 #. 'Purchase Taxes and Charges'
@@ -57530,7 +57530,7 @@ msgstr "تفاصيل تقرير التقرير"
 #. Name of a DocType
 #: erpnext/stock/doctype/variant_field/variant_field.json
 msgid "Variant Field"
-msgstr "الحقل البديل"
+msgstr "حقل المتغير"
 
 #: erpnext/manufacturing/doctype/bom/bom.js:348
 #: erpnext/manufacturing/doctype/bom/bom.js:427
@@ -58226,7 +58226,7 @@ msgstr "تحذير لأوامر الشراء الجديدة"
 #. Label of the warn_rfqs (Check) field in DocType 'Supplier Scorecard'
 #: erpnext/buying/doctype/supplier_scorecard/supplier_scorecard.json
 msgid "Warn for new Request for Quotations"
-msgstr "تحذير لطلب جديد للاقتباسات"
+msgstr "التحذير عند طلبات عروض الأسعار الجديدة"
 
 #: erpnext/projects/doctype/timesheet_detail/timesheet_detail.py:134
 #, python-brace-format
@@ -58690,7 +58690,7 @@ msgstr "صنف أمر العمل"
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/work_order_operation/work_order_operation.json
 msgid "Work Order Operation"
-msgstr "عملية ترتيب العمل"
+msgstr "عملية أمر العمل"
 
 #. Label of the work_order_qty (Float) field in DocType 'Sales Order Item'
 #. Label of the work_order_qty (Float) field in DocType 'Subcontracting Inward

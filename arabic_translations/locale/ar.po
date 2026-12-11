@@ -5704,7 +5704,7 @@ msgstr "إعدادات صفحة من نحن"
 
 #. source: frappe
 msgid "About Us Team Member"
-msgstr "أعضاء فريق صفحة من نحن"
+msgstr "عضو فريق صفحة من نحن"
 
 #. source: hrms
 msgid "About me"
@@ -8797,7 +8797,7 @@ msgstr "سلفة مجدولة للإرجاع"
 
 #. source: erpnext
 msgid "Advance Taxes and Charges"
-msgstr "الضرائب والرسوم المقدمة"
+msgstr "ضرائب ورسوم الدفعة المقدمة"
 
 #. source: erpnext
 msgid "Advance Voucher No"
@@ -14805,7 +14805,7 @@ msgstr "إنشاء تلقائي لجهة الاتصال"
 
 #. source: frappe
 msgid "Auto Email Report"
-msgstr "إرسال التقارير عبر البريد الإلكتروني الياً"
+msgstr "تقرير البريد الإلكتروني التلقائي"
 
 #. source: erpnext
 msgid "Auto Fetch"
@@ -15749,7 +15749,7 @@ msgstr "مستكشف قائمة مواد"
 
 #. source: erpnext
 msgid "BOM Explosion Item"
-msgstr "تفكيك أصناف قائمة المواد"
+msgstr "صنف قائمة المواد المفصّلة"
 
 #. source: erpnext
 msgid "BOM ID"
@@ -15813,7 +15813,7 @@ msgstr "تقارير قوائم المواد"
 
 #. source: erpnext
 msgid "BOM Scrap Item"
-msgstr "الصنف الخردة بقائمة المواد"
+msgstr "صنف خردة قائمة المواد"
 
 #. source: erpnext
 msgid "BOM Search"
@@ -17282,7 +17282,7 @@ msgstr "قبل التحقق"
 
 #. source: erpnext
 msgid "Before reconciliation"
-msgstr "قبل المصالحة"
+msgstr "قبل التسوية"
 
 #. source: frappe
 msgid "Before the first step"
@@ -17913,19 +17913,19 @@ msgstr "تصنيف المدونة"
 
 #. source: frappe
 msgid "Blog Intro"
-msgstr "بداية المدونه"
+msgstr "مقدمة المنشور"
 
 #. source: frappe
 msgid "Blog Introduction"
-msgstr "مقدمة المدونه"
+msgstr "مقدمة المنشور"
 
 #. source: frappe
 msgid "Blog Post"
-msgstr "منشور المدونه"
+msgstr "منشور مدونة"
 
 #. source: frappe
 msgid "Blog Settings"
-msgstr "إعدادات المدونه"
+msgstr "إعدادات المدونة"
 
 #. source: erpnext
 msgid "Blog Subscriber"
@@ -17933,7 +17933,7 @@ msgstr "مدونه المشترك"
 
 #. source: frappe
 msgid "Blog Title"
-msgstr "عنوان المدونه"
+msgstr "عنوان المنشور"
 
 #. source: frappe
 msgid "Blogger"
@@ -24117,7 +24117,7 @@ msgstr "تاريخ الاتصال"
 
 #. source: frappe
 msgid "Communication Link"
-msgstr "حلقة اتصال"
+msgstr "رابط المراسلة"
 
 #. source: frappe
 msgid "Communication Logs"
@@ -25640,7 +25640,7 @@ msgstr "معدل الاستهلاك"
 
 #. source: frappe
 msgid "Contact"
-msgstr "اتصال"
+msgstr "جهة اتصال"
 
 #. source: frappe
 #, python-brace-format
@@ -25710,7 +25710,7 @@ msgstr "مسؤول الاتصال لا ينتمي إلى {0}"
 
 #. source: frappe
 msgid "Contact Phone"
-msgstr "هاتف الاتصال"
+msgstr "هاتف جهة الاتصال"
 
 #. source: frappe
 msgid "Contact Synced with Google Contacts."
@@ -29226,7 +29226,7 @@ msgstr "محددات مخصصة"
 
 #. source: frappe
 msgid "Custom DocPerm"
-msgstr "DocPerm مخصص"
+msgstr "إذن مستند مخصص"
 
 #. source: frappe
 msgid "Custom Document Types"
@@ -29662,7 +29662,7 @@ msgstr "مقدَّم من الزبون"
 
 #. source: erpnext
 msgid "Customer Provided Item Cost"
-msgstr "تكلفة السلعة المقدمة من الزبون"
+msgstr "تكلفة الصنف المقدَّم من الزبون"
 
 #. source: erpnext
 msgid "Customer Reports"
@@ -32267,7 +32267,7 @@ msgstr "نوع إشعار حالة التسليم"
 
 #. source: erpnext
 msgid "Delivery Stop"
-msgstr "توقف التسليم"
+msgstr "محطة التسليم"
 
 #. source: erpnext
 msgid "Delivery Stops"
@@ -35061,7 +35061,7 @@ msgstr "فئات رخصة القيادة"
 
 #. source: erpnext
 msgid "Driving License Category"
-msgstr "رخصة قيادة الفئة"
+msgstr "فئة رخصة القيادة"
 
 #. source: erpnext
 msgid "Drop Procedures"
@@ -35593,7 +35593,7 @@ msgstr "تسمية عوامل التصفية الديناميكية"
 
 #. source: frappe
 msgid "Dynamic Link"
-msgstr "الارتباط الحيوي"
+msgstr "رابط ديناميكي"
 
 #. source: frappe
 msgid "Dynamic Report Filters"
@@ -36425,7 +36425,7 @@ msgstr "تفاصيل البريد الإلكتروني"
 
 #. source: erpnext
 msgid "Email Digest"
-msgstr "ملخص مرسل عن طريق الإيميل"
+msgstr "ملخص البريد الإلكتروني"
 
 #. source: erpnext
 msgid "Email Digest Recipient"
@@ -36433,7 +36433,7 @@ msgstr "مستلم ملخص البريد الإلكتروني"
 
 #. source: erpnext
 msgid "Email Digest Settings"
-msgstr "إعدادات الملخصات المرسلة عبر الإيميل"
+msgstr "إعدادات ملخص البريد الإلكتروني"
 
 #. source: erpnext
 #, python-brace-format
@@ -36442,7 +36442,7 @@ msgstr "ملخص البريد الإلكتروني: {0}"
 
 #. source: frappe
 msgid "Email Domain"
-msgstr "المجال البريد الإلكتروني"
+msgstr "نطاق البريد الإلكتروني"
 
 #. source: frappe
 msgid "Email Flag Queue"
@@ -36458,13 +36458,13 @@ msgstr "مجموعة بريد إلكتروني"
 
 #. source: frappe
 msgid "Email Group Member"
-msgstr "أرسل عضو المجموعة"
+msgstr "عضو مجموعة البريد الإلكتروني"
 
 #. source: frappe
 msgid "Email Header"
 msgstr "ترويسة البريد الإلكتروني"
 
-#. source: hrms
+#. source: frappe
 msgid "Email ID"
 msgstr "البريد الإلكتروني"
 
@@ -36699,7 +36699,7 @@ msgstr "تم إرسال البريد الإلكتروني بنجاح."
 
 #. source: erpnext
 msgid "Email sent to"
-msgstr "تم إرسال الإيميل إلى"
+msgstr "أُرسل البريد الإلكتروني إلى"
 
 #. source: hrms
 #, python-brace-format
@@ -42730,7 +42730,7 @@ msgstr "صنف المنتج النهائي"
 
 #. source: erpnext
 msgid "Finished Good Item Code"
-msgstr "انتهى رمز السلعة جيدة"
+msgstr "رمز صنف المنتج التام"
 
 #. source: erpnext
 msgid "Finished Good Item Qty"
@@ -46175,7 +46175,7 @@ msgstr "البحث الشامل"
 
 #. source: frappe
 msgid "Global Search DocType"
-msgstr "البحث العالمي DocType"
+msgstr "نوع مستند البحث الشامل"
 
 #. source: frappe
 msgid "Global Search Document Types Reset."
@@ -46526,7 +46526,7 @@ msgstr "تقويم Google"
 
 #. source: frappe
 msgid "Google Contacts"
-msgstr "اتصالات جوجل"
+msgstr "جهات اتصال جوجل"
 
 #. source: frappe
 msgid "Google Contacts - Could not import a contact"
@@ -46548,7 +46548,7 @@ msgstr "معرف جهات اتصال Google"
 
 #. source: frappe
 msgid "Google Drive"
-msgstr "محرك جوجل"
+msgstr "جوجل درايف"
 
 #. source: frappe
 #, python-brace-format
@@ -52008,7 +52008,7 @@ msgstr "مذكرة تركيب"
 
 #. source: erpnext
 msgid "Installation Note Item"
-msgstr "ملاحظة تثبيت الإغلاق"
+msgstr "صنف مذكرة التركيب"
 
 #. source: erpnext
 #, python-brace-format
@@ -55350,7 +55350,7 @@ msgstr "سمة صنف"
 
 #. source: erpnext
 msgid "Item Attribute Value"
-msgstr "قيمة مواصفة الصنف"
+msgstr "قيمة سمة الصنف"
 
 #. source: erpnext
 msgid "Item Attribute Values"
@@ -55386,7 +55386,7 @@ msgstr "كود الصنف > مجموعة الأصناف > العلامة الت�
 
 #. source: erpnext
 msgid "Item Code cannot be changed for Serial No."
-msgstr "لا يمكن تغيير رمز السلعة للرقم التسلسلي"
+msgstr "لا يمكن تغيير رمز الصنف للرقم التسلسلي."
 
 #. source: erpnext
 #, python-brace-format
@@ -55400,7 +55400,7 @@ msgstr "رمز الصنف: {0} غير متوفر ضمن المستودع {1}."
 
 #. source: erpnext
 msgid "Item Customer Detail"
-msgstr "تفاصيل الزبون لهذا الصنف"
+msgstr "تفاصيل زبون الصنف"
 
 #. source: erpnext
 msgid "Item Default"
@@ -55428,7 +55428,7 @@ msgstr "افتراضيات مجموعة الأصناف"
 
 #. source: erpnext
 msgid "Item Group Name"
-msgstr "اسم مجموعة السلعة"
+msgstr "اسم مجموعة الأصناف"
 
 #. source: erpnext
 msgid "Item Group Override"
@@ -55485,7 +55485,7 @@ msgstr "مصنّع صنف"
 
 #. source: erpnext
 msgid "Item Name"
-msgstr "اسم السلعة"
+msgstr "اسم الصنف"
 
 #. source: erpnext
 msgid "Item Name is required."
@@ -55493,7 +55493,7 @@ msgstr "اسم الصنف مطلوب."
 
 #. source: erpnext
 msgid "Item Naming By"
-msgstr "تسمية السلعة بواسطة"
+msgstr "تسمية الصنف حسب"
 
 #. source: erpnext
 msgid "Item Out of Stock"
@@ -55558,7 +55558,7 @@ msgstr "مرجع الصنف"
 
 #. source: erpnext
 msgid "Item Reorder"
-msgstr "الصنف إعادة ترتيب"
+msgstr "إعادة طلب الصنف"
 
 #. source: erpnext
 msgid "Item Reports"
@@ -55687,7 +55687,7 @@ msgstr "متغير صنف"
 
 #. source: erpnext
 msgid "Item Variant Attribute"
-msgstr "وصف متغير الصنف"
+msgstr "سمة متغير الصنف"
 
 #. source: erpnext
 msgid "Item Variant Details"
@@ -55797,7 +55797,7 @@ msgstr "الصنف يجب إضافته مستخدما مفتاح \"احصل عل
 
 #. source: erpnext
 msgid "Item name"
-msgstr "اسم السلعة"
+msgstr "اسم الصنف"
 
 #. source: erpnext
 msgid "Item operation"
@@ -60836,7 +60836,7 @@ msgstr "تفاصيل جدول الصيانة"
 
 #. source: erpnext
 msgid "Maintenance Schedule Item"
-msgstr "جدول صيانة صنف"
+msgstr "صنف جدول الصيانة"
 
 #. source: erpnext
 msgid ""
@@ -61763,7 +61763,7 @@ msgstr "جدول إنتاج رئيسي"
 
 #. source: erpnext
 msgid "Master Production Schedule Item"
-msgstr "صنف من أصناف جدول الإنتاج الرئيسي"
+msgstr "صنف جدول الإنتاج الرئيسي"
 
 #. source: hrms
 msgid "Masters"
@@ -61887,7 +61887,7 @@ msgstr "تفاصيل طلب مواد"
 
 #. source: erpnext
 msgid "Material Request Item"
-msgstr "صنف المواد المطلوبة"
+msgstr "صنف طلب المواد"
 
 #. source: erpnext
 msgid "Material Request No"
@@ -61895,7 +61895,7 @@ msgstr "رقم طلب المواد"
 
 #. source: erpnext
 msgid "Material Request Plan Item"
-msgstr "المادة طلب خطة الصنف"
+msgstr "صنف خطة طلب المواد"
 
 #. source: erpnext
 msgid "Material Request Planning"
@@ -63007,11 +63007,11 @@ msgstr "المسافة المقطوعة"
 
 #. source: frappe
 msgid "Milestone"
-msgstr "معلم"
+msgstr "مرحلة رئيسية"
 
 #. source: frappe
 msgid "Milestone Tracker"
-msgstr "متتبع مراحل"
+msgstr "متتبع المراحل الرئيسية"
 
 #. source: erpnext
 msgid "Milibar"
@@ -63541,7 +63541,7 @@ msgstr "طريقة دفع"
 
 #. source: erpnext
 msgid "Mode of Payment Account"
-msgstr "طريقة حساب الدفع"
+msgstr "حساب طريقة الدفع"
 
 #. source: erpnext
 #, python-brace-format
@@ -65580,7 +65580,7 @@ msgstr "مرفق النشرة الإخبارية"
 
 #. source: frappe
 msgid "Newsletter Email Group"
-msgstr "البريد الإلكتروني المجموعة البريدية"
+msgstr "مجموعة بريد النشرة الإخبارية"
 
 #. source: frappe
 msgid "Newsletter Manager"
@@ -68013,7 +68013,7 @@ msgstr "المهام غير المكتملة"
 
 #. source: erpnext
 msgid "Non Conformance"
-msgstr "غير مطابقة"
+msgstr "عدم مطابقة"
 
 #. source: erpnext
 msgid "Non Depreciable Category"
@@ -68665,11 +68665,11 @@ msgstr "ليست مساحة عملك"
 
 #. source: frappe
 msgid "Note"
-msgstr "ملاحظات"
+msgstr "ملاحظة"
 
 #. source: frappe
 msgid "Note Seen By"
-msgstr "ملاحظة يراها"
+msgstr "اطّلع على الملاحظة"
 
 #. source: erpnext
 msgid ""
@@ -68703,7 +68703,7 @@ msgstr "ملاحظة: تاريخ الاستحقاق يتجاوز أيام الا
 
 #. source: erpnext
 msgid "Note: Email will not be sent to disabled users"
-msgstr "ملاحظة: لن يتم إرسال الإيميل إلى المستخدم الغير نشط"
+msgstr "ملاحظة: لن يُرسَل البريد الإلكتروني إلى المستخدمين المعطّلين"
 
 #. source: frappe
 msgid "Note: Etc timezones have their signs reversed."
@@ -69021,7 +69021,7 @@ msgstr "نص الإشعار"
 
 #. source: frappe
 msgid "Notification Recipient"
-msgstr "مستلم الإعلام"
+msgstr "مستلم الإشعار"
 
 #. source: frappe
 msgid "Notification Settings"
@@ -71739,7 +71739,7 @@ msgstr "أداة إنشاء فاتورة افتتاحية"
 
 #. source: erpnext
 msgid "Opening Invoice Creation Tool Item"
-msgstr "أداة إنشاء فاتورة صنف افتتاحية"
+msgstr "صنف أداة إنشاء الفواتير الافتتاحية"
 
 #. source: erpnext
 msgid "Opening Invoice Item"
@@ -72183,7 +72183,7 @@ msgstr "يجب أن يكون حقل فرصة البيع من أحد {0}"
 
 #. source: erpnext
 msgid "Opportunity Item"
-msgstr "فرصة السلعة"
+msgstr "صنف الفرصة"
 
 #. source: erpnext
 msgid "Opportunity Lost Reason"
@@ -73579,7 +73579,7 @@ msgstr "فاتورة نقطة بيع"
 
 #. source: erpnext
 msgid "POS Invoice Item"
-msgstr "صنف فاتورة نقاط البيع"
+msgstr "صنف فاتورة نقطة البيع"
 
 #. source: erpnext
 msgid "POS Invoice Merge Log"
@@ -73587,7 +73587,7 @@ msgstr "سجل دمج فواتير نقطة بيع"
 
 #. source: erpnext
 msgid "POS Invoice Reference"
-msgstr "مرجع فاتورة نقاط البيع"
+msgstr "مرجع فاتورة نقطة البيع"
 
 #. source: erpnext
 msgid "POS Invoice is already consolidated"
@@ -73634,7 +73634,7 @@ msgstr "تفاصيل صنف نقطة البيع"
 
 #. source: erpnext
 msgid "POS Item Group"
-msgstr "مجموعة المواد لنقطة البيع"
+msgstr "مجموعة أصناف نقطة البيع"
 
 #. source: erpnext
 msgid "POS Item Selector"
@@ -73681,7 +73681,7 @@ msgstr "تم إلغاء قيد افتتاح نقطة البيع. يرجى تحد
 
 #. source: erpnext
 msgid "POS Payment Method"
-msgstr "طريقة الدفع في نقاط البيع"
+msgstr "طريقة الدفع في نقطة البيع"
 
 #. source: erpnext
 msgid "POS Profile"
@@ -73707,7 +73707,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "POS Profile User"
-msgstr "نقاط البيع الشخصية الملف الشخصي"
+msgstr "مستخدم ملف نقطة البيع"
 
 #. source: erpnext
 #, python-brace-format
@@ -75124,7 +75124,7 @@ msgstr "إيقاف المهمة مؤقتًا"
 
 #. source: erpnext
 msgid "Pause SLA On Status"
-msgstr "إيقاف مؤقت لحالة SLA"
+msgstr "إيقاف اتفاقية مستوى الخدمة مؤقتًا عند الحالة"
 
 #. source: frappe
 msgid "Pause the run"
@@ -75336,7 +75336,7 @@ msgstr "خصم قيد الدفع"
 
 #. source: erpnext
 msgid "Payment Entry Reference"
-msgstr "قيد الدفع المرجعي"
+msgstr "مرجع قيد الدفع"
 
 #. source: erpnext
 msgid "Payment Entry Settings"
@@ -75482,11 +75482,11 @@ msgstr "تسوية مدفوعات"
 
 #. source: erpnext
 msgid "Payment Reconciliation Allocation"
-msgstr "تخصيص تسوية الدفع"
+msgstr "تخصيص تسوية المدفوعات"
 
 #. source: erpnext
 msgid "Payment Reconciliation Invoice"
-msgstr "فاتورة تسوية الدفع"
+msgstr "فاتورة تسوية المدفوعات"
 
 #. source: erpnext
 #, python-brace-format
@@ -75495,7 +75495,7 @@ msgstr "وظيفة تسوية الدفع: {0} قيد التشغيل لهذا ا�
 
 #. source: erpnext
 msgid "Payment Reconciliation Payment"
-msgstr "دفع المصالحة الدفع"
+msgstr "دفعة تسوية المدفوعات"
 
 #. source: erpnext
 msgid "Payment Reconciliation Settings"
@@ -75881,7 +75881,7 @@ msgstr "عملات مربوطة"
 
 #. source: erpnext
 msgid "Pegged Currency Details"
-msgstr "تفاصيل العملة المرتبطة"
+msgstr "تفاصيل العملات المربوطة"
 
 #. source: frappe
 msgid "Pending"
@@ -76962,7 +76962,7 @@ msgstr "قائمة الانتقاء غير مكتملة"
 
 #. source: erpnext
 msgid "Pick List Item"
-msgstr "اختيار صنف القائمة"
+msgstr "صنف قائمة الانتقاء"
 
 #. source: erpnext
 msgid "Pick Manually"
@@ -77316,7 +77316,7 @@ msgstr "سر منقوشة"
 
 #. source: erpnext
 msgid "Plaid Settings"
-msgstr "إعدادات منقوشة"
+msgstr "إعدادات Plaid"
 
 #. source: erpnext
 #, python-brace-format
@@ -80228,7 +80228,7 @@ msgstr "البوابة القائمة"
 
 #. source: frappe
 msgid "Portal Menu Item"
-msgstr "بوابة عنصر القائمة"
+msgstr "عنصر قائمة البوابة"
 
 #. source: frappe
 msgid "Portal Settings"
@@ -80885,7 +80885,7 @@ msgstr "قائمة الأسعار والعملة"
 
 #. source: erpnext
 msgid "Price List Country"
-msgstr "قائمة الأسعار البلد"
+msgstr "بلد قائمة الأسعار"
 
 #. source: erpnext
 msgid "Price List Currency"
@@ -80909,7 +80909,7 @@ msgstr "قائمة الأسعار اسم"
 
 #. source: erpnext
 msgid "Price List Rate"
-msgstr "سعر السلعة حسب قائمة الأسعار"
+msgstr "سعر قائمة الأسعار"
 
 #. source: erpnext
 msgid "Price List Rate (Company Currency)"
@@ -81015,7 +81015,7 @@ msgstr "قاعدة تسعير"
 
 #. source: erpnext
 msgid "Pricing Rule Brand"
-msgstr "قاعدة تسعير العلامة التجارية"
+msgstr "العلامة التجارية لقاعدة التسعير"
 
 #. source: erpnext
 msgid "Pricing Rule Detail"
@@ -81027,11 +81027,11 @@ msgstr "تعليمات قاعدة التسعير"
 
 #. source: erpnext
 msgid "Pricing Rule Item Code"
-msgstr "قاعدة صنف التسعير"
+msgstr "رمز صنف قاعدة التسعير"
 
 #. source: erpnext
 msgid "Pricing Rule Item Group"
-msgstr "مجموعة قاعدة التسعير"
+msgstr "مجموعة أصناف قاعدة التسعير"
 
 #. source: erpnext
 msgid "Pricing Rule Removed"
@@ -81332,7 +81332,7 @@ msgstr "حُدِّثت إعدادات الطباعة"
 
 #. source: frappe
 msgid "Print Style"
-msgstr "الطباعة ستايل"
+msgstr "نمط الطباعة"
 
 #. source: frappe
 msgid "Print Style Name"
@@ -81340,7 +81340,7 @@ msgstr "اسم نمط الطباعة"
 
 #. source: frappe
 msgid "Print Style Preview"
-msgstr "معاينة قبل الطباعة ستايل"
+msgstr "معاينة نمط الطباعة"
 
 #. source: erpnext
 msgid "Print UOM after Quantity"
@@ -81613,7 +81613,7 @@ msgstr "سجل معالجة تسوية المدفوعات"
 
 #. source: erpnext
 msgid "Process Payment Reconciliation Log Allocations"
-msgstr "تخصيصات سجل معالجة تسوية الدفع"
+msgstr "تخصيصات سجل معالجة تسوية المدفوعات"
 
 #. source: hrms
 msgid "Process Payroll Accounting Entry based on Employee"
@@ -81625,7 +81625,7 @@ msgstr "معالجة قيد إقفال الفترة"
 
 #. source: erpnext
 msgid "Process Period Closing Voucher Detail"
-msgstr "تفاصيل معالجة سند إقفال الفترة"
+msgstr "تفاصيل معالجة قيد إقفال الفترة"
 
 #. source: erpnext
 msgid "Process Period Closing Voucher must be submitted before processing"
@@ -81653,7 +81653,7 @@ msgstr "معالجة كشف الحسابات (نسخة كربونية)"
 
 #. source: erpnext
 msgid "Process Statement Of Accounts Customer"
-msgstr "بيان العملية لحسابات الزبائن"
+msgstr "زبون معالجة كشوف الحسابات"
 
 #. source: erpnext
 msgid "Process Subscription"
@@ -81862,7 +81862,7 @@ msgstr "تم ترحيل خطة الإنتاج بالفعل"
 
 #. source: erpnext
 msgid "Production Plan Item"
-msgstr "خطة إنتاج السلعة"
+msgstr "صنف خطة الإنتاج"
 
 #. source: erpnext
 msgid "Production Plan Item Reference"
@@ -81870,7 +81870,7 @@ msgstr "مرجع صنف خطة الإنتاج"
 
 #. source: erpnext
 msgid "Production Plan Material Request"
-msgstr "خطة إنتاج طلب المواد"
+msgstr "طلب مواد خطة الإنتاج"
 
 #. source: erpnext
 msgid "Production Plan Material Request Warehouse"
@@ -81886,7 +81886,7 @@ msgstr "تم تجاوز كمية خطة الإنتاج"
 
 #. source: erpnext
 msgid "Production Plan Sales Order"
-msgstr "خطة الإنتاج لأمر المبيعات"
+msgstr "أمر بيع خطة الإنتاج"
 
 #. source: erpnext
 msgid ""
@@ -82320,7 +82320,7 @@ msgstr "خصم سعر المخطط الترويجي"
 
 #. source: erpnext
 msgid "Promotional Scheme Product Discount"
-msgstr "خصم المنتج خطة ترويجية"
+msgstr "خصم منتج المخطط الترويجي"
 
 #. source: hrms
 msgid "Promotions (This Month)"
@@ -82390,7 +82390,7 @@ msgstr "تجهيز العروض"
 
 #. source: erpnext
 msgid "Proposal/Price Quote"
-msgstr "اقتراح / سعر الاقتباس"
+msgstr "مقترح / عرض سعر"
 
 #. source: erpnext
 msgid "Prorate"
@@ -82402,7 +82402,7 @@ msgstr "زبون مرتقب"
 
 #. source: erpnext
 msgid "Prospect Lead"
-msgstr "زبون محتمل رئيسي"
+msgstr "زبون محتمل للزبون المرتقب"
 
 #. source: erpnext
 msgid "Prospect Name"
@@ -82410,7 +82410,7 @@ msgstr "اسم الزبون المرتقب"
 
 #. source: erpnext
 msgid "Prospect Opportunity"
-msgstr "فرصة زبون محتمل"
+msgstr "فرصة الزبون المرتقب"
 
 #. source: erpnext
 msgid "Prospect Owner"
@@ -82723,11 +82723,11 @@ msgstr "فاتورة شراء"
 
 #. source: erpnext
 msgid "Purchase Invoice Advance"
-msgstr "عربون فاتورة الشراء"
+msgstr "دفعة مقدمة لفاتورة الشراء"
 
 #. source: erpnext
 msgid "Purchase Invoice Item"
-msgstr "أصناف فاتورة المشتريات"
+msgstr "صنف فاتورة الشراء"
 
 #. source: erpnext
 msgid "Purchase Invoice Settings"
@@ -82793,7 +82793,7 @@ msgstr "صنف أمر الشراء"
 
 #. source: erpnext
 msgid "Purchase Order Item Supplied"
-msgstr "الأصناف المزوده بأمر الشراء"
+msgstr "صنف مورَّد لأمر الشراء"
 
 #. source: erpnext
 #, python-brace-format
@@ -82924,11 +82924,11 @@ msgstr "تفاصيل إشعار استلام مشتريات"
 
 #. source: erpnext
 msgid "Purchase Receipt Item"
-msgstr "أصناف استلام الشراء"
+msgstr "صنف إشعار استلام المشتريات"
 
 #. source: erpnext
 msgid "Purchase Receipt Item Supplied"
-msgstr "شراء السلعة استلام الموردة"
+msgstr "صنف مورَّد لإشعار استلام المشتريات"
 
 #. source: erpnext
 msgid "Purchase Receipt Items"
@@ -83014,7 +83014,7 @@ msgstr "فئة اقتطاع ضريبة الشراء"
 
 #. source: erpnext
 msgid "Purchase Taxes and Charges"
-msgstr "الضرائب والرسوم الشراء"
+msgstr "ضرائب ورسوم المشتريات"
 
 #. source: erpnext
 msgid "Purchase Taxes and Charges Template"
@@ -83557,7 +83557,7 @@ msgstr "هدف الجودة"
 
 #. source: erpnext
 msgid "Quality Goal Objective"
-msgstr "هدف جودة الهدف"
+msgstr "غاية هدف الجودة"
 
 #. source: erpnext
 msgid "Quality Inspection"
@@ -83581,7 +83581,7 @@ msgstr "مجموعة معايير فحص الجودة"
 
 #. source: erpnext
 msgid "Quality Inspection Reading"
-msgstr "جودة التفتيش القراءة"
+msgstr "قراءة فحص الجودة"
 
 #. source: erpnext
 msgid "Quality Inspection Required"
@@ -84105,7 +84105,7 @@ msgstr "مبلغ عرض السعر"
 
 #. source: erpnext
 msgid "Quotation Item"
-msgstr "صنف المناقصة"
+msgstr "صنف عرض السعر"
 
 #. source: erpnext
 msgid "Quotation Lost Reason"
@@ -84113,7 +84113,7 @@ msgstr "سبب خسارة عرض سعر"
 
 #. source: erpnext
 msgid "Quotation Lost Reason Detail"
-msgstr "اقتباس تفاصيل سبب فقد"
+msgstr "تفاصيل سبب خسارة عرض السعر"
 
 #. source: erpnext
 msgid "Quotation Number"
@@ -84174,7 +84174,7 @@ msgstr "عروض مسعرة: "
 
 #. source: erpnext
 msgid "Quote Status"
-msgstr "حالة المناقصة"
+msgstr "حالة عرض السعر"
 
 #. source: erpnext
 msgid "Quote a price"
@@ -87752,11 +87752,11 @@ msgstr "طلب عرض سعر"
 
 #. source: erpnext
 msgid "Request for Quotation Item"
-msgstr "طلب تسعيرة الصنف"
+msgstr "صنف طلب عرض السعر"
 
 #. source: erpnext
 msgid "Request for Quotation Supplier"
-msgstr "طلب تسعيرة مزود"
+msgstr "مورد طلب عرض السعر"
 
 #. source: erpnext
 msgid "Request for Raw Materials"
@@ -93813,7 +93813,7 @@ msgstr "تم استيفاء اتفاقية مستوى الخدمة في"
 
 #. source: erpnext
 msgid "SLA Fulfilled On Status"
-msgstr "حالة استيفاء اتفاقية مستوى الخدمة في"
+msgstr "استيفاء اتفاقية مستوى الخدمة عند الحالة"
 
 #. source: erpnext
 msgid "SLA Paused On"
@@ -94386,7 +94386,7 @@ msgstr "رقم فاتورة المبيعات"
 
 #. source: erpnext
 msgid "Sales Invoice Payment"
-msgstr "دفع فاتورة المبيعات"
+msgstr "دفعة فاتورة المبيعات"
 
 #. source: erpnext
 msgid "Sales Invoice Reference"
@@ -94744,7 +94744,7 @@ msgstr "ضرائب المبيعات"
 
 #. source: erpnext
 msgid "Sales Taxes and Charges"
-msgstr "الضرائب على المبيعات والرسوم"
+msgstr "ضرائب ورسوم المبيعات"
 
 #. source: erpnext
 msgid "Sales Taxes and Charges Template"
@@ -95514,7 +95514,7 @@ msgstr "المجدول"
 
 #. source: frappe
 msgid "Scheduler Event"
-msgstr "حدث مُجدوِل"
+msgstr "حدث المجدول"
 
 #. source: frappe
 msgid "Scheduler Inactive"
@@ -100340,7 +100340,7 @@ msgstr "قاعدة شحن"
 
 #. source: erpnext
 msgid "Shipping Rule Condition"
-msgstr "حالة قاعدة الشحن"
+msgstr "شرط قاعدة الشحن"
 
 #. source: erpnext
 msgid "Shipping Rule Conditions"
@@ -102158,7 +102158,7 @@ msgstr "الصابون والمنظفات"
 
 #. source: frappe
 msgid "Social Link Settings"
-msgstr "إعدادات الارتباط الاجتماعي"
+msgstr "إعدادات روابط التواصل الاجتماعي"
 
 #. source: frappe
 msgid "Social Link Type"
@@ -104195,7 +104195,7 @@ msgstr "جرد المخزون"
 
 #. source: erpnext
 msgid "Stock Reconciliation Item"
-msgstr "جرد أصناف المخزون"
+msgstr "صنف جرد المخزون"
 
 #. source: erpnext
 msgid ""
@@ -105112,7 +105112,7 @@ msgstr "صنف أمر تعاقد وارد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Inward Order Received Item"
-msgstr "صنف تم استلامه من الباطن"
+msgstr "صنف مستلَم لأمر تعاقد وارد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Inward Order Scrap Item"
@@ -105124,7 +105124,7 @@ msgstr "الصنف الثانوي لأمر التعاقد من الباطن ال
 
 #. source: erpnext
 msgid "Subcontracting Inward Order Service Item"
-msgstr "صنف خدمة طلب داخلي للتعاقد من الباطن"
+msgstr "صنف خدمة أمر تعاقد وارد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Inward Order Summary"
@@ -105177,7 +105177,7 @@ msgstr "أمر شراء تعاقد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Receipt"
-msgstr "إيصال التعاقد من الباطن"
+msgstr "إيصال استلام التعاقد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Receipt Item"
@@ -106691,7 +106691,7 @@ msgstr "مقارنة عروض أسعار الموردين"
 
 #. source: erpnext
 msgid "Supplier Quotation Item"
-msgstr "المورد اقتباس الإغلاق"
+msgstr "صنف عرض سعر المورد"
 
 #. source: erpnext
 #, python-brace-format
@@ -107127,7 +107127,7 @@ msgstr "لا يمكن إعادة تسمية الحقول التي تم إنشا�
 
 #. source: frappe
 msgid "System Health"
-msgstr "صحة النظام"
+msgstr "سلامة النظام"
 
 #. source: frappe
 msgid "System Health Report"
@@ -107135,23 +107135,23 @@ msgstr "تقرير سلامة النظام"
 
 #. source: frappe
 msgid "System Health Report Errors"
-msgstr "أخطاء تقرير صحة النظام"
+msgstr "أخطاء تقرير سلامة النظام"
 
 #. source: frappe
 msgid "System Health Report Failing Jobs"
-msgstr "المهام الفاشلة في تقرير صحة النظام"
+msgstr "المهام الفاشلة في تقرير سلامة النظام"
 
 #. source: frappe
 msgid "System Health Report Queue"
-msgstr "قائمة انتظار تقرير صحة النظام"
+msgstr "قائمة انتظار تقرير سلامة النظام"
 
 #. source: frappe
 msgid "System Health Report Tables"
-msgstr "جداول تقرير صحة النظام"
+msgstr "جداول تقرير سلامة النظام"
 
 #. source: frappe
 msgid "System Health Report Workers"
-msgstr "عمال تقرير صحة النظام"
+msgstr "عمال تقرير سلامة النظام"
 
 #. source: erpnext
 msgid "System In Use"
@@ -107388,7 +107388,7 @@ msgstr "Tabloid"
 
 #. source: frappe
 msgid "Tag"
-msgstr "بطاقة شعار"
+msgstr "وسم"
 
 #. source: erpnext
 msgid "Tag Line"
@@ -107511,7 +107511,7 @@ msgstr "يجب أن يكون الأصل المستهدف {0} أصلًا مركب
 
 #. source: erpnext
 msgid "Target Detail"
-msgstr "تفاصل الهدف"
+msgstr "تفاصيل الهدف"
 
 #. source: erpnext
 msgid "Target Details"
@@ -107946,7 +107946,7 @@ msgstr "الاستقطاع الضريبي"
 
 #. source: erpnext
 msgid "Tax Withholding Account"
-msgstr "حساب حجب الضرائب"
+msgstr "حساب الاستقطاع الضريبي"
 
 #. source: erpnext
 msgid "Tax Withholding Category"
@@ -107962,7 +107962,7 @@ msgstr "قيود اقتطاع الضرائب"
 
 #. source: erpnext
 msgid "Tax Withholding Entry"
-msgstr "قيد اقتطاع الضريبة"
+msgstr "قيد الاستقطاع الضريبي"
 
 #. source: erpnext
 msgid "Tax Withholding Group"
@@ -107970,7 +107970,7 @@ msgstr "مجموعة استقطاع ضريبي"
 
 #. source: erpnext
 msgid "Tax Withholding Rate"
-msgstr "سعر الخصم الضريبي"
+msgstr "نسبة الاستقطاع الضريبي"
 
 #. source: erpnext
 msgid "Tax Withholding Rates"
@@ -108402,7 +108402,7 @@ msgstr "إقليم"
 
 #. source: erpnext
 msgid "Territory Item"
-msgstr "صنف المنطقة"
+msgstr "صنف الإقليم"
 
 #. source: erpnext
 msgid "Territory Manager"
@@ -115052,7 +115052,7 @@ msgstr "أفضل 10"
 
 #. source: frappe
 msgid "Top Bar Item"
-msgstr "أفضل شريط الإغلاق"
+msgstr "عنصر الشريط العلوي"
 
 #. source: frappe
 msgid "Top Bar Items"
@@ -119953,7 +119953,7 @@ msgstr "دور المستخدم"
 
 #. source: frappe
 msgid "User Role Profile"
-msgstr "ملف تعريف دور المستخدم"
+msgstr "ملف أدوار المستخدم"
 
 #. source: frappe
 msgid "User Select Document Type"
@@ -120562,7 +120562,7 @@ msgstr "الصلاحية في أيام"
 
 #. source: erpnext
 msgid "Validity period of this quotation has ended."
-msgstr "انتهت فترة صلاحية هذا الاقتباس."
+msgstr "انتهت فترة صلاحية عرض السعر هذا."
 
 #. source: erpnext
 msgid "Valuation"
@@ -121070,7 +121070,7 @@ msgstr "تفاصيل تقرير التقرير"
 
 #. source: erpnext
 msgid "Variant Field"
-msgstr "الحقل البديل"
+msgstr "حقل المتغير"
 
 #. source: erpnext
 msgid "Variant Item"
@@ -122191,7 +122191,7 @@ msgstr "تحذير لأوامر الشراء الجديدة"
 
 #. source: erpnext
 msgid "Warn for new Request for Quotations"
-msgstr "تحذير لطلب جديد للاقتباسات"
+msgstr "التحذير عند طلبات عروض الأسعار الجديدة"
 
 #. source: erpnext
 msgid ""
@@ -122738,19 +122738,19 @@ msgstr "خطاف ويب (Webhook)"
 
 #. source: frappe
 msgid "Webhook Data"
-msgstr "بيانات ويبهوك"
+msgstr "بيانات خطاف الويب"
 
 #. source: frappe
 msgid "Webhook Header"
-msgstr "رأس ويبهوك"
+msgstr "ترويسة خطاف الويب"
 
 #. source: frappe
 msgid "Webhook Headers"
-msgstr "رؤوس ويبهوك"
+msgstr "ترويسات خطاف الويب"
 
 #. source: frappe
 msgid "Webhook Request"
-msgstr "طلب ويبهوك"
+msgstr "طلب خطاف الويب"
 
 #. source: frappe
 msgid "Webhook Request Log"
@@ -122814,7 +122814,7 @@ msgstr "مدير الموقع"
 
 #. source: frappe
 msgid "Website Meta Tag"
-msgstr "موقع العلامة الوصفية"
+msgstr "وسم وصفي للموقع"
 
 #. source: frappe
 msgid "Website Route Meta"
@@ -122846,7 +122846,7 @@ msgstr "شريط جانبي لموقع ويب"
 
 #. source: frappe
 msgid "Website Sidebar Item"
-msgstr "موقع الشريط الجانبي البند"
+msgstr "عنصر الشريط الجانبي للموقع"
 
 #. source: frappe
 msgid "Website Slideshow"
@@ -122854,7 +122854,7 @@ msgstr "عرض شرائح لموقع ويب"
 
 #. source: frappe
 msgid "Website Slideshow Item"
-msgstr "موقع السلعة عرض شرائح"
+msgstr "عنصر عرض شرائح الموقع"
 
 #. source: erpnext
 msgid "Website Specifications"
@@ -124044,7 +124044,7 @@ msgstr "أمر العمل لم ينتهِ"
 
 #. source: erpnext
 msgid "Work Order Operation"
-msgstr "عملية ترتيب العمل"
+msgstr "عملية أمر العمل"
 
 #. source: erpnext
 msgid "Work Order Qty"
@@ -124359,7 +124359,7 @@ msgstr "مهمة سير العمل"
 
 #. source: frappe
 msgid "Workflow Transition"
-msgstr "الانتقال سير العمل"
+msgstr "انتقال سير العمل"
 
 #. source: frappe
 msgid "Workflow Transition Task"
