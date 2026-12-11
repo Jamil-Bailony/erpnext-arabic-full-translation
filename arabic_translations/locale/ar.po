@@ -8323,7 +8323,7 @@ msgstr "مبلغ الخصم الإضافي"
 
 #. source: erpnext
 msgid "Additional Discount Amount (Company Currency)"
-msgstr "مقدار الخصم الإضافي (بعملة الشركة)"
+msgstr "مبلغ الخصم الإضافي (بعملة الشركة)"
 
 #. source: erpnext
 #, python-brace-format
@@ -9550,7 +9550,7 @@ msgstr "جميع كميات الصنف {0} في {1} مرتبطة بالفعل ب
 
 #. source: erpnext
 msgid "All raw materials are already mapped to finished goods"
-msgstr "جميع المواد الخام مربوطة بالسلع تامة الصنع بالفعل"
+msgstr "جميع المواد الخام مربوطة بالمنتجات النهائية بالفعل"
 
 #. source: erpnext
 #, python-brace-format
@@ -10303,7 +10303,7 @@ msgstr "السماح بإصدار فواتير مبدئية مقابل أمر ب
 msgid ""
 "Allow material consumptions without immediately manufacturing finished goods against "
 "a Work Order"
-msgstr "السماح باستهلاك المواد دون تصنيع البضائع الجاهزة فورًا مقابل أمر عمل"
+msgstr "السماح باستهلاك المواد دون تصنيع المنتجات النهائية فورًا مقابل أمر عمل"
 
 #. source: erpnext
 msgid "Allow multi-currency invoices against single party account "
@@ -10973,7 +10973,7 @@ msgstr "المبلغ الذي تم تسليمه"
 
 #. source: erpnext
 msgid "Amount Difference"
-msgstr "مقدار الفرق"
+msgstr "فرق المبلغ"
 
 #. source: erpnext
 msgid "Amount Difference with Purchase Invoice"
@@ -12091,7 +12091,7 @@ msgstr "تطبيق قاعدة الإسناد"
 
 #. source: erpnext
 msgid "Apply Discount On"
-msgstr "تطبيق تخفيض على"
+msgstr "تطبيق الخصم على"
 
 #. source: erpnext
 msgid "Apply Discount on Discounted Rate"
@@ -14833,7 +14833,7 @@ msgstr "صرف بدل الإجازة تلقائيًا"
 
 #. source: erpnext
 msgid "Auto Map Raw Materials to Finished Goods"
-msgstr "ربط المواد الخام بالسلع تامة الصنع تلقائيًا"
+msgstr "ربط المواد الخام بالمنتجات النهائية تلقائيًا"
 
 #. source: erpnext
 msgid "Auto Material Request"
@@ -17010,7 +17010,7 @@ msgstr "تاريخ انتهاء صلاحية الدفعة"
 
 #. source: erpnext
 msgid "Batch ID"
-msgstr "هوية الباتش"
+msgstr "معرّف الدفعة"
 
 #. source: erpnext
 msgid "Batch ID is mandatory"
@@ -23151,7 +23151,7 @@ msgid ""
 "Click on 'Get Finished Goods for Manufacture' to fetch the items from the above Sales"
 " Orders. Items only for which a BOM is present will be fetched."
 msgstr ""
-"انقر على 'الحصول على السلع الجاهزة للتصنيع' لجلب الأصناف من أوامر البيع المذكورة "
+"انقر على 'الحصول على المنتجات النهائية للتصنيع' لجلب الأصناف من أوامر البيع المذكورة "
 "أعلاه. سيتم جلب الأصناف التي لها قائمة مواد فقط."
 
 #. source: frappe
@@ -25776,7 +25776,7 @@ msgstr "المحتوى (HTML)"
 
 #. source: frappe
 msgid "Content (Markdown)"
-msgstr "المحتوى (تخفيض السعر)"
+msgstr "المحتوى (Markdown)"
 
 #. source: frappe
 msgid "Content Fields"
@@ -26476,7 +26476,7 @@ msgstr "التكلفة لكل وحدة"
 
 #. source: erpnext
 msgid "Cost allocation between finished goods and secondary items should equal 100%"
-msgstr "يجب أن يساوي تخصيص التكلفة بين المنتجات التامة والأصناف الثانوية 100%"
+msgstr "يجب أن يساوي تخصيص التكلفة بين المنتجات النهائية والأصناف الثانوية 100%"
 
 #. source: erpnext
 msgid "Cost and Freight"
@@ -26509,7 +26509,7 @@ msgstr "التكلفة المتكبدة"
 
 #. source: erpnext
 msgid "Cost of Delivered Items"
-msgstr "تكلفة السلع والمواد المسلمة"
+msgstr "تكلفة الأصناف المسلَّمة"
 
 #. source: erpnext
 msgid "Cost of Goods Sold"
@@ -26521,7 +26521,7 @@ msgstr "حساب تكلفة البضاعة المباعة في جدول الأص
 
 #. source: erpnext
 msgid "Cost of Issued Items"
-msgstr "تكلفة المواد المصروفة"
+msgstr "تكلفة الأصناف المصروفة"
 
 #. source: erpnext
 msgid "Cost of Poor Quality Report"
@@ -26557,7 +26557,7 @@ msgstr "التكاليف"
 
 #. source: erpnext
 msgid "Costing Amount"
-msgstr "أجمالي الكلفة"
+msgstr "مبلغ التكلفة"
 
 #. source: erpnext
 msgid "Costing Dashboard"
@@ -27411,11 +27411,11 @@ msgstr "إنشاء مطالبة مصروفات"
 
 #. source: erpnext
 msgid "Create Finished Good"
-msgstr "إنشاء منتج تام"
+msgstr "إنشاء منتج نهائي"
 
 #. source: erpnext
 msgid "Create Finished Goods"
-msgstr "إنشاء منتجات تامة"
+msgstr "إنشاء منتجات نهائية"
 
 #. source: frappe
 msgid "Create Folder"
@@ -29796,7 +29796,7 @@ msgstr "الزبائن لم يتم اختيارهم."
 
 #. source: erpnext
 msgid "Customerwise Discount"
-msgstr "التخفيض حسب الزبون"
+msgstr "الخصم حسب الزبون"
 
 #. source: frappe
 msgid "Customization"
@@ -30840,7 +30840,7 @@ msgstr "لم يتم العثور على قائمة مواد افتراضية ل�
 #. source: erpnext
 #, python-brace-format
 msgid "Default BOM not found for Item {0} and Project {1}"
-msgstr "لم يتم العثور على قائمة المواد الافتراضية للمادة {0} والمشروع {1}"
+msgstr "لم يُعثر على قائمة المواد الافتراضية للصنف {0} والمشروع {1}"
 
 #. source: erpnext
 msgid "Default BOMs"
@@ -30998,7 +30998,7 @@ msgstr "حساب المخزون الافتراضي"
 
 #. source: erpnext
 msgid "Default Item Group"
-msgstr "المجموعة الافتراضية للمواد"
+msgstr "مجموعة الأصناف الافتراضية"
 
 #. source: erpnext
 msgid "Default Item Manufacturer"
@@ -31286,7 +31286,7 @@ msgstr "العرض الافتراضي"
 
 #. source: erpnext
 msgid "Default Warehouse"
-msgstr "النماذج الافتراضية"
+msgstr "المستودع الافتراضي"
 
 #. source: erpnext
 msgid "Default Warehouse for Sales Return"
@@ -32108,7 +32108,7 @@ msgstr "التسليم والرسوم مدفوعة"
 
 #. source: erpnext
 msgid "Delivered Items To Be Billed"
-msgstr "مواد سلمت و لم يتم إصدار فواتيرها"
+msgstr "الأصناف المسلَّمة بانتظار الفوترة"
 
 #. source: erpnext
 msgid "Delivered Qty"
@@ -32952,7 +32952,7 @@ msgstr "لا يمكن أن يكون حساب الفروقات {0} حساب مخ�
 
 #. source: erpnext
 msgid "Difference Amount"
-msgstr "مقدار الفرق"
+msgstr "مبلغ الفرق"
 
 #. source: erpnext
 msgid "Difference Amount (Company Currency)"
@@ -38551,7 +38551,7 @@ msgstr "تم وضع إنشاء الفهارس في قائمة الانتظار"
 
 #. source: erpnext
 msgid "Ensure Delivery Based on Produced Serial No"
-msgstr "ضمان التسليم على أساس المسلسل المنتجة"
+msgstr "ضمان التسليم بناءً على الرقم التسلسلي المنتَج"
 
 #. source: frappe
 msgid "Ensure the user and group search paths are correct."
@@ -39720,7 +39720,7 @@ msgid ""
 "to explicitly mention Batch No for this item, leave this blank. Note: this setting "
 "will take priority over the Naming Series Prefix in Stock Settings."
 msgstr ""
-"مثال: ABCD. #####. إذا تم ضبط المسلسل ولم يتم ذكر رقم الدفعة في المعاملات، فسيتم "
+"مثال: ABCD. #####. إذا عُيّنت السلسلة ولم يتم ذكر رقم الدفعة في المعاملات، فسيتم "
 "إنشاء رقم الدفعة تلقائيًا استنادًا إلى هذه السلسلة. إذا كنت تريد دائمًا الإشارة صراحة"
 " إلى Batch No لهذا الصنف، فاترك هذا فارغًا. ملاحظة: سيأخذ هذا الإعداد الأولوية على "
 "بادئة Naming Series في إعدادات المخزون."
@@ -40907,7 +40907,7 @@ msgstr "منتج نهائي / نصف نهائي"
 
 #. source: erpnext
 msgid "FG Items to Make"
-msgstr "المنتجات التامة المطلوب تصنيعها"
+msgstr "المنتجات النهائية المطلوب تصنيعها"
 
 #. source: erpnext
 msgid "FG Qty from Transferred Raw Materials"
@@ -42730,7 +42730,7 @@ msgstr "صنف المنتج النهائي"
 
 #. source: erpnext
 msgid "Finished Good Item Code"
-msgstr "رمز صنف المنتج التام"
+msgstr "رمز صنف المنتج النهائي"
 
 #. source: erpnext
 msgid "Finished Good Item Qty"
@@ -42813,19 +42813,19 @@ msgstr "يجب أن يكون المنتج النهائي {0} صنفًا متعا
 
 #. source: erpnext
 msgid "Finished Goods"
-msgstr "السلع تامة الصنع"
+msgstr "المنتجات النهائية"
 
 #. source: erpnext
 msgid "Finished Goods Based Operating Cost"
-msgstr "تكلفة التشغيل القائمة على السلع الجاهزة"
+msgstr "تكلفة التشغيل القائمة على المنتجات النهائية"
 
 #. source: erpnext
 msgid "Finished Goods Item"
-msgstr "صنف السلع الجاهزة"
+msgstr "صنف المنتجات النهائية"
 
 #. source: erpnext
 msgid "Finished Goods Reference"
-msgstr "مرجع السلع الجاهزة"
+msgstr "مرجع المنتجات النهائية"
 
 #. source: erpnext
 msgid "Finished Goods Return"
@@ -42833,15 +42833,15 @@ msgstr "إرجاع المنتجات النهائية"
 
 #. source: erpnext
 msgid "Finished Goods Value"
-msgstr "قيمة السلع الجاهزة"
+msgstr "قيمة المنتجات النهائية"
 
 #. source: erpnext
 msgid "Finished Goods Warehouse"
-msgstr "مستودع البضائع الجاهزة"
+msgstr "مستودع المنتجات النهائية"
 
 #. source: erpnext
 msgid "Finished Goods based Operating Cost"
-msgstr "تكلفة التشغيل القائمة على السلع الجاهزة"
+msgstr "تكلفة التشغيل القائمة على المنتجات النهائية"
 
 #. source: erpnext
 #, python-brace-format
@@ -42871,8 +42871,8 @@ msgid ""
 "disassemble ({1}). Do not change the UOM, conversion factor or quantity of the "
 "finished good row."
 msgstr ""
-"يجب أن تساوي كمية المنتج التام المستهلكة ({0} بوحدة قياس المخزون) الكمية المطلوب "
-"تفكيكها ({1}). لا تغيّر وحدة القياس أو معامل التحويل أو الكمية في صف المنتج التام."
+"يجب أن تساوي كمية المنتج النهائي المستهلكة ({0} بوحدة قياس المخزون) الكمية المطلوب "
+"تفكيكها ({1}). لا تغيّر وحدة القياس أو معامل التحويل أو الكمية في صف المنتج النهائي."
 
 #. source: erpnext
 msgid "Finished good serial no this raw material was consumed into (Manufacture / Repack)"
@@ -45858,11 +45858,11 @@ msgstr "جلب الحقول من {0}"
 
 #. source: erpnext
 msgid "Get Finished Goods"
-msgstr "الحصول على السلع الجاهزة"
+msgstr "الحصول على المنتجات النهائية"
 
 #. source: erpnext
 msgid "Get Finished Goods for Manufacture"
-msgstr "الحصول على السلع الجاهزة للتصنيع"
+msgstr "الحصول على المنتجات النهائية للتصنيع"
 
 #. source: frappe
 msgid "Get Header and Footer wkhtmltopdf variables"
@@ -49132,7 +49132,7 @@ msgstr "إذا تم تعطيله، فلن يكون حقل 'التفقيط' مر�
 
 #. source: erpnext
 msgid "If disable, 'Rounded Total' field will not be visible in any transaction"
-msgstr "إذا تم تعطيله، فلن يكون الحقل \"أجمالي تقريب\" مرئيا في أي معاملة"
+msgstr "عند التعطيل، لن يظهر حقل \"الإجمالي المقرّب\" في أي معاملة"
 
 #. source: frappe
 msgid "If disabled, this role will be removed from all users."
@@ -49329,8 +49329,8 @@ msgid ""
 "If enabled, the Secondary Items generated against a Finished Good will also be added "
 "in the Stock Entry when delivering that Finished Good."
 msgstr ""
-"عند التفعيل، ستُضاف الأصناف الثانوية المتولّدة مقابل منتج تام إلى قيد المخزون أيضاً "
-"عند تسليم ذلك المنتج التام."
+"عند التفعيل، ستُضاف الأصناف الثانوية المتولّدة مقابل منتج نهائي إلى قيد المخزون أيضاً"
+" عند تسليم ذلك المنتج النهائي."
 
 #. source: hrms
 msgid ""
@@ -50292,20 +50292,20 @@ msgstr ""
 
 #. source: frappe
 msgid "Illegal Access Token. Please try again"
-msgstr "وصول رمز غير قانوني. حاول مرة أخرى"
+msgstr "رمز وصول غير صالح. يرجى المحاولة مرة أخرى"
 
 #. source: frappe
 #, python-brace-format
 msgid "Illegal Document Status for {0}"
-msgstr "حالة المستند غير القانوني لـ {0}"
+msgstr "حالة مستند غير صالحة لـ {0}"
 
 #. source: frappe
 msgid "Illegal SQL Query"
-msgstr "استعلام SQL غير قانوني"
+msgstr "استعلام SQL غير صالح"
 
 #. source: frappe
 msgid "Illegal template"
-msgstr "قالب غير قانوني"
+msgstr "قالب غير صالح"
 
 #. source: frappe
 msgid "Image"
@@ -51291,7 +51291,7 @@ msgstr "يتضمن {0} من الضرائب والرسوم."
 
 #. source: erpnext
 msgid "Including items for sub assemblies"
-msgstr "بما في ذلك السلع للمجموعات الفرعية"
+msgstr "بما في ذلك أصناف التجميعات الفرعية"
 
 #. source: erpnext
 msgid "Income"
@@ -52121,7 +52121,7 @@ msgstr "التأمين"
 
 #. source: erpnext
 msgid "Insurance Company"
-msgstr "تفاصيل التأمين"
+msgstr "شركة التأمين"
 
 #. source: erpnext
 msgid "Insurance Details"
@@ -56246,7 +56246,7 @@ msgstr "أصناف يمكن طلبه"
 
 #. source: erpnext
 msgid "Items and Pricing"
-msgstr "السلع والتسعيرات"
+msgstr "الأصناف والتسعير"
 
 #. source: erpnext
 msgid "Items bought most often from this supplier are listed first."
@@ -56355,7 +56355,7 @@ msgstr "الأصناف {0} غير موجودة في بيانات الصنف ال
 
 #. source: erpnext
 msgid "Itemwise Discount"
-msgstr "التخفيض حسب الصنف"
+msgstr "الخصم حسب الصنف"
 
 #. source: erpnext
 msgid "Itemwise Recommended Reorder Level"
@@ -59600,7 +59600,7 @@ msgid ""
 "Link the Serial and Batch Bundles of the raw materials and finished goods first. "
 "Serial / batch nos picked on submit can be mapped after the entry is submitted."
 msgstr ""
-"اربط حزم الأرقام التسلسلية والدفعات للمواد الخام والسلع تامة الصنع أولًا. يمكن ربط "
+"اربط حزم الأرقام التسلسلية والدفعات للمواد الخام والمنتجات النهائية أولًا. يمكن ربط "
 "الأرقام التسلسلية / الدفعات المختارة عند الترحيل بعد ترحيل القيد."
 
 #. source: hrms
@@ -60751,7 +60751,7 @@ msgstr "القسم الرئيسي (HTML)"
 
 #. source: frappe
 msgid "Main Section (Markdown)"
-msgstr "القسم الرئيسي (تخفيض السعر)"
+msgstr "القسم الرئيسي (Markdown)"
 
 #. source: frappe
 msgid "Main action with more ways to do it"
@@ -61025,7 +61025,7 @@ msgstr "جعل المشروع من قالب."
 
 #. source: frappe
 msgid "Make sure to configure a Social Login Key before disabling to prevent lockout"
-msgstr "تأكد من تكوين مفتاح تسجيل دخول اجتماعي قبل التعطيل لمنع الإغلاق"
+msgstr "تأكد من إعداد مفتاح تسجيل دخول اجتماعي قبل التعطيل حتى لا يُقفل الدخول"
 
 #. source: frappe
 msgid "Make use of longer keyboard patterns"
@@ -61416,7 +61416,7 @@ msgstr "ربط الأصناف"
 
 #. source: erpnext
 msgid "Map Raw Materials to Finished Goods"
-msgstr "ربط المواد الخام بالسلع تامة الصنع"
+msgstr "ربط المواد الخام بالمنتجات النهائية"
 
 #. source: frappe
 msgid "Map To"
@@ -61475,7 +61475,7 @@ msgstr "تعيين العمود {0} إلى الحقل {1}"
 
 #. source: erpnext
 msgid "Mapping must be a dictionary of raw material entries to finished goods"
-msgstr "يجب أن يكون الربط قاموسًا يربط قيود المواد الخام بالسلع تامة الصنع"
+msgstr "يجب أن يكون الربط قاموسًا يربط قيود المواد الخام بالمنتجات النهائية"
 
 #. source: erpnext
 msgid "Mapping saved"
@@ -61677,7 +61677,7 @@ msgstr "مصغر"
 
 #. source: frappe
 msgid "Markdown Editor"
-msgstr "محرر تخفيض السعر"
+msgstr "محرر Markdown"
 
 #. source: frappe
 msgid "Markdown instructions the agent receives when it loads this skill."
@@ -62158,7 +62158,7 @@ msgstr "أقصى عدد صفوف للتقرير"
 
 #. source: erpnext
 msgid "Max Sample Quantity"
-msgstr "الحد الأقصى لعدد العينات"
+msgstr "الحد الأقصى لكمية العينة"
 
 #. source: erpnext
 msgid "Max Score"
@@ -62358,7 +62358,7 @@ msgstr "تم الوصول إلى الحد الأقصى للمرفقات وهو {
 #. source: hrms
 #, python-brace-format
 msgid "Maximum benefit amount of component {0} exceeds {1}"
-msgstr "يتجاوز الحد الأقصى لمقدار المكون {0} {1}"
+msgstr "الحد الأقصى لمبلغ مزايا المكون {0} يتجاوز {1}"
 
 #. source: hrms
 #, python-brace-format
@@ -62744,7 +62744,7 @@ msgstr "رسالة قص"
 
 #. source: erpnext
 msgid "Message for Supplier"
-msgstr "رسالة لمزود"
+msgstr "رسالة إلى المورد"
 
 #. source: frappe
 #, python-brace-format
@@ -63197,7 +63197,7 @@ msgstr "الحد الأدنى لـ {0}"
 
 #. source: erpnext
 msgid "Minimum quantity should be as per Stock UOM"
-msgstr "يجب أن تكون الكمية الأدنى حسب مخزون UOM"
+msgstr "يجب أن تكون الكمية الدنيا حسب وحدة قياس المخزون"
 
 #. source: erpnext
 msgid ""
@@ -64419,7 +64419,7 @@ msgstr "الاسم مأخوذ بالفعل، يرجى تعيين اسم جديد
 
 #. source: erpnext
 msgid "Name and Employee ID"
-msgstr "الاسم والرقم الوظيفي"
+msgstr "الاسم ومعرّف الموظف"
 
 #. source: frappe
 #, python-brace-format
@@ -67939,7 +67939,7 @@ msgstr "لم يتم العثور على {0}"
 #. source: erpnext
 #, python-brace-format
 msgid "No {0} found for Inter Company Transactions."
-msgstr "لم يتم العثور على {0} معاملات Inter Company."
+msgstr "لم يُعثر على {0} للمعاملات بين الشركات."
 
 #. source: frappe
 #, python-brace-format
@@ -69939,7 +69939,7 @@ msgid ""
 "that were not mapped in draft to the finished goods, in order"
 msgstr ""
 "عند ترحيل قيد تصنيع / إعادة تعبئة، اربط الأرقام التسلسلية / الدفعات للمواد الخام التي"
-" لم تُربط في المسودة بالسلع تامة الصنع، بالترتيب"
+" لم تُربط في المسودة بالمنتجات النهائية، بالترتيب"
 
 #. source: erpnext
 msgid "On time"
@@ -72005,7 +72005,7 @@ msgstr "زمن العملية يجب أن يكون أكبر من 0 للعملي�
 
 #. source: erpnext
 msgid "Operation completed for how many finished goods?"
-msgstr "اكتمال عملية لكيفية العديد من السلع تامة الصنع؟"
+msgstr "لكم منتجًا نهائيًا اكتملت العملية؟"
 
 #. source: erpnext
 msgid "Operation of the routing that uses this material."
@@ -72506,7 +72506,7 @@ msgstr "رقم الطلب"
 
 #. source: erpnext
 msgid "Order Qty"
-msgstr "الكمية النظام"
+msgstr "كمية الطلب"
 
 #. source: erpnext
 msgid "Order Status"
@@ -74084,7 +74084,7 @@ msgstr "المبلغ المدفوع"
 
 #. source: erpnext
 msgid "Paid Amount (Company Currency)"
-msgstr "مجموع الدفعات (بعملة الشركة)"
+msgstr "المبلغ المدفوع (بعملة الشركة)"
 
 #. source: erpnext
 msgid "Paid Amount After Tax"
@@ -78679,7 +78679,7 @@ msgstr "يرجى تحديد <b>نوع</b> القالب لتنزيل القالب
 
 #. source: erpnext
 msgid "Please select Apply Discount On"
-msgstr "الرجاء اختيار (تطبيق تخفيض على)"
+msgstr "يرجى تحديد (تطبيق الخصم على)"
 
 #. source: erpnext
 #, python-brace-format
@@ -79336,7 +79336,7 @@ msgstr "يرجى تعيين حساب لمبلغ التغيير"
 #. source: erpnext
 #, python-brace-format
 msgid "Please set Account in Warehouse {0} or Default Inventory Account in Company {1}"
-msgstr "يرجى تعيين Account in Warehouse {0} أو Account Inventory Account in Company {1}"
+msgstr "يرجى تعيين الحساب في المستودع {0} أو حساب المخزون الافتراضي في الشركة {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -79833,7 +79833,7 @@ msgstr "يرجى تحديد تاريخ إخلاء الطرف للموظف {0}"
 
 #. source: frappe
 msgid "Please set the series to be used."
-msgstr "يرجى ضبط المسلسل ليتم استخدامه."
+msgstr "يرجى تعيين السلسلة المراد استخدامها."
 
 #. source: erpnext
 #, python-brace-format
@@ -80003,7 +80003,7 @@ msgstr "يرجى تحديد خاصية واحدة على الأقل في جدو�
 
 #. source: erpnext
 msgid "Please specify either Quantity or Valuation Rate or both"
-msgstr "يرجى تحديد الكمية أو التقييم إما قيم أو كليهما"
+msgstr "يرجى تحديد الكمية أو سعر التقييم أو كليهما"
 
 #. source: erpnext
 msgid "Please specify from/to range"
@@ -80342,7 +80342,7 @@ msgid ""
 "this finished good."
 msgstr ""
 "لا يمكن أن يكون تاريخ ووقت الترحيل {0} قبل {1}، حين صنّع قيد المخزون {2} هذا المنتج "
-"التام."
+"النهائي."
 
 #. source: erpnext
 #, python-brace-format
@@ -82802,7 +82802,7 @@ msgstr "مرجع صنف أمر الشراء مفقود في إيصال التع�
 
 #. source: erpnext
 msgid "Purchase Order Items not received on time"
-msgstr "لم يتم استلام طلبات الشراء في الوقت المحدد"
+msgstr "أصناف أوامر الشراء التي لم تُستلم في موعدها"
 
 #. source: erpnext
 msgid "Purchase Order Pricing Rule"
@@ -83427,7 +83427,7 @@ msgstr "الكمية المتبقية لدورة لاحقة أو لبطاقة ع
 
 #. source: erpnext
 msgid "Qty of Finished Goods Item"
-msgstr "الكمية من السلع تامة الصنع"
+msgstr "كمية صنف المنتج النهائي"
 
 #. source: erpnext
 msgid "Qty of Finished Goods Item should be greater than 0."
@@ -83704,7 +83704,7 @@ msgstr "كمية"
 
 #. source: erpnext
 msgid "Quantity  that must be bought or sold per UOM"
-msgstr "الكمية التي يجب شراؤها أو بيعها لكل UOM"
+msgstr "الكمية التي يجب شراؤها أو بيعها لكل وحدة قياس"
 
 #. source: erpnext
 msgid "Quantity & Stock"
@@ -83740,7 +83740,7 @@ msgstr "تفاوت الكمية المسموح به"
 
 #. source: erpnext
 msgid "Quantity and Amount"
-msgstr "الكمية والكمية"
+msgstr "الكمية والمبلغ"
 
 #. source: erpnext
 msgid "Quantity and Description"
@@ -83748,11 +83748,11 @@ msgstr "الكمية والوصف"
 
 #. source: erpnext
 msgid "Quantity and Rate"
-msgstr "كمية وقيم"
+msgstr "الكمية والسعر"
 
 #. source: erpnext
 msgid "Quantity and Warehouse"
-msgstr "الكمية والنماذج"
+msgstr "الكمية والمستودع"
 
 #. source: erpnext
 #, python-brace-format
@@ -84121,7 +84121,7 @@ msgstr "رقم عرض السعر"
 
 #. source: erpnext
 msgid "Quotation To"
-msgstr "مناقصة لـ"
+msgstr "عرض السعر إلى"
 
 #. source: erpnext
 msgid "Quotation Trends"
@@ -84283,7 +84283,7 @@ msgstr "السعر"
 
 #. source: erpnext
 msgid "Rate & Amount"
-msgstr "معدل وكمية"
+msgstr "السعر والمبلغ"
 
 #. source: erpnext
 msgid "Rate (Company Currency)"
@@ -84498,7 +84498,7 @@ msgstr "صنف المواد الخام"
 
 #. source: erpnext
 msgid "Raw Material Item Code"
-msgstr "قانون المواد الخام المدينة"
+msgstr "رمز صنف المادة الخام"
 
 #. source: erpnext
 msgid "Raw Material Name"
@@ -85175,7 +85175,7 @@ msgstr "الكمية المستلمة"
 
 #. source: erpnext
 msgid "Received Qty Amount"
-msgstr "الكمية المستلمة"
+msgstr "مبلغ الكمية المستلمة"
 
 #. source: erpnext
 msgid "Received Qty in Stock UOM"
@@ -86202,7 +86202,7 @@ msgstr "الكمية المرفوضة"
 
 #. source: erpnext
 msgid "Rejected Serial No"
-msgstr "رقم المسلسل رفض"
+msgstr "الرقم التسلسلي المرفوض"
 
 #. source: erpnext
 msgid "Rejected Serial and Batch Bundle"
@@ -90608,7 +90608,7 @@ msgstr "الصف رقم {0}: لم يتم تحديد صنف المنتج النه
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: Finished Good Item {1} cannot be added in the Secondary Items table."
-msgstr "الصف رقم {0}: لا يمكن إضافة صنف المنتج التام {1} في جدول الأصناف الثانوية."
+msgstr "الصف رقم {0}: لا يمكن إضافة صنف المنتج النهائي {1} في جدول الأصناف الثانوية."
 
 #. source: erpnext
 #, python-brace-format
@@ -90628,7 +90628,7 @@ msgstr "الصف رقم {0}: مرجع المنتج النهائي إلزامي �
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: Finished Good reference is mandatory for Secondary Item {1}."
-msgstr "الصف رقم {0}: مرجع المنتج التام إلزامي للصنف الثانوي {1}."
+msgstr "الصف رقم {0}: مرجع المنتج النهائي إلزامي للصنف الثانوي {1}."
 
 #. source: erpnext
 #, python-brace-format
@@ -90986,8 +90986,8 @@ msgid ""
 "Row #{0}: Operation {1} is not completed for {2} qty of finished goods in Work Order "
 "{3}. Please update operation status via Job Card {4}."
 msgstr ""
-"الصف # {0}: العملية {1} لم تكتمل لـ {2} الكمية من السلع تامة الصنع في أمر العمل {3}. "
-"يرجى تحديث حالة التشغيل عبر بطاقة العمل {4}."
+"الصف #{0}: العملية {1} لم تكتمل لكمية {2} من المنتجات النهائية في أمر العمل {3}. يرجى"
+" تحديث حالة العملية عبر بطاقة العمل {4}."
 
 #. source: erpnext
 #, python-brace-format
@@ -91110,8 +91110,8 @@ msgid ""
 "Row #{0}: Please select the Finished Good Item against which this Customer Provided "
 "Item will be used."
 msgstr ""
-"الصف #{0}: يرجى تحديد صنف المنتج التام الذي سيتم استخدام هذا الصنف المقدم من الزبون "
-"مقابله."
+"الصف #{0}: يرجى تحديد صنف المنتج النهائي الذي سيتم استخدام هذا الصنف المقدم من الزبون"
+" مقابله."
 
 #. source: erpnext
 #, python-brace-format
@@ -91644,8 +91644,8 @@ msgid ""
 "Row #{0}: The Finished Good row of Secondary Item {1} is not on this receipt. Remove "
 "the Secondary Item row."
 msgstr ""
-"الصف #{0}: صف المنتج التام للصنف الثانوي {1} غير موجود في هذا الإشعار. أزل صف الصنف "
-"الثانوي."
+"الصف #{0}: صف المنتج النهائي للصنف الثانوي {1} غير موجود في هذا الإشعار. أزل صف الصنف"
+" الثانوي."
 
 #. source: erpnext
 #, python-brace-format
@@ -92713,7 +92713,7 @@ msgstr ""
 #. source: erpnext
 #, python-brace-format
 msgid "Row {0}: Finished Good {1} has no Service Item row."
-msgstr "الصف {0}: المنتج التام {1} ليس له صف صنف خدمة."
+msgstr "الصف {0}: المنتج النهائي {1} ليس له صف صنف خدمة."
 
 #. source: erpnext
 #, python-brace-format
@@ -93147,7 +93147,7 @@ msgstr "الصف {0}: لا يمكن أن تكون الكمية المحوّلة 
 #. source: erpnext
 #, python-brace-format
 msgid "Row {0}: UOM Conversion Factor is mandatory"
-msgstr "الصف {0}: عامل تحويل UOM إلزامي"
+msgstr "الصف {0}: معامل تحويل وحدة القياس إلزامي"
 
 #. source: erpnext
 #, python-brace-format
@@ -95354,7 +95354,7 @@ msgstr "تعارض في الجدول"
 
 #. source: erpnext
 msgid "Schedule Date"
-msgstr "جدول التسجيل"
+msgstr "التاريخ المجدول"
 
 #. source: hrms
 msgid "Schedule Interview"
@@ -96686,7 +96686,7 @@ msgstr "حدد عنوان الشحن"
 
 #. source: erpnext
 msgid "Select Supplier Address"
-msgstr "حدد مزود العناوين"
+msgstr "حدد عنوان المورد"
 
 #. source: erpnext
 msgid "Select Supplier for Items"
@@ -98028,7 +98028,7 @@ msgstr "الرقم التسلسلي (داخل/خارج)"
 
 #. source: erpnext
 msgid "Serial No / Batch"
-msgstr "رقم المسلسل / الدفعة"
+msgstr "الرقم التسلسلي / الدفعة"
 
 #. source: erpnext
 #, python-brace-format
@@ -98046,7 +98046,7 @@ msgstr "حزمة الأرقام التسلسلية إلزامية للصنف {0}
 
 #. source: erpnext
 msgid "Serial No Count"
-msgstr "المسلسل لا عد"
+msgstr "عدد الأرقام التسلسلية"
 
 #. source: erpnext
 msgid "Serial No Exists In Future Transaction(s)"
@@ -98131,7 +98131,7 @@ msgstr "الرقم التسلسلي إلزامي"
 #. source: erpnext
 #, python-brace-format
 msgid "Serial No is mandatory for Item {0}"
-msgstr "رقم المسلسل إلزامي القطعة ل {0}"
+msgstr "الرقم التسلسلي إلزامي للصنف {0}"
 
 #. source: erpnext
 msgid "Serial No status sync has been queued. Reload the report after a few minutes."
@@ -98349,7 +98349,7 @@ msgstr "الأرقام التسلسلية {0} لا تنتمي إلى الصنف 
 
 #. source: erpnext
 msgid "Serial Number Series"
-msgstr "المسلسل عدد سلسلة"
+msgstr "سلسلة الأرقام التسلسلية"
 
 #. source: erpnext
 msgid "Serial Number Series is mandatory when entering Opening Stock for a serialized item."
@@ -98944,7 +98944,7 @@ msgstr "تعيين الإجمالي الكلي لطريقة الدفع الاف�
 
 #. source: erpnext
 msgid "Set Incoming Rate as Zero for Expired Batch"
-msgstr "تعيين المعدل الوارد كصفر للتشغيلة منتهية الصلاحية"
+msgstr "تعيين السعر الوارد صفرًا للدفعة منتهية الصلاحية"
 
 #. source: erpnext
 msgid ""
@@ -99658,7 +99658,7 @@ msgstr "يعيّن \"المستودع المستهدف\" في كل صف من ج�
 
 #. source: erpnext
 msgid "Sets 'Warehouse' in each row of the Items table."
-msgstr "يعيّن \"المستودع\" في كل صف من جدول السلع."
+msgstr "يعيّن \"المستودع\" في كل صف من جدول الأصناف."
 
 #. source: erpnext
 msgid "Sets stock quantities and values to what is actually in your warehouses."
@@ -101752,7 +101752,7 @@ msgid ""
 "an operation."
 msgstr ""
 "بما أنك قمت بتفعيل 'تتبع السلع شبه المصنعة'، يجب أن يكون لعملية واحدة على الأقل خيار "
-"'هل هو منتج تام نهائي' مفعلاً. لذلك قم بتعيين صنف المنتج التام / شبه التام كـ {0} "
+"'هل هو منتج نهائي' مفعلاً. لذلك قم بتعيين صنف المنتج النهائي / شبه النهائي كـ {0} "
 "مقابل العملية."
 
 #. source: hrms
@@ -102535,7 +102535,7 @@ msgstr ""
 #. source: erpnext
 #, python-brace-format
 msgid "Source Stock Entry {0} has no finished goods quantity"
-msgstr "قيد المخزون المصدر {0} ليس له كمية منتجات تامة"
+msgstr "قيد المخزون المصدر {0} ليس له كمية منتجات نهائية"
 
 #. source: frappe
 msgid "Source Text"
@@ -103731,7 +103731,7 @@ msgstr "الحالة: {0}"
 
 #. source: erpnext
 msgid "Statutory info and other general information about your Supplier"
-msgstr "معلومات قانونية ومعلومات عامة أخرى عن بريدا"
+msgstr "المعلومات النظامية والمعلومات العامة الأخرى عن المورد"
 
 #. source: frappe
 msgid "Stay"
@@ -105092,7 +105092,7 @@ msgstr "تسليم التعاقد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Finished Good"
-msgstr "المنتج التام للتعاقد من الباطن"
+msgstr "المنتج النهائي للتعاقد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Inward"
@@ -107615,8 +107615,8 @@ msgid ""
 "Target Warehouse for Finished Good must be same as Finished Good Warehouse {1} in "
 "Work Order {2} linked to the Subcontracting Inward Order."
 msgstr ""
-"يجب أن يكون مستودع الهدف للمنتج التام هو نفسه مستودع المنتج التام {1} في أمر العمل "
-"{2} المرتبط بأمر التعاقد من الباطن الوارد."
+"يجب أن يكون مستودع الهدف للمنتج النهائي هو نفسه مستودع المنتج النهائي {1} في أمر "
+"العمل {2} المرتبط بأمر التعاقد من الباطن الوارد."
 
 #. source: erpnext
 msgid "Target Warehouse is required before Submit"
@@ -109097,7 +109097,7 @@ msgid ""
 "field."
 msgstr ""
 "يُعرف قيد المخزون من نوع \"التصنيع\" بالصرف التلقائي. واستهلاك المواد الخام لتصنيع "
-"المنتجات التامة يُعرف بالصرف التلقائي للمواد.<br><br> عند إنشاء قيد التصنيع، تُصرف "
+"المنتجات النهائية يُعرف بالصرف التلقائي للمواد.<br><br> عند إنشاء قيد التصنيع، تُصرف "
 "أصناف المواد الخام تلقائيًا استنادًا إلى قائمة مواد صنف الإنتاج. وإذا أردت صرفها "
 "استنادًا إلى قيد نقل المواد المسجل مقابل أمر العمل بدلاً من ذلك، فيمكنك تعيين ذلك في "
 "هذا الحقل."
@@ -109867,7 +109867,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "The finished good row that takes all of this cost"
-msgstr "صف المنتج التام الذي يتحمل كامل هذه التكلفة"
+msgstr "صف المنتج النهائي الذي يتحمل كامل هذه التكلفة"
 
 #. source: erpnext
 #, python-brace-format
@@ -111736,7 +111736,7 @@ msgstr "لا توجد صفوف للاستيراد في هذا الملف."
 
 #. source: erpnext
 msgid "There are no serial / batch tracked raw materials or finished goods to map"
-msgstr "لا توجد مواد خام أو سلع تامة الصنع متتبَّعة بالرقم التسلسلي / الدفعة لربطها"
+msgstr "لا توجد مواد خام أو منتجات نهائية متتبَّعة بالرقم التسلسلي / الدفعة لربطها"
 
 #. source: erpnext
 msgid "There are no slots available on this date"
@@ -114588,13 +114588,13 @@ msgid ""
 "To include sub-assembly costs and secondary items in Finished Goods on a work order "
 "without using a job card, when the 'Use Multi-Level BOM' option is enabled."
 msgstr ""
-"لتضمين تكاليف التجميعات الفرعية والأصناف الثانوية في المنتجات التامة على أمر عمل دون "
-"استخدام بطاقة عمل، عند تفعيل خيار 'استخدام قائمة مواد متعددة المستويات'."
+"لتضمين تكاليف التجميعات الفرعية والأصناف الثانوية في المنتجات النهائية على أمر عمل "
+"دون استخدام بطاقة عمل، عند تفعيل خيار 'استخدام قائمة مواد متعددة المستويات'."
 
 #. source: erpnext
 #, python-brace-format
 msgid "To include tax in row {0} in Item rate, taxes in rows {1} must also be included"
-msgstr "ل تشمل الضريبة في الصف {0} في معدل الإغلاق، {1} ويجب أيضا تضمين الضرائب في الصفوف"
+msgstr "لتضمين الضريبة في الصف {0} في سعر الصنف، يجب أيضًا تضمين الضرائب في الصفوف {1}"
 
 #. source: frappe
 #, python-brace-format
@@ -115056,7 +115056,7 @@ msgstr "عنصر الشريط العلوي"
 
 #. source: frappe
 msgid "Top Bar Items"
-msgstr "قطع الشريط العلوي"
+msgstr "عناصر الشريط العلوي"
 
 #. source: frappe
 msgid "Top Center"
@@ -117493,7 +117493,7 @@ msgstr "معامل تحويل وحدة قياس"
 #. source: erpnext
 #, python-brace-format
 msgid "UOM Conversion factor ({0} -> {1}) not found for item: {2}"
-msgstr "معامل تحويل UOM ({0} -> {1}) غير موجود للصنف: {2}"
+msgstr "معامل تحويل وحدة القياس ({0} -> {1}) غير موجود للصنف: {2}"
 
 #. source: erpnext
 #, python-brace-format
@@ -122065,7 +122065,7 @@ msgstr "المستودع مطلوب"
 
 #. source: erpnext
 msgid "Warehouse is required to get producible FG Items"
-msgstr "المستودع مطلوب للحصول على المنتجات التامة القابلة للإنتاج"
+msgstr "المستودع مطلوب للحصول على المنتجات النهائية القابلة للإنتاج"
 
 #. source: erpnext
 #, python-brace-format
@@ -122098,7 +122098,7 @@ msgstr "لا يمكن تحويل المستودع {0} إلى مجموعة لوج
 #. source: erpnext
 #, python-brace-format
 msgid "Warehouse {0} can not be deleted as quantity exists for Item {1}"
-msgstr "مستودع {0} لا يمكن حذف كما توجد كمية القطعة ل {1}"
+msgstr "لا يمكن حذف المستودع {0} لوجود كمية للصنف {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -123502,9 +123502,9 @@ msgid ""
 "for all finished goods must be set manually. To set rate manually, enable the "
 "checkbox 'Set Basic Rate Manually' in the respective finished good row."
 msgstr ""
-"عندما يكون هناك عدة منتجات تامة ({0}) في قيد مخزون إعادة تعبئة، يجب تعيين المعدل "
-"الأساسي لجميع المنتجات التامة يدوياً. لتعيين المعدل يدوياً، قم بتفعيل مربع الاختيار "
-"'تعيين المعدل الأساسي يدوياً' في صف المنتج التام المعني."
+"عندما يكون هناك عدة منتجات نهائية ({0}) في قيد مخزون إعادة تعبئة، يجب تعيين المعدل "
+"الأساسي لجميع المنتجات النهائية يدوياً. لتعيين المعدل يدوياً، قم بتفعيل مربع الاختيار"
+" 'تعيين المعدل الأساسي يدوياً' في صف المنتج النهائي المعني."
 
 #. source: erpnext
 #, python-brace-format
@@ -124048,7 +124048,7 @@ msgstr "عملية أمر العمل"
 
 #. source: erpnext
 msgid "Work Order Qty"
-msgstr "رقم أمر العمل"
+msgstr "كمية أمر العمل"
 
 #. source: erpnext
 msgid "Work Order Qty Analysis"
@@ -131337,7 +131337,7 @@ msgstr "{0} ليست مساحة عمل قياسية."
 #. source: erpnext
 #, python-brace-format
 msgid "{0} is not a stock Item"
-msgstr "{0} ليس من نوع المخزون"
+msgstr "{0} ليس صنفًا مخزنيًا"
 
 #. source: erpnext
 #, python-brace-format

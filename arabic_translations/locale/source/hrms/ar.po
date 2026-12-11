@@ -8827,7 +8827,7 @@ msgstr "أقصى مبلغ مؤهل للعنصر {0} يتجاوز {1}"
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:140
 #, python-brace-format
 msgid "Maximum benefit amount of component {0} exceeds {1}"
-msgstr "يتجاوز الحد الأقصى لمقدار المكون {0} {1}"
+msgstr "الحد الأقصى لمبلغ مزايا المكون {0} يتجاوز {1}"
 
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:120
 #: hrms/payroll/doctype/employee_benefit_claim/employee_benefit_claim.py:54

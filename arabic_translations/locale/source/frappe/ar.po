@@ -8823,7 +8823,7 @@ msgstr "المحتوى (HTML)"
 #. Label of the content_md (Markdown Editor) field in DocType 'Blog Post'
 #: frappe/website/doctype/blog_post/blog_post.json
 msgid "Content (Markdown)"
-msgstr "المحتوى (تخفيض السعر)"
+msgstr "المحتوى (Markdown)"
 
 #. Label of the content_hash (Data) field in DocType 'File'
 #: frappe/core/doctype/file/file.json
@@ -16037,20 +16037,20 @@ msgstr "التطبيقات التي تم تجاهلها"
 
 #: frappe/integrations/doctype/dropbox_settings/dropbox_settings.py:348
 msgid "Illegal Access Token. Please try again"
-msgstr "وصول رمز غير قانوني. حاول مرة أخرى"
+msgstr "رمز وصول غير صالح. يرجى المحاولة مرة أخرى"
 
 #: frappe/model/workflow.py:146
 #, python-brace-format
 msgid "Illegal Document Status for {0}"
-msgstr "حالة المستند غير القانوني لـ {0}"
+msgstr "حالة مستند غير صالحة لـ {0}"
 
 #: frappe/model/db_query.py:451 frappe/model/db_query.py:454 frappe/model/db_query.py:1128
 msgid "Illegal SQL Query"
-msgstr "استعلام SQL غير قانوني"
+msgstr "استعلام SQL غير صالح"
 
 #: frappe/utils/jinja.py:127
 msgid "Illegal template"
-msgstr "قالب غير قانوني"
+msgstr "قالب غير صالح"
 
 #. Label of the image (Attach Image) field in DocType 'Contact'
 #. Option for the 'Type' (Select) field in DocType 'DocField'
@@ -18752,7 +18752,7 @@ msgstr "القسم الرئيسي (HTML)"
 #. Label of the main_section_md (Markdown Editor) field in DocType 'Web Page'
 #: frappe/website/doctype/web_page/web_page.json
 msgid "Main Section (Markdown)"
-msgstr "القسم الرئيسي (تخفيض السعر)"
+msgstr "القسم الرئيسي (Markdown)"
 
 #. Name of a role
 #: frappe/contacts/doctype/contact/contact.json
@@ -18792,7 +18792,7 @@ msgstr "جعل المرفقات عامة بشكل افتراضي"
 #. DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Make sure to configure a Social Login Key before disabling to prevent lockout"
-msgstr "تأكد من تكوين مفتاح تسجيل دخول اجتماعي قبل التعطيل لمنع الإغلاق"
+msgstr "تأكد من إعداد مفتاح تسجيل دخول اجتماعي قبل التعطيل حتى لا يُقفل الدخول"
 
 #: frappe/utils/password_strength.py:92
 msgid "Make use of longer keyboard patterns"
@@ -18974,7 +18974,7 @@ msgstr "مصغر"
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
 #: frappe/website/doctype/web_template_field/web_template_field.json
 msgid "Markdown Editor"
-msgstr "محرر تخفيض السعر"
+msgstr "محرر Markdown"
 
 #. Option for the 'Delivery Status' (Select) field in DocType 'Communication'
 #: frappe/core/doctype/communication/communication.json
@@ -23104,7 +23104,7 @@ msgstr "يرجى تعيين المستندات التالية في لوحة ال
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.py:120
 msgid "Please set the series to be used."
-msgstr "يرجى ضبط المسلسل ليتم استخدامه."
+msgstr "يرجى تعيين السلسلة المراد استخدامها."
 
 #: frappe/core/doctype/system_settings/system_settings.py:123
 msgid "Please setup SMS before setting it as an authentication method, via SMS Settings"
@@ -31031,7 +31031,7 @@ msgstr "عنصر الشريط العلوي"
 #. Label of the top_bar_items (Table) field in DocType 'Website Settings'
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Top Bar Items"
-msgstr "قطع الشريط العلوي"
+msgstr "عناصر الشريط العلوي"
 
 #. Option for the 'Position' (Select) field in DocType 'Form Tour Step'
 #. Option for the 'Page Number' (Select) field in DocType 'Print Format'
