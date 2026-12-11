@@ -13989,7 +13989,7 @@ msgstr "في الصف {0}: الحقل {1} إلزامي للنقل الداخلي
 
 #. source: erpnext
 msgid "At least one account with exchange gain or loss is required"
-msgstr "مطلوب حساب واحد على الأقل به مكاسب أو خسائر صرف"
+msgstr "مطلوب حساب واحد على الأقل فيه أرباح أو خسائر صرف"
 
 #. source: erpnext
 msgid "At least one asset has to be selected."
@@ -20509,7 +20509,7 @@ msgstr "لا يمكن حذف أيقونة سطح المكتب '{0}' لأنها �
 
 #. source: erpnext
 msgid "Cannot delete Exchange Gain/Loss row"
-msgstr "لا يمكن حذف صف مكاسب/خسائر الصرف"
+msgstr "لا يمكن حذف صف أرباح/خسائر الصرف"
 
 #. source: frappe
 msgid "Cannot delete Home and Attachments folders"
@@ -25858,11 +25858,11 @@ msgstr "متابعة إلى النقل"
 
 #. source: erpnext
 msgid "Contra"
-msgstr "قيد مقابل"
+msgstr "قيد تحويل بين الحسابات"
 
 #. source: erpnext
 msgid "Contra Entry"
-msgstr "قيد مقابل"
+msgstr "قيد تحويل بين الحسابات"
 
 #. source: erpnext
 msgid "Contract"
@@ -27629,7 +27629,7 @@ msgstr "إنشاء قسائم العمل الإضافي"
 
 #. source: erpnext
 msgid "Create POS Opening Entry"
-msgstr "إنشاء مدخل فتح نقطة البيع"
+msgstr "إنشاء قيد افتتاح نقطة بيع"
 
 #. source: erpnext
 msgid "Create Payment Entries"
@@ -28109,7 +28109,7 @@ msgstr "إنشاء صنف"
 
 #. source: erpnext
 msgid "Create an incoming stock transaction for the Item."
-msgstr "قم بإنشاء حركة مخزون واردة للصنف."
+msgstr "أنشئ حركة مخزون واردة للصنف."
 
 #. source: erpnext
 msgid "Create and Send Quotation"
@@ -32547,7 +32547,7 @@ msgstr "تم إلغاء الإهلاك بسبب التخلص من الأصول"
 
 #. source: erpnext
 msgid "Depreciation Entry"
-msgstr "حركة الإهلاك"
+msgstr "قيد إهلاك"
 
 #. source: erpnext
 msgid "Depreciation Entry Posting Status"
@@ -33943,7 +33943,7 @@ msgstr "هل ترغب في ترحيل طلب المواد"
 
 #. source: erpnext
 msgid "Do you want to submit the stock entry?"
-msgstr "هل ترغب في ترحيل بيانات المخزون؟"
+msgstr "هل تريد ترحيل قيد المخزون؟"
 
 #. source: hrms
 #, python-brace-format
@@ -34730,7 +34730,7 @@ msgstr "المسار المنقّط لدالة يستدعيها Flow مع هذا
 
 #. source: erpnext
 msgid "Double Declining Balance"
-msgstr "اهلاك تناقصي"
+msgstr "الرصيد المتناقص المضاعف"
 
 #. source: frappe
 msgid "Double click to edit label"
@@ -39785,7 +39785,7 @@ msgstr "تفكيك زائد"
 
 #. source: erpnext
 msgid "Excess Material Transfer"
-msgstr "تحويل مواد زائد"
+msgstr "نقل مواد زائد"
 
 #. source: erpnext
 msgid "Excess Materials Consumed"
@@ -39805,24 +39805,24 @@ msgstr "وقت إعداد الماكينة المفرط"
 
 #. source: erpnext
 msgid "Exchange Gain / Loss"
-msgstr "مكاسب / خسائر الصرف"
+msgstr "أرباح / خسائر الصرف"
 
 #. source: erpnext
 msgid "Exchange Gain / Loss Account"
-msgstr "حساب الربح / الخسارة الناتتج عن الصرف"
+msgstr "حساب أرباح / خسائر الصرف"
 
 #. source: erpnext
 msgid "Exchange Gain Or Loss"
-msgstr "مكاسب أو خسائر الصرف"
+msgstr "أرباح أو خسائر الصرف"
 
 #. source: erpnext
 msgid "Exchange Gain/Loss"
-msgstr "أرباح / خسائر الناتجة عن صرف العملة"
+msgstr "أرباح/خسائر الصرف"
 
 #. source: erpnext
 #, python-brace-format
 msgid "Exchange Gain/Loss amount has been booked through {0}"
-msgstr "تم تسجيل مبلغ مكاسب/خسائر الصرف من خلال {0}"
+msgstr "سُجّل مبلغ أرباح/خسائر الصرف من خلال {0}"
 
 #. source: erpnext
 msgid "Exchange Journal Mismatch"
@@ -45539,11 +45539,11 @@ msgstr ""
 
 #. source: erpnext
 msgid "Gain/Loss already booked"
-msgstr "المكاسب/الخسائر المسجلة بالفعل"
+msgstr "الأرباح/الخسائر المسجلة سابقًا"
 
 #. source: erpnext
 msgid "Gain/Loss from Revaluation"
-msgstr "المكاسب/الخسائر من إعادة التقييم"
+msgstr "الأرباح/الخسائر من إعادة التقييم"
 
 #. source: erpnext
 msgid "Gain/Loss on Asset Disposal"
@@ -49415,9 +49415,9 @@ msgid ""
 " source and target warehouse can be allowed but atleast any one of the inventory "
 "dimension fields must be different."
 msgstr ""
-"في حالة التفعيل، يجب أن يكون مستودع المصدر والهدف في قيد تحويل المواد مختلفين وإلا "
-"سيظهر خطأ. في حال وجود أبعاد المخزون، يمكن السماح بنفس المستودع للمصدر والهدف بشرط أن"
-" يختلف حقل واحد على الأقل من أبعاد المخزون."
+"في حالة التفعيل، يجب أن يختلف المستودع المصدر عن المستودع الهدف في قيد مخزون نقل "
+"المواد وإلا سيظهر خطأ. في حال وجود أبعاد المخزون، يمكن السماح بالمستودع نفسه للمصدر "
+"والهدف بشرط أن يختلف حقل واحد على الأقل من أبعاد المخزون."
 
 #. source: erpnext
 msgid ""
@@ -54467,7 +54467,7 @@ msgstr "ميزات الفوترة"
 
 #. source: erpnext
 msgid "Inward"
-msgstr "نحو الداخل"
+msgstr "وارد"
 
 #. source: erpnext
 msgid "Inward Order"
@@ -54671,7 +54671,7 @@ msgstr "إجازة مكتسبة"
 
 #. source: erpnext
 msgid "Is Exchange Gain / Loss?"
-msgstr "هل هو مكسب / خسارة صرف؟"
+msgstr "هل هو ربح / خسارة صرف؟"
 
 #. source: erpnext
 msgid "Is Existing Asset"
@@ -57016,7 +57016,7 @@ msgstr "لا يمكن إلغاء قيد اليومية لتخريد الأصل. 
 
 #. source: erpnext
 msgid "Journal Entry for Scrap"
-msgstr "قيد دفتر يومية للتخريد"
+msgstr "قيد يومية للتخريد"
 
 #. source: erpnext
 msgid "Journal Entry type should be set as Depreciation Entry for asset depreciation"
@@ -57025,7 +57025,7 @@ msgstr "يجب تعيين نوع قيد اليومية كقيد إهلاك لإ�
 #. source: erpnext
 #, python-brace-format
 msgid "Journal Entry {0} does not have account {1} or already matched against other voucher"
-msgstr "قيد دفتر اليومية {0} ليس لديه حساب {1} أو قد تم مطابقته مسبقا مع سند أخرى"
+msgstr "قيد اليومية {0} ليس فيه الحساب {1} أو سبقت مطابقته مع سند آخر"
 
 #. source: erpnext
 msgid "Journal Template Accounts"
@@ -60948,7 +60948,7 @@ msgstr "إنشاء قيد مصرفي"
 
 #. source: erpnext
 msgid "Make Depreciation Entry"
-msgstr "أنشئ قيد اهلاك"
+msgstr "إنشاء قيد إهلاك"
 
 #. source: erpnext
 msgid "Make Difference Entry"
@@ -60968,7 +60968,7 @@ msgstr "إجراء الدفع"
 
 #. source: erpnext
 msgid "Make Payment via Journal Entry"
-msgstr "قم بالدفع عن طريق قيد دفتر اليومية"
+msgstr "الدفع عبر قيد يومية"
 
 #. source: erpnext
 msgid "Make Purchase / Work Order"
@@ -61843,15 +61843,15 @@ msgstr "مواد"
 
 #. source: erpnext
 msgid "Material Consumption"
-msgstr "اهلاك المواد"
+msgstr "استهلاك المواد"
 
 #. source: erpnext
 msgid "Material Consumption for Manufacture"
-msgstr "اهلاك المواد للتصنيع"
+msgstr "استهلاك المواد للتصنيع"
 
 #. source: erpnext
 msgid "Material Consumption is not set in Manufacturing Settings."
-msgstr "لم يتم تعيين اهلاك المواد في إعدادات التصنيع."
+msgstr "لم يُفعَّل استهلاك المواد في إعدادات التصنيع."
 
 #. source: erpnext
 msgid "Material Issue"
@@ -61924,7 +61924,7 @@ msgstr "المادة يمكن طلب الحد الأقصى {0} للصنف {1} م
 
 #. source: erpnext
 msgid "Material Request used to make this Stock Entry"
-msgstr "طلب المواد المستخدمة لإنشاء الحركة المخزنية"
+msgstr "طلب المواد المستخدم لإنشاء قيد المخزون هذا"
 
 #. source: erpnext
 #, python-brace-format
@@ -61979,7 +61979,7 @@ msgstr "نقل المواد (قيد العبور)"
 
 #. source: erpnext
 msgid "Material Transfer for Manufacture"
-msgstr "نقل المواد لتصنيع"
+msgstr "نقل المواد للتصنيع"
 
 #. source: erpnext
 #, python-brace-format
@@ -65290,8 +65290,8 @@ msgid ""
 "New Serial No cannot have Warehouse. Warehouse must be set by Stock Entry or Purchase"
 " Receipt"
 msgstr ""
-"المسلسل الجديد غير ممكن للمستودع. يجب أن يكون المستودع مجهز من حركة المخزون أو "
-"المشتريات المستلمة"
+"لا يمكن تحديد مستودع لرقم تسلسلي جديد. يُحدَّد المستودع من خلال قيد المخزون أو إشعار "
+"استلام المشتريات"
 
 #. source: frappe
 msgid "New Shortcut"
@@ -72953,7 +72953,7 @@ msgstr "غير المسددة ل {0} لا يمكن أن يكون أقل من ا�
 
 #. source: erpnext
 msgid "Outward"
-msgstr "نحو الخارج"
+msgstr "صادر"
 
 #. source: erpnext
 msgid "Outward Order"
@@ -79308,7 +79308,7 @@ msgstr "يرجى تحديد 'تطبيق خصم إضافي على'"
 #. source: erpnext
 #, python-brace-format
 msgid "Please set 'Asset Depreciation Cost Center' in Company {0}"
-msgstr "يرجى تحديد \"مركز تكلفة اهلاك الأصول\" للشركة {0}"
+msgstr "يرجى تعيين \"مركز تكلفة إهلاك الأصول\" في الشركة {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -79364,7 +79364,7 @@ msgstr "يرجى تحديد عنوان الزبون لتحديد ما إذا ك�
 #. source: erpnext
 #, python-brace-format
 msgid "Please set Depreciation related Accounts in Asset Category {0} or Company {1}"
-msgstr "يرجى تحديد الحسابات المتعلقة بالاهلاك في فئة الأصول {0} أو الشركة {1}"
+msgstr "يرجى تعيين حسابات الإهلاك في فئة الأصول {0} أو في الشركة {1}"
 
 #. source: frappe
 #, python-brace-format
@@ -79480,7 +79480,7 @@ msgstr "يرجى تعيين الرقم الضريبي للزبون '{0}'"
 #. source: erpnext
 #, python-brace-format
 msgid "Please set Unrealized Exchange Gain/Loss Account in Company {0}"
-msgstr "يرجى تعيين حساب أرباح / خسائر غير محققة في الشركة {0}"
+msgstr "يرجى تعيين حساب أرباح/خسائر الصرف غير المحققة في الشركة {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -79666,7 +79666,7 @@ msgstr "يرجى تعيين حساب أرباح/خسائر الصرف الافت
 #. source: erpnext
 #, python-brace-format
 msgid "Please set default Exchange Gain/Loss Account in Company {}"
-msgstr "يرجى تعيين حساب افتراضي لمكاسب/خسائر الصرف في الشركة {}"
+msgstr "يرجى تعيين حساب أرباح/خسائر الصرف الافتراضي في الشركة {}"
 
 #. source: erpnext
 #, python-brace-format
@@ -79893,7 +79893,7 @@ msgstr "يرجى ضبط {0} في الشركة {1} أو في الإعدادات �
 #. source: erpnext
 #, python-brace-format
 msgid "Please set {0} in Company {1} to account for Exchange Gain / Loss"
-msgstr "يرجى تعيين {0} في الشركة {1} لحساب مكاسب / خسائر الصرف"
+msgstr "يرجى تعيين {0} في الشركة {1} لقيد أرباح / خسائر الصرف"
 
 #. source: erpnext
 #, python-brace-format
@@ -80333,7 +80333,7 @@ msgstr "تاريخ الترحيل"
 
 #. source: erpnext
 msgid "Posting Date Inheritance for Exchange Gain / Loss"
-msgstr "وراثة تاريخ الترحيل لمكاسب / خسائر الصرف"
+msgstr "توارث تاريخ الترحيل لأرباح / خسائر الصرف"
 
 #. source: erpnext
 #, python-brace-format
@@ -80366,7 +80366,7 @@ msgstr "لا يمكن أن يكون تاريخ الترحيل تاريخًا م�
 
 #. source: erpnext
 msgid "Posting Date inheritance for exchange gain / loss"
-msgstr "توارث تاريخ الترحيل لأرباح/خسائر الصرف"
+msgstr "توارث تاريخ الترحيل لأرباح / خسائر الصرف"
 
 #. source: erpnext
 msgid ""
@@ -83096,7 +83096,7 @@ msgstr "المشتريات"
 msgid "Purple"
 msgstr "أرجواني"
 
-#. source: hrms
+#. source: erpnext
 msgid "Purpose"
 msgstr "الغرض"
 
@@ -84049,7 +84049,7 @@ msgstr "مساعدة سريعة لتعيين الأذونات"
 
 #. source: erpnext
 msgid "Quick Journal Entry"
-msgstr "قيد دفتر يومية سريع"
+msgstr "قيد يومية سريع"
 
 #. source: hrms
 msgid "Quick Links"
@@ -86752,7 +86752,7 @@ msgstr "يزيل تغييرات الموقع والتغييرات الشخصية
 
 #. source: erpnext
 msgid "Removing rows without exchange gain or loss"
-msgstr "إزالة الصفوف بدون مكاسب أو خسائر صرف"
+msgstr "إزالة الصفوف التي ليس فيها أرباح أو خسائر صرف"
 
 #. source: frappe
 msgid "Rename"
@@ -88869,7 +88869,7 @@ msgstr "كمية المرتجع من المستودع المرفوض"
 
 #. source: erpnext
 msgid "Return Raw Material to Customer"
-msgstr "إعادة المواد الخام إلى الزبون"
+msgstr "إرجاع المواد الخام إلى الزبون"
 
 #. source: erpnext
 msgid "Return Warehouse"
@@ -91262,7 +91262,7 @@ msgstr "الصف #{0}: يجب أن تساوي الكمية المستلمة مج
 msgid ""
 "Row #{0}: Reference Document Type must be one of Purchase Order, Purchase Invoice or "
 "Journal Entry"
-msgstr "الصف {0}: نوع المستند المرجع يجب أن يكون واحدة من طلب شراء ,فاتورة شراء أو قيد يومبة"
+msgstr "الصف #{0}: يجب أن يكون نوع المستند المرجعي أمر شراء أو فاتورة شراء أو قيد يومية"
 
 #. source: erpnext
 #, python-brace-format
@@ -101938,11 +101938,11 @@ msgstr "تخطي غير الصالح والمتابعة"
 
 #. source: erpnext
 msgid "Skip Material Transfer"
-msgstr "تخطي تحويل المواد"
+msgstr "تخطي نقل المواد"
 
 #. source: erpnext
 msgid "Skip Material Transfer to WIP"
-msgstr "تخطي تحويل المواد إلى الإنتاج تحت التشغيل"
+msgstr "تخطي نقل المواد إلى الإنتاج تحت التشغيل"
 
 #. source: erpnext
 msgid "Skip Material Transfer to WIP Warehouse"
@@ -104035,7 +104035,7 @@ msgstr "تم إنشاء قيد المخزون {0}"
 #. source: erpnext
 #, python-brace-format
 msgid "Stock Entry {0} is not submitted"
-msgstr "الحركة المخزنية {0} غير مسجلة"
+msgstr "قيد المخزون {0} غير مُرحَّل"
 
 #. source: erpnext
 msgid "Stock Expense"
@@ -105193,7 +105193,7 @@ msgstr "تقارير التعاقد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Return"
-msgstr "إرجاع عقود المقاولة الفرعية"
+msgstr "مرتجع التعاقد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Sales Order"
@@ -112932,7 +112932,7 @@ msgstr "يُحتسب هذا تلقائياً لموازنة قيد اليومي�
 #. source: erpnext
 #, python-brace-format
 msgid "This is based on stock movement. See {0} for details"
-msgstr "ويستند هذا على حركة المخزون. راجع {0} لمزيد من التفاصيل"
+msgstr "يستند هذا إلى حركة المخزون. راجع {0} للتفاصيل"
 
 #. source: erpnext
 msgid "This is based on the Time Sheets created against this project"
@@ -113685,7 +113685,7 @@ msgstr "سيُعامَل {0} هذا كنقل مواد."
 #. source: erpnext
 #, python-brace-format
 msgid "This {} will be treated as material transfer."
-msgstr "سيتم التعامل مع {} هذا على أنه تحويل مواد."
+msgstr "سيُعامَل {} هذا على أنه نقل مواد."
 
 #. source: frappe
 msgid "Thorough reasoning"
@@ -118417,7 +118417,7 @@ msgstr "إرسال الإشعارات غير المقروءة"
 
 #. source: erpnext
 msgid "Unrealized Exchange Gain/Loss Account"
-msgstr "غير مجرب تبادل الربح / الخسارة حساب"
+msgstr "حساب أرباح/خسائر الصرف غير المحققة"
 
 #. source: erpnext
 msgid "Unrealized Profit / Loss Account"
@@ -120506,7 +120506,7 @@ msgstr "التحقق من مستودعات نقل المواد"
 
 #. source: erpnext
 msgid "Validate Material Transfer warehouses"
-msgstr "التحقق من مستودعات تحويل المواد"
+msgstr "التحقق من مستودعات نقل المواد"
 
 #. source: erpnext
 msgid "Validate Negative Stock"
@@ -121397,7 +121397,7 @@ msgstr "عرض الوثائق"
 
 #. source: erpnext
 msgid "View Exchange Gain/Loss Journals"
-msgstr "عرض قيود ربح/خسارة سعر الصرف"
+msgstr "عرض قيود أرباح/خسائر الصرف"
 
 #. source: frappe
 msgid "View File"
