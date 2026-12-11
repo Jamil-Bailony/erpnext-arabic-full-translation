@@ -895,7 +895,7 @@ msgstr "تخصيص الإجازة"
 #: hrms/hr/doctype/leave_allocation/leave_allocation.json
 #: hrms/hr/workspace/leaves/leaves.json
 msgid "Allocation"
-msgstr "توزيع"
+msgstr "التخصيص"
 
 #: hrms/hr/doctype/leave_allocation/leave_allocation.js:128
 msgid "Allocation Expired!"
@@ -966,7 +966,7 @@ msgstr "السماح بتسجيل المغادرة بعد وقت انتهاء ا
 #. Block List'
 #: hrms/hr/doctype/leave_block_list/leave_block_list.json
 msgid "Allow the following users to approve Leave Applications for block days."
-msgstr "السماح للمستخدمين التاليين للموافقة على طلبات الحصول على إجازة في الأيام المحظورة"
+msgstr "السماح للمستخدمين التاليين بالموافقة على طلبات الإجازة في الأيام المحظورة."
 
 #. Description of the 'Allow Over Allocation' (Check) field in DocType 'Leave
 #. Type'
@@ -1989,7 +1989,7 @@ msgstr "الساعات المفوترة (B)"
 #: hrms/payroll/doctype/salary_structure/salary_structure.json
 #: hrms/payroll/doctype/salary_withholding/salary_withholding.json
 msgid "Bimonthly"
-msgstr "نصف شهري"
+msgstr "كل شهرين"
 
 #: hrms/controllers/employee_reminders.py:134
 msgid "Birthday Reminder"
@@ -2138,11 +2138,11 @@ msgstr "حساب أيام عمل الرواتب على أساس"
 #. DocType 'Leave Type'
 #: hrms/hr/doctype/leave_type/leave_type.json
 msgid "Calculated in days"
-msgstr "تحسب بالأيام"
+msgstr "تُحسب بالأيام"
 
 #: hrms/setup.py:325
 msgid "Calls"
-msgstr "مكالمات هاتفية"
+msgstr "المكالمات"
 
 #: hrms/setup.py:394
 msgid "Campaign"
@@ -2729,7 +2729,7 @@ msgstr "الشروط"
 #. DocType 'Salary Structure'
 #: hrms/payroll/doctype/salary_structure/salary_structure.json
 msgid "Conditions and Formula variable and example"
-msgstr "متغير الشروط والصيغة والمثال"
+msgstr "متغيرات الشروط والصيغة مع مثال"
 
 #. Option for the 'Type' (Select) field in DocType 'Training Event'
 #: hrms/hr/doctype/training_event/training_event.json
@@ -2750,7 +2750,7 @@ msgstr "تأكيد {0}"
 #: hrms/hr/doctype/job_requisition/job_requisition.json
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.json
 msgid "Connections"
-msgstr "الاتصالات"
+msgstr "الروابط"
 
 #: hrms/hr/report/shift_attendance/shift_attendance.js:58
 msgid "Consider Grace Period"
@@ -2957,7 +2957,7 @@ msgstr "إنشاء قيد يومية"
 #. Transfer'
 #: hrms/hr/doctype/employee_transfer/employee_transfer.json
 msgid "Create New Employee Id"
-msgstr "إنشاء رمز موظف جديد"
+msgstr "إنشاء معرّف موظف جديد"
 
 #: hrms/payroll/doctype/gratuity/gratuity.js:36
 msgid "Create Payment Entry"
@@ -3129,7 +3129,7 @@ msgstr "ضريبة الدخل للشهر الحالي"
 #: hrms/hr/doctype/vehicle_log/vehicle_log.py:15
 #, python-brace-format
 msgid "Current Odometer Value should be greater than Last Odometer Value {0}"
-msgstr "يجب أن تكون قيمة عداد المسافات الحالية أكبر من قيمة آخر عداد المسافات {0}"
+msgstr "يجب أن تكون قراءة عداد المسافات الحالية أكبر من آخر قراءة {0}"
 
 #. Label of the odometer (Int) field in DocType 'Vehicle Log'
 #: hrms/hr/doctype/vehicle_log/vehicle_log.json
@@ -3358,7 +3358,7 @@ msgstr "المبلغ المُقرّ به"
 #: hrms/payroll/doctype/salary_component/salary_component.json
 #: hrms/payroll/doctype/salary_detail/salary_detail.json
 msgid "Deduct Full Tax on Selected Payroll Date"
-msgstr "خصم الضريبة الكاملة على تاريخ الرواتب المحدد"
+msgstr "خصم الضريبة كاملة في تاريخ الرواتب المحدد"
 
 #. Label of the deduct_tax_for_unclaimed_employee_benefits (Check) field in
 #. DocType 'Payroll Entry'
@@ -3382,7 +3382,7 @@ msgstr "اقتطاع الضريبة عن إثبات الإعفاء الضريب�
 #: hrms/payroll/report/salary_register/salary_register.py:85
 #: hrms/payroll/report/salary_register/salary_register.py:91
 msgid "Deduction"
-msgstr "خصم"
+msgstr "استقطاع"
 
 #. Label of a Card Break in the Salary Payout Workspace
 #: hrms/payroll/workspace/salary_payout/salary_payout.json
@@ -3874,13 +3874,13 @@ msgstr "المبلغ المصروف (بالتناسب)"
 #. Component'
 #: hrms/payroll/doctype/salary_component/salary_component.json
 msgid "Do Not Include in Total"
-msgstr "لا تدرج في المجموع"
+msgstr "عدم التضمين في الإجمالي"
 
 #. Label of the do_not_include_in_total (Check) field in DocType 'Salary
 #. Detail'
 #: hrms/payroll/doctype/salary_detail/salary_detail.json
 msgid "Do not include in total"
-msgstr "لا تدرج في المجموع"
+msgstr "عدم التضمين في الإجمالي"
 
 #: hrms/hr/doctype/goal/goal.js:116
 msgid "Do you still want to proceed?"
@@ -4036,7 +4036,7 @@ msgstr ""
 #: hrms/payroll/report/salary_register/salary_register.py:85
 #: hrms/payroll/report/salary_register/salary_register.py:91
 msgid "Earning"
-msgstr "مستحق"
+msgstr "استحقاق"
 
 #. Label of the earning_component (Link) field in DocType 'Leave Type'
 #. Label of the earning_component (Link) field in DocType 'Employee Benefit
@@ -4985,7 +4985,7 @@ msgstr "الموظف {0} غير نشط أو غير موجود"
 #: hrms/hr/doctype/attendance/attendance.py:182
 #, python-brace-format
 msgid "Employee {0} is on Leave on {1}"
-msgstr "الموظف {0} في وضع الإجازة على {1}"
+msgstr "الموظف {0} في إجازة بتاريخ {1}"
 
 #: hrms/hr/doctype/training_feedback/training_feedback.py:25
 #, python-brace-format
@@ -5031,7 +5031,7 @@ msgstr "موظفون"
 #: hrms/hr/doctype/shift_assignment_tool/shift_assignment_tool.json
 #: hrms/payroll/doctype/bulk_salary_structure_assignment/bulk_salary_structure_assignment.json
 msgid "Employees HTML"
-msgstr "الموظفين HTML"
+msgstr "HTML الموظفين"
 
 #. Label of a Link in the Overview Workspace
 #: hrms/hr/workspace/overview/overview.json
@@ -6738,7 +6738,7 @@ msgstr "تاريخ نصف اليوم ينبغي أن يكون بين 'من تا�
 
 #: hrms/hr/doctype/compensatory_leave_request/compensatory_leave_request.py:29
 msgid "Half Day Date should be in between Work From Date and Work End Date"
-msgstr "يجب أن يكون تاريخ نصف يوم بين العمل من التاريخ وتاريخ انتهاء العمل"
+msgstr "يجب أن يكون تاريخ نصف اليوم بين تاريخ بدء العمل وتاريخ انتهائه"
 
 #: hrms/hr/report/shift_attendance/shift_attendance.py:168
 msgid "Half Day Records"
@@ -6751,7 +6751,7 @@ msgstr "نصف سنوي"
 
 #: hrms/hr/doctype/attendance_request/attendance_request.py:30
 msgid "Half day date should be in between from date and to date"
-msgstr "يجب أن يكون تاريخ نصف يوم ما بين التاريخ والتاريخ"
+msgstr "يجب أن يكون تاريخ نصف اليوم بين تاريخ البدء وتاريخ الانتهاء"
 
 #. Option for the 'Earned Leave Frequency' (Select) field in DocType 'Leave
 #. Type'
@@ -6880,7 +6880,7 @@ msgstr "ساعات"
 #: hrms/regional/india/utils.py:184
 #, python-brace-format
 msgid "House rent paid days overlapping with {0}"
-msgstr "أيام إيجار المنازل المدفوعة تتداخل مع {0}"
+msgstr "أيام إيجار المسكن المدفوعة تتداخل مع {0}"
 
 #: hrms/regional/india/utils.py:162
 msgid "House rented dates required for exemption calculation"
@@ -6888,7 +6888,7 @@ msgstr "تواريخ استئجار المسكن مطلوبة لحساب الإ�
 
 #: hrms/regional/india/utils.py:165
 msgid "House rented dates should be atleast 15 days apart"
-msgstr "يجب أن تكون تواريخ التأجير المنزل على الأقل 15 يوما بعيدا"
+msgstr "يجب أن يفصل بين تاريخَي استئجار المسكن 15 يومًا على الأقل"
 
 #: hrms/payroll/report/salary_payments_via_ecs/salary_payments_via_ecs.py:60
 msgid "IFSC"
@@ -7027,7 +7027,7 @@ msgstr ""
 msgid ""
 "If not checked, the list will have to be added to each Department where it has to be "
 "applied."
-msgstr "إذا لم يتم الاختيار، فان القائمة ستضاف إلى كل قسم حيث لابد من تطبيقها."
+msgstr "إذا لم يُحدَّد، فيجب إضافة القائمة إلى كل قسم تنطبق عليه."
 
 #. Description of the 'Statistical Component' (Check) field in DocType 'Salary
 #. Detail'
@@ -7150,7 +7150,7 @@ msgstr "تضمين العطلات"
 #. 'Payroll Settings'
 #: hrms/payroll/doctype/payroll_settings/payroll_settings.json
 msgid "Include holidays in Total no. of Working Days"
-msgstr "العطلات تحسب من ضمن أيام العمل"
+msgstr "تضمين العطلات في إجمالي أيام العمل"
 
 #. Label of the include_holiday (Check) field in DocType 'Leave Type'
 #: hrms/hr/doctype/leave_type/leave_type.json
@@ -7617,7 +7617,7 @@ msgstr "مكون ضريبة الدخل"
 #: hrms/hr/doctype/leave_type/leave_type.json
 #: hrms/hr/report/leave_ledger/leave_ledger.py:97
 msgid "Is Leave Without Pay"
-msgstr "إجازة بدون راتب"
+msgstr "إجازة من دون راتب"
 
 #. Label of the is_mandatory (Check) field in DocType 'Training Event
 #. Employee'
@@ -8705,7 +8705,7 @@ msgstr "الحضور المسجّل"
 #. Attendance Tool'
 #: hrms/hr/doctype/employee_attendance_tool/employee_attendance_tool.json
 msgid "Marked Attendance HTML"
-msgstr "حضور مسجل HTML"
+msgstr "HTML الحضور المسجل"
 
 #: hrms/hr/doctype/employee_attendance_tool/employee_attendance_tool.js:219
 msgid "Marking Attendance"
@@ -9263,7 +9263,7 @@ msgstr "لم يتم العثور على أي نشاط أو هيكل راتب ا�
 
 #: hrms/hr/doctype/vehicle_log/vehicle_log.py:43
 msgid "No additional expenses has been added"
-msgstr "لم يتم إضافة مصاريف إضافية"
+msgstr "لم تُضف أي مصروفات إضافية"
 
 #: frontend/src/components/ExpenseAdvancesTable.vue:63
 msgid "No advances found"
@@ -9445,7 +9445,7 @@ msgstr "غير مسموح"
 #. Option for the 'Status' (Select) field in DocType 'Appraisal Cycle'
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.json
 msgid "Not Started"
-msgstr "لم تبدأ"
+msgstr "لم يبدأ"
 
 #: hrms/payroll/doctype/salary_slip/salary_slip.js:282
 msgid "Note"
@@ -9499,7 +9499,7 @@ msgstr "إشعارات"
 #: hrms/hr/doctype/employee_onboarding/employee_onboarding.json
 #: hrms/hr/doctype/employee_separation/employee_separation.json
 msgid "Notify users by email"
-msgstr "أبلغ المستخدمين عن طريق البريد الإلكتروني"
+msgstr "إشعار المستخدمين بالبريد الإلكتروني"
 
 #: hrms/hr/report/monthly_attendance_sheet/monthly_attendance_sheet.js:22
 #: hrms/public/js/salary_slip_deductions_report_filters.js:29
@@ -10002,7 +10002,7 @@ msgstr "حساب الذمم الدائنة إلزامي لاعتماد مطال�
 #. Final Statement'
 #: hrms/hr/doctype/full_and_final_statement/full_and_final_statement.json
 msgid "Payables"
-msgstr "الواجب دفعها (دائنة)"
+msgstr "الذمم الدائنة"
 
 #: hrms/hr/doctype/employee_advance/employee_advance.js:50
 #: hrms/hr/doctype/expense_claim/expense_claim.js:105
@@ -10879,7 +10879,7 @@ msgstr "تم تعطيل الإشعارات على موقعك"
 #: hrms/hr/doctype/leave_type/leave_type.json
 #: hrms/hr/doctype/vehicle_service/vehicle_service.json
 msgid "Quarterly"
-msgstr "فصلي"
+msgstr "ربع سنوي"
 
 #. Label of the questionnaire_email_sent (Check) field in DocType 'Exit
 #. Interview'
@@ -10994,7 +10994,7 @@ msgstr "سبب تخطي الحضور التلقائي:"
 #. Final Statement'
 #: hrms/hr/doctype/full_and_final_statement/full_and_final_statement.json
 msgid "Receivables"
-msgstr "المستحقات للغير (مدينة)"
+msgstr "الذمم المدينة"
 
 #: frontend/src/views/attendance/Dashboard.vue:14
 msgid "Recent Attendance Requests"
@@ -11271,7 +11271,7 @@ msgstr "السداد من الراتب"
 
 #: hrms/hr/utils.py:736
 msgid "Repay From Salary can be selected only for term loans"
-msgstr "يمكن اختيار السداد من الراتب للقروض لأجل فقط"
+msgstr "لا يمكن اختيار (السداد من الراتب) إلا للقروض لأجل"
 
 #. Label of the repay_unclaimed_amount_from_salary (Check) field in DocType
 #. 'Employee Advance'
@@ -11510,7 +11510,7 @@ msgstr "التكلفة المعدّلة على الشركة (CTC)"
 #. Label of the rgt (Int) field in DocType 'Goal'
 #: hrms/hr/doctype/goal/goal.json
 msgid "Right"
-msgstr "حق"
+msgstr "يمين"
 
 #. Label of the role (Link) field in DocType 'Employee Boarding Activity'
 #: hrms/hr/doctype/employee_boarding_activity/employee_boarding_activity.json
@@ -11979,7 +11979,7 @@ msgstr ""
 #. 'Salary Structure'
 #: hrms/payroll/doctype/salary_structure/salary_structure.json
 msgid "Salary breakup based on Earning and Deduction."
-msgstr "تقسيم الراتب بناءَ على الكسب والاستقطاع."
+msgstr "تفصيل الراتب حسب الاستحقاقات والاستقطاعات."
 
 #. Description of the 'Applicable Earnings Component' (Table MultiSelect)
 #. field
@@ -12093,7 +12093,7 @@ msgstr "حدد المقابلة أولاً"
 #. Entry'
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.json
 msgid "Select Payment Account to make Bank Entry"
-msgstr "اختار الحساب الذي سوف تدفع منه"
+msgstr "اختر حساب الدفع لإنشاء قيد مصرفي"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1619
 msgid "Select Payroll Frequency."
@@ -12442,7 +12442,7 @@ msgstr "سوِّ جميع الذمم الدائنة والمدينة قبل ال
 #. Outstanding Statement'
 #: hrms/hr/doctype/full_and_final_outstanding_statement/full_and_final_outstanding_statement.json
 msgid "Settled"
-msgstr "تمت التسوية"
+msgstr "مُسوّى"
 
 #. Label of a Card Break in the Leaves Workspace
 #. Label of a Card Break in the Overview Workspace
@@ -12992,7 +12992,7 @@ msgstr "خيارات الأسهم"
 #. Block List'
 #: hrms/hr/doctype/leave_block_list/leave_block_list.json
 msgid "Stop users from making Leave Applications on following days."
-msgstr "وقف المستخدمين من طلب إجازة في الأيام التالية."
+msgstr "منع المستخدمين من تقديم طلبات إجازة في الأيام التالية."
 
 #. Option for the 'Determine Check-in and Check-out' (Select) field in DocType
 #. 'Shift Type'
@@ -13533,7 +13533,7 @@ msgstr ""
 
 #: hrms/overrides/dashboard_overrides.py:60
 msgid "This is based on the attendance of this Employee"
-msgstr "هذا يستند على حضور الموظف"
+msgstr "يستند هذا إلى حضور هذا الموظف"
 
 #: hrms/www/hrms.py:19
 msgid "This method is only meant for developer mode"
@@ -13580,7 +13580,7 @@ msgstr "سجل الدوام"
 #. field in DocType 'Shift Type'
 #: hrms/hr/doctype/shift_type/shift_type.json
 msgid "Time after the end of shift during which check-out is considered for attendance."
-msgstr "الوقت بعد نهاية النوبة التي يتم خلالها تسجيل المغادرة للحضور."
+msgstr "الوقت بعد نهاية الوردية الذي يُحتسب خلاله تسجيل الانصراف في الحضور."
 
 #. Description of the 'Time to Fill' (Duration) field in DocType 'Job
 #. Requisition'
@@ -13689,7 +13689,7 @@ msgstr "لا يمكن أن يكون \"إلى تاريخ\" قبل \"من تاري
 
 #: hrms/hr/doctype/upload_attendance/upload_attendance.py:30
 msgid "To Date should be greater than From Date"
-msgstr "يجب أن يكون إلى تاريخ أكبر من من تاريخ"
+msgstr "يجب أن يكون تاريخ الانتهاء بعد تاريخ البدء"
 
 #. Label of the to_time (Time) field in DocType 'Interview'
 #: hrms/hr/doctype/interview/interview.json
@@ -14123,7 +14123,7 @@ msgstr "إجمالي أيام العمل في السنة"
 #: hrms/payroll/doctype/salary_slip/salary_slip.py:168
 #, python-brace-format
 msgid "Total working hours should not be greater than max working hours {0}"
-msgstr "عدد ساعات العمل الكلي يجب ألا يكون أكثر من العدد الأقصى لساعات العمل {0}"
+msgstr "يجب ألا يتجاوز إجمالي ساعات العمل الحد الأقصى لساعات العمل {0}"
 
 #. Label of the transactions_section (Section Break) field in DocType 'Expense
 #. Claim'
@@ -14273,7 +14273,7 @@ msgstr "لا يمكن إنشاء معاملات لموظف غير نشط {0}."
 #. Label of the transfer_date (Date) field in DocType 'Employee Transfer'
 #: hrms/hr/doctype/employee_transfer/employee_transfer.json
 msgid "Transfer Date"
-msgstr "تاريخ التحويل"
+msgstr "تاريخ النقل"
 
 #. Label of a Card Break in the Expense Claims Workspace
 #: hrms/hr/workspace/expense_claims/expense_claims.json hrms/setup.py:329
@@ -14926,13 +14926,13 @@ msgstr "حد ساعات العمل لاحتساب نصف يوم"
 #. DocType 'Shift Type'
 #: hrms/hr/doctype/shift_type/shift_type.json
 msgid "Working hours below which Absent is marked. (Zero to disable)"
-msgstr "ساعات العمل أدناه التي يتم وضع علامة الغائب. (صفر لتعطيل)"
+msgstr "ساعات العمل التي يُسجَّل الموظف غائبًا إذا قلّ عنها. (صفر للتعطيل)"
 
 #. Description of the 'Working Hours Threshold for Half Day' (Float) field in
 #. DocType 'Shift Type'
 #: hrms/hr/doctype/shift_type/shift_type.json
 msgid "Working hours below which Half Day is marked. (Zero to disable)"
-msgstr "ساعات العمل أدناه التي يتم وضع علامة نصف يوم. (صفر لتعطيل)"
+msgstr "ساعات العمل التي يُسجَّل نصف يوم إذا قلّ عنها. (صفر للتعطيل)"
 
 #. Option for the 'Type' (Select) field in DocType 'Training Event'
 #: hrms/hr/doctype/training_event/training_event.json
@@ -14989,7 +14989,7 @@ msgstr "غير مصرح لك بالموافقة على الإجازات في ا�
 
 #: hrms/hr/doctype/compensatory_leave_request/compensatory_leave_request.py:59
 msgid "You are not present all day(s) between compensatory leave request days"
-msgstr "أنت لست موجودًا طوال اليوم (الأيام) بين أيام طلب الإجازة التعويضية"
+msgstr "لم تكن حاضرًا طوال الأيام الواقعة ضمن أيام طلب الإجازة التعويضية"
 
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:101
 #, python-brace-format
@@ -15361,7 +15361,7 @@ msgstr "{0}: لم يُعثر على البريد الإلكتروني للموظ
 #: hrms/hr/doctype/leave_application/leave_application.py:70
 #, python-brace-format
 msgid "{0}: From {0} of type {1}"
-msgstr "{0}: من {0} من نوع {1}"
+msgstr "{0}: من {0} من النوع {1}"
 
 #: hrms/overrides/company.py:37 hrms/overrides/company.py:50
 #, python-brace-format
