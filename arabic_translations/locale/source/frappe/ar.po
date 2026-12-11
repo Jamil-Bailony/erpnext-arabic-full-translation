@@ -8857,7 +8857,7 @@ msgstr "سياق الكلام"
 #. Label of the context_script (Code) field in DocType 'Web Page'
 #: frappe/website/doctype/web_page/web_page.json
 msgid "Context Script"
-msgstr "سيناريو السياق"
+msgstr "سكربت السياق"
 
 #: frappe/public/js/frappe/widgets/onboarding_widget.js:204
 #: frappe/public/js/frappe/widgets/onboarding_widget.js:232
@@ -9166,7 +9166,7 @@ msgstr "أنشئ في"
 #: frappe/model/meta.py:54 frappe/public/js/frappe/list/list_sidebar_group_by.js:73
 #: frappe/public/js/frappe/model/meta.js:206 frappe/public/js/frappe/model/model.js:123
 msgid "Created By"
-msgstr "منشئه بواسطة"
+msgstr "أنشأه"
 
 #: frappe/workflow/doctype/workflow/workflow.py:64
 #, python-brace-format
@@ -11574,7 +11574,7 @@ msgstr "هبوط قطرة"
 #. Label of the date (Date) field in DocType 'ToDo'
 #: frappe/desk/doctype/todo/todo.json
 msgid "Due Date"
-msgstr "بسبب تاريخ"
+msgstr "تاريخ الاستحقاق"
 
 #. Label of the due_date_based_on (Select) field in DocType 'Assignment Rule'
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
@@ -19345,7 +19345,7 @@ msgstr "الحد الأدنى"
 #. Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Minimum Password Score"
-msgstr "الحد الأدنى من كلمة المرور"
+msgstr "الحد الأدنى لقوة كلمة المرور"
 
 #. Label of the minor (Int) field in DocType 'Package Release'
 #: frappe/core/doctype/package_release/package_release.json
@@ -21989,7 +21989,7 @@ msgstr "فشل توليد قوات الدفاع الشعبي"
 
 #: frappe/utils/pdf.py:106
 msgid "PDF generation failed because of broken image links"
-msgstr "فشل الجيل PDF بسبب الروابط صورة مكسورة"
+msgstr "فشل إنشاء ملف PDF بسبب روابط صور معطلة"
 
 #: frappe/printing/page/print/print.js:616
 msgid "PDF generation may not work as expected."
@@ -23019,7 +23019,7 @@ msgstr "يرجى اختيار نوع الكيان أولا"
 
 #: frappe/core/doctype/system_settings/system_settings.py:110
 msgid "Please select Minimum Password Score"
-msgstr "يرجى تحديد الحد الأدنى لسجل كلمة المرور"
+msgstr "يرجى تحديد الحد الأدنى لقوة كلمة المرور"
 
 #: frappe/public/js/frappe/views/reports/query_report.js:1181
 msgid "Please select X and Y fields"
@@ -25078,7 +25078,7 @@ msgstr "تقرير"
 #: frappe/desk/doctype/workspace_shortcut/workspace_shortcut.json
 #: frappe/public/js/frappe/list/list_view_select.js:66
 msgid "Report Builder"
-msgstr "تقرير منشئ"
+msgstr "منشئ التقارير"
 
 #. Name of a DocType
 #: frappe/core/doctype/report_column/report_column.json
@@ -26373,7 +26373,7 @@ msgstr "نطاقات"
 #: frappe/website/doctype/web_page/web_page.json
 #: frappe/website/doctype/website_theme/website_theme.json
 msgid "Script"
-msgstr "سيناريو"
+msgstr "سكربت"
 
 #. Name of a role
 #: frappe/core/doctype/server_script/server_script.json

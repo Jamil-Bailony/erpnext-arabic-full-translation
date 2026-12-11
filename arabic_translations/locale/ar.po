@@ -15026,7 +15026,7 @@ msgstr "مطابقة وتعيين الطرف تلقائيًا في المعام�
 
 #. source: erpnext
 msgid "Auto re-order"
-msgstr "إعادة ترتيب تلقائي"
+msgstr "إعادة الطلب التلقائي"
 
 #. source: erpnext
 msgid "Auto reconcile Payments"
@@ -25828,7 +25828,7 @@ msgstr "خطأ في السياق"
 
 #. source: frappe
 msgid "Context Script"
-msgstr "سيناريو السياق"
+msgstr "سكربت السياق"
 
 #. source: frappe
 msgid "Context Window"
@@ -28264,7 +28264,7 @@ msgstr "أنشئ في"
 
 #. source: frappe
 msgid "Created By"
-msgstr "منشئه بواسطة"
+msgstr "أنشأه"
 
 #. source: erpnext
 msgid "Created By Migration"
@@ -35162,7 +35162,7 @@ msgstr "لا يمكن أن يكون تاريخ الاستحقاق / المرجع
 
 #. source: frappe
 msgid "Due Date"
-msgstr "بسبب تاريخ"
+msgstr "تاريخ الاستحقاق"
 
 #. source: frappe
 msgid "Due Date Based On"
@@ -63164,7 +63164,7 @@ msgstr "أقل كمية ممكن طلبها"
 
 #. source: frappe
 msgid "Minimum Password Score"
-msgstr "الحد الأدنى من كلمة المرور"
+msgstr "الحد الأدنى لقوة كلمة المرور"
 
 #. source: erpnext
 msgid "Minimum Payment Amount"
@@ -73457,7 +73457,7 @@ msgstr "فشل توليد قوات الدفاع الشعبي"
 
 #. source: frappe
 msgid "PDF generation failed because of broken image links"
-msgstr "فشل الجيل PDF بسبب الروابط صورة مكسورة"
+msgstr "فشل إنشاء ملف PDF بسبب روابط صور معطلة"
 
 #. source: frappe
 msgid "PDF generation may not work as expected."
@@ -75951,7 +75951,7 @@ msgstr "الوظائف المعلقة"
 
 #. source: erpnext
 msgid "Pending Qty"
-msgstr "الكمية التي قيد الانتظار"
+msgstr "الكمية المعلّقة"
 
 #. source: erpnext
 #, python-brace-format
@@ -75960,7 +75960,7 @@ msgstr "لا يمكن أن تكون الكمية المعلقة {0} أكثر م�
 
 #. source: erpnext
 msgid "Pending Quantity"
-msgstr "في انتظار الكمية"
+msgstr "الكمية المعلّقة"
 
 #. source: erpnext
 #, python-brace-format
@@ -78800,7 +78800,7 @@ msgstr "يرجى تحديد حالة الصيانة على أنها اكتملت
 
 #. source: frappe
 msgid "Please select Minimum Password Score"
-msgstr "يرجى تحديد الحد الأدنى لسجل كلمة المرور"
+msgstr "يرجى تحديد الحد الأدنى لقوة كلمة المرور"
 
 #. source: erpnext
 msgid "Please select Party Type first"
@@ -84673,11 +84673,11 @@ msgstr "إعادة فتح"
 
 #. source: erpnext
 msgid "Re-order Level"
-msgstr "إعادة ترتيب مستوى"
+msgstr "مستوى إعادة الطلب"
 
 #. source: erpnext
 msgid "Re-order Qty"
-msgstr "إعادة ترتيب الكمية"
+msgstr "كمية إعادة الطلب"
 
 #. source: frappe
 msgid "Re:"
@@ -85143,7 +85143,7 @@ msgstr "المبلغ الوارد"
 
 #. source: erpnext
 msgid "Received Amount (Company Currency)"
-msgstr "تلقى المبلغ (شركة العملات)"
+msgstr "المبلغ الوارد (عملة الشركة)"
 
 #. source: erpnext
 msgid "Received Amount After Tax"
@@ -85171,7 +85171,7 @@ msgstr "وردت في"
 
 #. source: erpnext
 msgid "Received Qty"
-msgstr "تلقى الكمية"
+msgstr "الكمية المستلمة"
 
 #. source: erpnext
 msgid "Received Qty Amount"
@@ -85187,7 +85187,7 @@ msgstr "الكمية المستلمة"
 
 #. source: erpnext
 msgid "Received Stock Entries"
-msgstr "تلقى قيود المخزون"
+msgstr "قيود المخزون المستلمة"
 
 #. source: frappe
 msgid "Received an invalid token type."
@@ -87119,7 +87119,7 @@ msgstr "تقرير"
 
 #. source: frappe
 msgid "Report Builder"
-msgstr "تقرير منشئ"
+msgstr "منشئ التقارير"
 
 #. source: frappe
 msgid "Report Column"
@@ -95689,7 +95689,7 @@ msgstr "التكلفة الخردة المواد"
 
 #. source: erpnext
 msgid "Scrap Material Cost(Company Currency)"
-msgstr "الخردة المواد التكلفة (شركة العملات)"
+msgstr "تكلفة مواد الخردة (عملة الشركة)"
 
 #. source: erpnext
 msgid "Scrap Warehouse"
@@ -95710,7 +95710,7 @@ msgstr "مُخرَّد"
 
 #. source: frappe
 msgid "Script"
-msgstr "سيناريو"
+msgstr "سكربت"
 
 #. source: frappe
 msgid "Script Manager"
@@ -102765,7 +102765,7 @@ msgstr "صورة البداية"
 
 #. source: erpnext
 msgid "Split"
-msgstr "انشق، مزق"
+msgstr "تقسيم"
 
 #. source: erpnext
 msgid "Split Asset"
@@ -106597,7 +106597,7 @@ msgstr "فاتورة المورد"
 
 #. source: erpnext
 msgid "Supplier Invoice Date"
-msgstr "المورد فاتورة التسجيل"
+msgstr "تاريخ فاتورة المورد"
 
 #. source: erpnext
 msgid "Supplier Invoice Date cannot be greater than Posting Date"
@@ -107804,7 +107804,7 @@ msgstr "المبلغ الضريبي بعد خصم المبلغ"
 
 #. source: erpnext
 msgid "Tax Amount After Discount Amount (Company Currency)"
-msgstr "مبلغ الضريبة بعد خصم مبلغ (شركة العملات)"
+msgstr "مبلغ الضريبة بعد مبلغ الخصم (عملة الشركة)"
 
 #. source: erpnext
 msgid "Tax Amount will be rounded on a row(items) level"
@@ -115199,7 +115199,7 @@ msgstr "إجمالي المبلغ المخصص"
 
 #. source: erpnext
 msgid "Total Allocated Amount (Company Currency)"
-msgstr "إجمالي المبلغ المخصص (شركة العملات)"
+msgstr "إجمالي المبلغ المخصص (عملة الشركة)"
 
 #. source: hrms
 msgid "Total Allocated Leave(s)"

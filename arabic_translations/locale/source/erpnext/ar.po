@@ -8179,7 +8179,7 @@ msgstr "مطابقة وتعيين الطرف تلقائيًا في المعام�
 #. Label of the reorder_section (Section Break) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json
 msgid "Auto re-order"
-msgstr "إعادة ترتيب تلقائي"
+msgstr "إعادة الطلب التلقائي"
 
 #: erpnext/public/js/controllers/buying.js:375 erpnext/public/js/utils/sales_common.js:484
 msgid "Auto repeat document updated"
@@ -35898,7 +35898,7 @@ msgstr "الأنشطة المعلقة"
 #: erpnext/buying/report/purchase_order_analysis/purchase_order_analysis.py:291
 #: erpnext/selling/report/sales_order_analysis/sales_order_analysis.py:306
 msgid "Pending Amount"
-msgstr "في انتظار المبلغ"
+msgstr "المبلغ المعلّق"
 
 #. Label of the pending_qty (Float) field in DocType 'Production Plan Item'
 #: erpnext/buying/report/purchase_order_analysis/purchase_order_analysis.py:254
@@ -35908,12 +35908,12 @@ msgstr "في انتظار المبلغ"
 #: erpnext/selling/doctype/sales_order/sales_order.js:1645
 #: erpnext/selling/report/pending_so_items_for_purchase_request/pending_so_items_for_purchase_request.py:45
 msgid "Pending Qty"
-msgstr "الكمية التي قيد الانتظار"
+msgstr "الكمية المعلّقة"
 
 #: erpnext/buying/report/subcontracted_item_to_be_received/subcontracted_item_to_be_received.py:55
 #: erpnext/buying/report/subcontracted_raw_materials_to_be_transferred/subcontracted_raw_materials_to_be_transferred.py:44
 msgid "Pending Quantity"
-msgstr "في انتظار الكمية"
+msgstr "الكمية المعلّقة"
 
 #. Option for the 'Status' (Select) field in DocType 'Task'
 #. Option in a Select field in the tasks Web Form
@@ -41708,12 +41708,12 @@ msgstr "إعادة فتح"
 #. Label of the warehouse_reorder_level (Float) field in DocType 'Item Reorder'
 #: erpnext/stock/doctype/item_reorder/item_reorder.json
 msgid "Re-order Level"
-msgstr "إعادة ترتيب مستوى"
+msgstr "مستوى إعادة الطلب"
 
 #. Label of the warehouse_reorder_qty (Float) field in DocType 'Item Reorder'
 #: erpnext/stock/doctype/item_reorder/item_reorder.json
 msgid "Re-order Qty"
-msgstr "إعادة ترتيب الكمية"
+msgstr "كمية إعادة الطلب"
 
 #: erpnext/accounts/doctype/bisect_accounting_statements/bisect_accounting_statements.py:227
 msgid "Reached Root"
@@ -41921,7 +41921,7 @@ msgstr "المبلغ الوارد"
 #. Entry'
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 msgid "Received Amount (Company Currency)"
-msgstr "تلقى المبلغ (شركة العملات)"
+msgstr "المبلغ الوارد (عملة الشركة)"
 
 #. Label of the received_amount_after_tax (Currency) field in DocType 'Payment
 #. Entry'
@@ -41975,7 +41975,7 @@ msgstr "وردت في"
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_received_item/subcontracting_inward_order_received_item.json
 #: erpnext/subcontracting/doctype/subcontracting_order_item/subcontracting_order_item.json
 msgid "Received Qty"
-msgstr "تلقى الكمية"
+msgstr "الكمية المستلمة"
 
 #: erpnext/buying/report/purchase_order_analysis/purchase_order_analysis.py:299
 msgid "Received Qty Amount"
@@ -42000,7 +42000,7 @@ msgstr "الكمية المستلمة"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.js:320
 msgid "Received Stock Entries"
-msgstr "تلقى قيود المخزون"
+msgstr "قيود المخزون المستلمة"
 
 #. Label of the received_and_accepted (Section Break) field in DocType
 #. 'Purchase Receipt Item'
@@ -44125,7 +44125,7 @@ msgstr "تقريب إجمالي"
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation.json
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 msgid "Rounded Total (Company Currency)"
-msgstr "المشاركات تقريب (العملة الشركة)"
+msgstr "الإجمالي المقرّب (عملة الشركة)"
 
 #. Label of the rounding_adjustment (Currency) field in DocType 'POS Invoice'
 #. Label of the base_rounding_adjustment (Currency) field in DocType 'Purchase
@@ -46839,7 +46839,7 @@ msgstr "التكلفة الخردة المواد"
 #. Label of the base_scrap_material_cost (Currency) field in DocType 'BOM'
 #: erpnext/manufacturing/doctype/bom/bom.json
 msgid "Scrap Material Cost(Company Currency)"
-msgstr "الخردة المواد التكلفة (شركة العملات)"
+msgstr "تكلفة مواد الخردة (عملة الشركة)"
 
 #. Label of the scrap_warehouse (Link) field in DocType 'Work Order'
 #: erpnext/manufacturing/doctype/work_order/work_order.json
@@ -49501,7 +49501,7 @@ msgstr "حدد الشروط لحساب مبلغ الشحن"
 #: erpnext/assets/doctype/asset/asset.js:682 erpnext/stock/doctype/batch/batch.js:91
 #: erpnext/stock/doctype/batch/batch.js:183 erpnext/support/doctype/issue/issue.js:114
 msgid "Split"
-msgstr "انشق، مزق"
+msgstr "تقسيم"
 
 #: erpnext/assets/doctype/asset/asset.js:144 erpnext/assets/doctype/asset/asset.js:666
 msgid "Split Asset"
@@ -51535,7 +51535,7 @@ msgstr "فاتورة المورد"
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 #: erpnext/accounts/report/tax_withholding_details/tax_withholding_details.py:145
 msgid "Supplier Invoice Date"
-msgstr "المورد فاتورة التسجيل"
+msgstr "تاريخ فاتورة المورد"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:1750
 msgid "Supplier Invoice Date cannot be greater than Posting Date"
@@ -52238,7 +52238,7 @@ msgstr "المبلغ الضريبي بعد خصم المبلغ"
 #. DocType 'Sales Taxes and Charges'
 #: erpnext/accounts/doctype/sales_taxes_and_charges/sales_taxes_and_charges.json
 msgid "Tax Amount After Discount Amount (Company Currency)"
-msgstr "مبلغ الضريبة بعد خصم مبلغ (شركة العملات)"
+msgstr "مبلغ الضريبة بعد مبلغ الخصم (عملة الشركة)"
 
 #. Description of the 'Round Tax Amount Row-wise' (Check) field in DocType
 #. 'Accounts Settings'
@@ -54733,7 +54733,7 @@ msgstr "إجمالي المبلغ المخصص"
 #. 'Payment Entry'
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 msgid "Total Allocated Amount (Company Currency)"
-msgstr "إجمالي المبلغ المخصص (شركة العملات)"
+msgstr "إجمالي المبلغ المخصص (عملة الشركة)"
 
 #. Label of the total_allocations (Int) field in DocType 'Process Payment
 #. Reconciliation Log'
