@@ -2769,7 +2769,7 @@ msgstr "خطأ في XMLHttpRequest"
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:271
 #, python-brace-format
 msgid "You added 1 row to {0}"
-msgstr "لقد أضفت صفا واحدا إلى {0}"
+msgstr "لقد أضفت صفًا واحدًا إلى {0}"
 
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:249
 #, python-brace-format
@@ -2952,7 +2952,7 @@ msgstr "إعدادات عرض القائمة {0}"
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:273
 #, python-brace-format
 msgid "{0} added 1 row to {1}"
-msgstr "{0} أضاف صفا واحدا إلى {1}"
+msgstr "{0} أضاف صفًا واحدًا إلى {1}"
 
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:251
 #, python-brace-format
@@ -9178,7 +9178,7 @@ msgstr "إنشاء الحقل المخصص {0} في {1}"
 #: frappe/public/js/frappe/model/meta.js:201 frappe/public/js/frappe/model/model.js:125
 #: frappe/public/js/frappe/views/dashboard/dashboard_view.js:479
 msgid "Created On"
-msgstr "منشئه في"
+msgstr "تاريخ الإنشاء"
 
 #: frappe/public/js/frappe/desk.js:510 frappe/public/js/frappe/views/treeview.js:393
 #, python-brace-format

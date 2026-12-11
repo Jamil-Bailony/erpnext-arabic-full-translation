@@ -21,7 +21,7 @@ v15.129.0, hrms v15.64.12) are covered too, except 134 Frappe icon names
 (`align-left`, `chevron-up`, ...), which are glyph identifiers. The overlay catalog additionally
 carries strings that upstream removed after v16 but that remain live on v15, site
 labels no POT contains, and strings the current code already uses but the POTs have
-not picked up yet (the Vue islands are not extracted at all) — 29,640 unique messages
+not picked up yet (the Vue islands are not extracted at all) — 29,651 unique messages
 in total. Untranslated strings fall back to English; nothing breaks.
 
 ## How it works

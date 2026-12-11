@@ -12885,7 +12885,7 @@ msgstr "هل أنت متأكد؟"
 
 #. source: erpnext
 msgid "Area"
-msgstr "منطقة"
+msgstr "المساحة"
 
 #. source: erpnext
 msgid "Area UOM"
@@ -28290,7 +28290,7 @@ msgstr "المستند المُنشأ"
 
 #. source: frappe
 msgid "Created On"
-msgstr "منشئه في"
+msgstr "تاريخ الإنشاء"
 
 #. source: erpnext
 msgid "Created Via"
@@ -32355,6 +32355,10 @@ msgstr "مرفوض {0}"
 msgid "Denormalized so the run survives deletion of its Automation Flow."
 msgstr "مكرَّر البيانات كي يبقى التنفيذ بعد حذف تدفق التشغيل الآلي الخاص به."
 
+#. source: erpnext
+msgid "Density"
+msgstr "الكثافة"
+
 #. source: frappe
 msgid "Deny"
 msgstr "رفض"
@@ -36286,8 +36290,16 @@ msgid "Electric"
 msgstr "كهربائي"
 
 #. source: erpnext
+msgid "Electric Current"
+msgstr "التيار الكهربائي"
+
+#. source: erpnext
 msgid "Electrical"
 msgstr "كهربائي"
+
+#. source: erpnext
+msgid "Electrical Charge"
+msgstr "الشحنة الكهربائية"
 
 #. source: erpnext
 msgid "Electricity"
@@ -44741,6 +44753,10 @@ msgstr "التكرار"
 #. source: erpnext
 msgid "Frequency To Collect Progress"
 msgstr "تكرار جمع التقدم"
+
+#. source: erpnext
+msgid "Frequency and Wavelength"
+msgstr "التردد وطول الموجة"
 
 #. source: erpnext
 msgid "Frequency of Depreciation (Months)"
@@ -60688,6 +60704,10 @@ msgstr "مُنشأ من مقارنة تقييم المخزون"
 msgid "Made {0} {1} {2}"
 msgstr "تم إنتاج {0} {1} {2}"
 
+#. source: erpnext
+msgid "Magnetic Induction"
+msgstr "الحث المغناطيسي"
+
 #. source: frappe
 msgid "Mail has stopped"
 msgstr "توقف البريد"
@@ -61724,6 +61744,10 @@ msgstr "متزوج"
 #. source: frappe
 msgid "Mask"
 msgstr "قناع"
+
+#. source: erpnext
+msgid "Mass"
+msgstr "الكتلة"
 
 #. source: erpnext
 msgid "Mass Mailing"
@@ -80449,6 +80473,10 @@ msgid "Poundal"
 msgstr "باوندال"
 
 #. source: erpnext
+msgid "Power"
+msgstr "القدرة"
+
+#. source: erpnext
 #, python-brace-format
 msgid "Powered by {0}"
 msgstr "مدعوم بواسطة {0}"
@@ -80631,6 +80659,10 @@ msgstr "اضغط على مفتاح Alt لتشغيل اختصارات إضافي�
 #. source: frappe
 msgid "Press Enter to save"
 msgstr "اضغط على إنتر للحفظ"
+
+#. source: erpnext
+msgid "Pressure"
+msgstr "الضغط"
 
 #. source: erpnext
 msgid "Prevdoc DocType"
@@ -102680,6 +102712,10 @@ msgstr ""
 "النموذج إلا على نفس الأصل."
 
 #. source: erpnext
+msgid "Speed"
+msgstr "السرعة"
+
+#. source: erpnext
 msgid ""
 "Speeds up Item search on large catalogues. Requires a single app server: the index is"
 " a file on that server's disk, and several servers would each answer from a different"
@@ -108141,6 +108177,10 @@ msgid ""
 msgstr ""
 "أخبر وكلاء الذكاء الاصطناعي بالغرض من هذا الموقع وكيف يستخدمه فريقك. يتلقى الوكلاء "
 "هذا النص عند اتصالهم."
+
+#. source: erpnext
+msgid "Temperature"
+msgstr "درجة الحرارة"
 
 #. source: frappe
 msgid "Template"
@@ -121726,6 +121766,10 @@ msgid "Volt-Ampere"
 msgstr "فولت-أمبير"
 
 #. source: erpnext
+msgid "Volume"
+msgstr "الحجم"
+
+#. source: erpnext
 msgid "Voucher"
 msgstr "سند"
 
@@ -124923,7 +124967,7 @@ msgstr "أعجبك"
 #. source: frappe
 #, python-brace-format
 msgid "You added 1 row to {0}"
-msgstr "لقد أضفت صفا واحدا إلى {0}"
+msgstr "لقد أضفت صفًا واحدًا إلى {0}"
 
 #. source: frappe
 #, python-brace-format
@@ -129446,7 +129490,7 @@ msgstr "{0} أضيف"
 #. source: frappe
 #, python-brace-format
 msgid "{0} added 1 row to {1}"
-msgstr "{0} أضاف صفا واحدا إلى {1}"
+msgstr "{0} أضاف صفًا واحدًا إلى {1}"
 
 #. source: frappe
 #, python-brace-format

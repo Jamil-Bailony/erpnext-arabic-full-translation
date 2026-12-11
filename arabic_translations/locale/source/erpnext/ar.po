@@ -7122,7 +7122,7 @@ msgstr "هل أنت متأكد أنك تريد إعادة تشغيل هذا ال
 #: erpnext/assets/doctype/location/location.json
 #: erpnext/setup/setup_wizard/data/uom_data.json
 msgid "Area"
-msgstr "منطقة"
+msgstr "المساحة"
 
 #. Label of the area_uom (Link) field in DocType 'Location'
 #: erpnext/assets/doctype/location/location.json
@@ -84048,6 +84048,61 @@ msgstr "{0} {1} هو {2}"
 #, python-brace-format
 msgid "{} Assets created for {}"
 msgstr "أُنشئت {} أصول لـ {}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Density"
+msgstr "الكثافة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Electric Current"
+msgstr "التيار الكهربائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Electrical Charge"
+msgstr "الشحنة الكهربائية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Frequency and Wavelength"
+msgstr "التردد وطول الموجة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Magnetic Induction"
+msgstr "الحث المغناطيسي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Mass"
+msgstr "الكتلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Power"
+msgstr "القدرة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Pressure"
+msgstr "الضغط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Speed"
+msgstr "السرعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Temperature"
+msgstr "درجة الحرارة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#. Name of a UOM Category
+msgid "Volume"
+msgstr "الحجم"
 
 #~ msgid " Reserve Stock"
 #~ msgstr " حجز المخزون"
