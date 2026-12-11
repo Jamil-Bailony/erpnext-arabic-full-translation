@@ -1751,7 +1751,7 @@ msgstr "تم وضع علامة على الحضور حسب تسجيل وصول ا
 
 #: hrms/public/js/templates/employees_with_unmarked_attendance.html:36
 msgid "Attendance has been marked for all the employees between the selected payroll dates."
-msgstr "تم وضع علامة على الحضور لجميع الموظفين بين تواريخ كشوف المرتبات المحددة."
+msgstr "تم وضع علامة على الحضور لجميع الموظفين بين تواريخ الرواتب المحددة."
 
 #: hrms/public/js/templates/employees_with_unmarked_attendance.html:6
 #, python-brace-format
@@ -1759,8 +1759,8 @@ msgid ""
 "Attendance is pending for these employees between the selected payroll dates. Mark "
 "attendance to proceed. Refer {0} for details."
 msgstr ""
-"الحضور معلق لهؤلاء الموظفين بين تواريخ كشوف المرتبات المحددة. علامة الحضور للمضي "
-"قدما. الرجوع {0} للحصول على التفاصيل."
+"الحضور معلق لهؤلاء الموظفين بين تواريخ الرواتب المحددة. علامة الحضور للمضي قدما. "
+"الرجوع {0} للحصول على التفاصيل."
 
 #: hrms/hr/doctype/employee_attendance_tool/employee_attendance_tool.js:224
 msgid "Attendance marked successfully"
@@ -2048,7 +2048,7 @@ msgstr "تاريخ دفع المكافأة"
 
 #: hrms/payroll/doctype/retention_bonus/retention_bonus.py:17
 msgid "Bonus Payment Date cannot be a past date"
-msgstr "لا يمكن أن يكون تاريخ الدفع المكافأ تاريخًا سابقًا"
+msgstr "لا يمكن أن يكون تاريخ دفع المكافأة تاريخًا سابقًا"
 
 #. Label of the branch (Link) field in DocType 'Appraisal Cycle'
 #. Label of the branch (Link) field in DocType 'Appraisee'
@@ -4960,7 +4960,7 @@ msgstr "لدى الموظف {0} بالفعل وردية نشطة {1}: {2} تتد
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:152
 #, python-brace-format
 msgid "Employee {0} already submitted an application {1} for the payroll period {2}"
-msgstr "قدم الموظف {0} بالفعل طلبًا {1} لفترة كشوف المرتبات {2}"
+msgstr "قدّم الموظف {0} بالفعل الطلب {1} لفترة الرواتب {2}"
 
 #: hrms/hr/doctype/shift_request/shift_request.py:115
 #, python-brace-format
@@ -6162,12 +6162,12 @@ msgstr "تاريخ البدء يجب أن يكون قبل تاريخ الانت�
 #: hrms/payroll/doctype/salary_structure_assignment/salary_structure_assignment.py:57
 #, python-brace-format
 msgid "From Date {0} cannot be after employee's relieving Date {1}"
-msgstr "من تاريخ {0} لا يمكن أن يكون بعد تاريخ التخفيف من الموظف {1}"
+msgstr "لا يمكن أن يكون تاريخ البدء {0} بعد تاريخ ترك الموظف العمل {1}"
 
 #: hrms/payroll/doctype/salary_structure_assignment/salary_structure_assignment.py:49
 #, python-brace-format
 msgid "From Date {0} cannot be before employee's joining Date {1}"
-msgstr "من تاريخ {0} لا يمكن أن يكون قبل تاريخ الانضمام للموظف {1}"
+msgstr "لا يمكن أن يكون تاريخ البدء {0} قبل تاريخ التحاق الموظف بالعمل {1}"
 
 #. Label of the employee (Link) field in DocType 'Expense Claim'
 #: hrms/hr/doctype/expense_claim/expense_claim.json
@@ -6186,11 +6186,11 @@ msgstr "من المستخدم"
 
 #: hrms/hr/utils.py:186
 msgid "From date can not be less than employee's joining date"
-msgstr "من تاريخ لا يمكن أن يكون أقل من تاريخ انضمام الموظف"
+msgstr "لا يمكن أن يكون تاريخ البدء قبل تاريخ التحاق الموظف بالعمل"
 
 #: hrms/payroll/doctype/additional_salary/additional_salary.py:88
 msgid "From date can not be less than employee's joining date."
-msgstr "من التاريخ لا يمكن أن يكون أقل من تاريخ انضمام الموظف."
+msgstr "لا يمكن أن يكون تاريخ البدء قبل تاريخ التحاق الموظف بالعمل."
 
 #: hrms/hr/doctype/leave_type/leave_type.js:42
 msgid "From here, you can enable encashment for the balance leaves."
@@ -6884,7 +6884,7 @@ msgstr "أيام إيجار المنازل المدفوعة تتداخل مع {0
 
 #: hrms/regional/india/utils.py:162
 msgid "House rented dates required for exemption calculation"
-msgstr "التواريخ المستأجرة البيت المطلوبة لحساب الإعفاء"
+msgstr "تواريخ استئجار المسكن مطلوبة لحساب الإعفاء"
 
 #: hrms/regional/india/utils.py:165
 msgid "House rented dates should be atleast 15 days apart"
@@ -7052,8 +7052,8 @@ msgid ""
 "If you are using loans in salary slips, please install the {0} app from Frappe Cloud "
 "Marketplace or GitHub to continue using loan integration with payroll."
 msgstr ""
-"إذا كنت تستخدم القروض في كشوف المرتبات، يرجى تثبيت تطبيق {0} من سوق Frappe Cloud أو "
-"GitHub لمواصلة استخدام تكامل القروض مع الرواتب."
+"إذا كنت تستخدم القروض في الرواتب، يرجى تثبيت تطبيق {0} من سوق Frappe Cloud أو GitHub "
+"لمواصلة استخدام تكامل القروض مع الرواتب."
 
 #. Label of the upload_attendance_data (Section Break) field in DocType
 #. 'Upload
@@ -8333,7 +8333,7 @@ msgstr "إعدادات الإجازات ومطالبات المصروفات"
 msgid ""
 "Leave application is linked with leave allocations {0}. Leave application cannot be "
 "set as leave without pay"
-msgstr "إجازة التطبيق مرتبطة بمخصصات الإجازة {0}. لا يمكن تعيين طلب الإجازة كإجازة بدون أجر"
+msgstr "طلب الإجازة مرتبط بتخصيصات الإجازة {0}. لا يمكن جعل طلب الإجازة إجازة من دون راتب"
 
 #: hrms/hr/doctype/leave_allocation/leave_allocation.py:225
 #, python-brace-format
@@ -8350,8 +8350,8 @@ msgid ""
 "Leave cannot be applied/cancelled before {0}, as leave balance has already been "
 "carry-forwarded in the future leave allocation record {1}"
 msgstr ""
-"الإجازة لا يمكن تطبيقها أو إلغائها قبل {0}، لأن رصيد الإجازات قد تم تحويله إلى سجل "
-"تخصيص إجازات مستقبلي {1}"
+"لا يمكن طلب الإجازة أو إلغاؤها قبل {0}، لأن رصيد الإجازات رُحِّل بالفعل إلى سجل تخصيص "
+"الإجازات المستقبلي {1}"
 
 #: hrms/hr/doctype/leave_application/leave_application.py:504
 #, python-brace-format
@@ -9117,7 +9117,7 @@ msgstr "معلومات صافي الراتب"
 
 #: hrms/payroll/doctype/salary_slip/salary_slip.py:195
 msgid "Net Pay cannot be less than 0"
-msgstr "صافي الأجر لا يمكن أن يكون أقل من 0"
+msgstr "لا يمكن أن يكون صافي الراتب أقل من 0"
 
 #: hrms/payroll/report/bank_remittance/bank_remittance.py:53
 msgid "Net Salary Amount"
@@ -9956,8 +9956,8 @@ msgid ""
 "Password policy cannot contain spaces or simultaneous hyphens. The format will be "
 "restructured automatically"
 msgstr ""
-"لا يمكن أن تحتوي سياسة كلمة المرور على مسافات أو واصلات متزامنة. سيتم إعادة هيكلة "
-"التنسيق تلقائيًا"
+"لا يمكن أن تحتوي سياسة كلمة المرور على مسافات أو واصلات متتالية. سيُعاد تنسيقها "
+"تلقائيًا"
 
 #: hrms/payroll/doctype/payroll_settings/payroll_settings.py:22
 msgid "Password policy for Salary Slips is not set"
@@ -10320,7 +10320,7 @@ msgstr "يرجى تحديد الشركة أولاً"
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:95
 #, python-brace-format
 msgid "Please add the remaining benefits {0} to any of the existing component"
-msgstr "الرجاء إضافة الفوائد المتبقية {0} إلى أي مكون موجود"
+msgstr "يرجى إضافة الفوائد المتبقية {0} إلى أي مكون موجود"
 
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:107
 #, python-brace-format
@@ -10340,7 +10340,7 @@ msgstr "يرجى التحقق مما إذا كان الموظف في إجازة 
 
 #: hrms/templates/emails/training_event.html:17
 msgid "Please confirm once you have completed your training"
-msgstr "يرجى تأكيد بمجرد الانتهاء من التدريب الخاص بك"
+msgstr "يرجى التأكيد بعد إكمال تدريبك"
 
 #: hrms/hr/doctype/compensatory_leave_request/compensatory_leave_request.py:102
 #, python-brace-format
@@ -10354,7 +10354,7 @@ msgstr "يرجى حذف الموظف {0} لإلغاء هذا المستند"
 
 #: hrms/hr/doctype/daily_work_summary_group/daily_work_summary_group.py:20
 msgid "Please enable default incoming account before creating Daily Work Summary Group"
-msgstr "الرجاء تمكين الحساب الوارد الافتراضي قبل إنشاء مجموعة ملخص العمل اليومي"
+msgstr "يرجى تمكين الحساب الوارد الافتراضي قبل إنشاء مجموعة ملخص العمل اليومي"
 
 #: hrms/hr/doctype/staffing_plan/staffing_plan.js:97
 msgid "Please enter the designation"
@@ -10380,7 +10380,7 @@ msgstr "يرجى تحديد موظف"
 #: hrms/hr/doctype/department_approver/department_approver.py:19
 #: hrms/hr/employee_property_update.js:45
 msgid "Please select Employee first."
-msgstr "الرجاء تحديد الموظف أولاً."
+msgstr "يرجى تحديد الموظف أولاً."
 
 #: hrms/payroll/doctype/salary_withholding/salary_withholding.js:25
 msgid "Please select From Date and Payroll Frequency first"
@@ -10400,7 +10400,7 @@ msgstr "يرجى تحديد نوع الوردية وتاريخ (تواريخ) ا
 
 #: hrms/hr/utils.py:724
 msgid "Please select a Company"
-msgstr "الرجاء اختيار الشركة"
+msgstr "يرجى اختيار الشركة"
 
 #: hrms/public/js/hierarchy_chart/hierarchy_chart_mobile.js:233
 msgid "Please select a company first"
@@ -10471,7 +10471,7 @@ msgstr "يرجى تحديد قسائم الرواتب لإرسالها بالب�
 #: hrms/payroll/doctype/employee_tax_exemption_declaration/employee_tax_exemption_declaration.js:19
 #, python-brace-format
 msgid "Please select {0}"
-msgstr "الرجاء اختيار {0}"
+msgstr "يرجى اختيار {0}"
 
 #: hrms/payroll/doctype/salary_structure/salary_structure.py:311
 msgid "Please set \"Default Payroll Payable Account\" in Company Defaults"
@@ -10508,7 +10508,7 @@ msgstr "يرجى تعيين الحساب في مكون الراتب {0}"
 
 #: hrms/hr/doctype/leave_application/leave_application.py:666
 msgid "Please set default template for Leave Approval Notification in HR Settings."
-msgstr "يرجى تعيين القالب الافتراضي لإشعار إجازة الموافقة في إعدادات الموارد البشرية."
+msgstr "يرجى تعيين القالب الافتراضي لإشعار الموافقة على الإجازة في إعدادات الموارد البشرية."
 
 #: hrms/hr/doctype/leave_application/leave_application.py:641
 msgid "Please set default template for Leave Status Notification in HR Settings."
@@ -10528,7 +10528,7 @@ msgstr "يرجى تعيين الشركة"
 #: hrms/payroll/doctype/salary_slip/salary_slip.py:273
 #, python-brace-format
 msgid "Please set the Date Of Joining for employee {0}"
-msgstr "يرجى تحديد تاريخ الالتحاق بالموظف {0}"
+msgstr "يرجى تعيين تاريخ الالتحاق بالعمل للموظف {0}"
 
 #: hrms/controllers/employee_boarding_controller.py:110
 msgid "Please set the Holiday List."
@@ -11585,7 +11585,7 @@ msgid ""
 "Row #{0}: Cannot set amount or formula for Salary Component {1} with Variable Based "
 "On Taxable Salary"
 msgstr ""
-"الصف # {0}: لا يمكن تعيين المبلغ أو الصيغة لمكون الراتب {1} بمتغير قائم على الراتب "
+"الصف #{0}: لا يمكن تعيين المبلغ أو الصيغة لمكون الراتب {1} بمتغير قائم على الراتب "
 "الخاضع للضريبة"
 
 #: hrms/payroll/doctype/salary_structure/salary_structure.py:105
@@ -11612,22 +11612,22 @@ msgstr ""
 #: hrms/hr/doctype/expense_claim/expense_claim.py:354
 #, python-brace-format
 msgid "Row {0}# Allocated amount {1} cannot be greater than unclaimed amount {2}"
-msgstr "الصف {0} # المبلغ المخصص {1} لا يمكن أن يكون أكبر من المبلغ غير المطالب به {2}"
+msgstr "الصف {0} المبلغ المخصص {1} لا يمكن أن يكون أكبر من المبلغ غير المطالب به {2}"
 
 #: hrms/hr/doctype/leave_encashment/leave_encashment.py:273
 #, python-brace-format
 msgid "Row {0}# Paid Amount cannot be greater than Encashment amount"
-msgstr "الصف {0}#: لا يمكن أن يكون المبلغ المدفوع أكبر من مبلغ صرف البدل"
+msgstr "الصف {0}: لا يمكن أن يكون المبلغ المدفوع أكبر من مبلغ صرف البدل"
 
 #: hrms/payroll/doctype/gratuity/gratuity.py:135
 #, python-brace-format
 msgid "Row {0}# Paid Amount cannot be greater than Total amount"
-msgstr "الصف {0}#: المبلغ المدفوع لا يمكن أن يكون أكبر من المبلغ الإجمالي"
+msgstr "الصف {0}: المبلغ المدفوع لا يمكن أن يكون أكبر من المبلغ الإجمالي"
 
 #: hrms/hr/doctype/employee_advance/employee_advance.py:130
 #, python-brace-format
 msgid "Row {0}# Paid Amount cannot be greater than requested advance amount"
-msgstr "الصف {0} # المبلغ المدفوع لا يمكن أن يكون أكبر من المبلغ المطلوب مسبقا"
+msgstr "الصف {0} المبلغ المدفوع لا يمكن أن يكون أكبر من المبلغ المطلوب مسبقا"
 
 #: hrms/payroll/doctype/salary_structure_assignment/salary_structure_assignment.py:139
 #, python-brace-format
@@ -11657,7 +11657,7 @@ msgstr "الصف {0}: {1}"
 #: hrms/hr/doctype/expense_claim/expense_claim.py:285
 #, python-brace-format
 msgid "Row {0}: {1} is required in the expenses table to book an expense claim."
-msgstr "الصف {0}: {1} مطلوب في جدول النفقات لحجز مطالبة بالنفقات."
+msgstr "الصف {0}: {1} مطلوب في جدول المصروفات لتسجيل مطالبة المصروفات."
 
 #. Label of the gratuity_rules_section (Section Break) field in DocType
 #. 'Gratuity Rule'
@@ -13712,19 +13712,19 @@ msgstr "للتقدم بطلب للحصول على نصف يوم، حدد 'نصف
 
 #: hrms/hr/doctype/leave_period/leave_period.py:20
 msgid "To date can not be equal or less than from date"
-msgstr "حتى الآن لا يمكن أن يكون مساويا أو أقل من التاريخ"
+msgstr "لا يمكن أن يكون تاريخ الانتهاء مساويًا لتاريخ البدء أو قبله"
 
 #: hrms/payroll/doctype/additional_salary/additional_salary.py:92
 msgid "To date can not be greater than employee's relieving date."
-msgstr "حتى الآن لا يمكن أن يكون أكبر من تاريخ إعفاء الموظف."
+msgstr "لا يمكن أن يكون تاريخ الانتهاء بعد تاريخ ترك الموظف العمل."
 
 #: hrms/hr/utils.py:182
 msgid "To date can not be less than from date"
-msgstr "حتى الآن لا يمكن أن يكون أقل من من تاريخ"
+msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاريخ البدء"
 
 #: hrms/hr/utils.py:188
 msgid "To date can not greater than employee's relieving date"
-msgstr "حتى الآن لا يمكن أن يكون أكبر من تاريخ تخفيف الموظف"
+msgstr "لا يمكن أن يكون تاريخ الانتهاء بعد تاريخ ترك الموظف العمل"
 
 #: hrms/hr/doctype/leave_allocation/leave_allocation.py:180
 #: hrms/hr/doctype/leave_application/leave_application.py:180
@@ -14284,7 +14284,7 @@ msgstr "السفر"
 #. Itinerary'
 #: hrms/hr/doctype/travel_itinerary/travel_itinerary.json
 msgid "Travel Advance Required"
-msgstr "سلف السفر المطلوبة"
+msgstr "سلفة السفر مطلوبة"
 
 #. Label of the travel_from (Data) field in DocType 'Travel Itinerary'
 #: hrms/hr/doctype/travel_itinerary/travel_itinerary.json
@@ -14599,7 +14599,7 @@ msgstr "الشواغر"
 
 #: hrms/hr/doctype/staffing_plan/staffing_plan.js:81
 msgid "Vacancies cannot be lower than the current openings"
-msgstr "لا يمكن أن تكون الوظائف الشاغرة أقل من الفتحات الحالية"
+msgstr "لا يمكن أن تكون الشواغر أقل من الوظائف المفتوحة حاليًا"
 
 #: hrms/hr/doctype/job_opening/job_opening.py:88
 msgid "Vacancies fulfilled"
@@ -15207,7 +15207,7 @@ msgstr "{0} تم تخصيصه بالفعل للموظف {1} للفترة {2} إ�
 #: hrms/hr/utils.py:258
 #, python-brace-format
 msgid "{0} already exists for employee {1} and period {2}"
-msgstr "{0} موجود بالفعل للموظف {1} والمدة {2}"
+msgstr "{0} موجود بالفعل للموظف {1} والفترة {2}"
 
 #: hrms/hr/doctype/shift_assignment/shift_assignment.py:99
 #, python-brace-format
@@ -15269,7 +15269,7 @@ msgstr "غير مسموح لـ {0} بإرسال ملاحظات المقابلة 
 #: hrms/hr/doctype/leave_application/leave_application.py:619
 #, python-brace-format
 msgid "{0} is not in Optional Holiday List"
-msgstr "{0} ليس في قائمة عطلات اختيارية"
+msgstr "{0} ليس ضمن قائمة العطلات الاختيارية"
 
 #: hrms/payroll/doctype/employee_benefit_claim/employee_benefit_claim.py:31
 #, python-brace-format
@@ -15356,7 +15356,7 @@ msgstr "{0} {1} {2}؟"
 #: hrms/payroll/doctype/salary_slip/salary_slip.py:1914
 #, python-brace-format
 msgid "{0}: Employee email not found, hence email not sent"
-msgstr "{0}: البريد الإلكتروني للموظف غير موجود، وبالتالي لن يتم إرسال البريد الإلكتروني"
+msgstr "{0}: لم يُعثر على البريد الإلكتروني للموظف، لذلك لم يُرسَل البريد"
 
 #: hrms/hr/doctype/leave_application/leave_application.py:70
 #, python-brace-format

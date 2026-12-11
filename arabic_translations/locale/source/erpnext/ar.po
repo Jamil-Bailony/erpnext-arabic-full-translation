@@ -141,7 +141,7 @@ msgstr ""
 msgid ""
 "All items must be linked to a Sales Order or Subcontracting Inward Order for this "
 "Sales Invoice."
-msgstr "يجب ربط جميع الأصناف بأمر مبيعات أو أمر تعاقد خارجي وارد لفاتورة المبيعات هذه."
+msgstr "يجب ربط جميع الأصناف بأمر بيع أو أمر تعاقد خارجي وارد لفاتورة المبيعات هذه."
 
 #. Label of the allow_delivery_of_overproduced_qty (Check) field in DocType
 #. 'Selling Settings'
@@ -447,8 +447,8 @@ msgid ""
 "Enable Urchin Tracking Module parameters in Quotation, Sales Order, Sales Invoice, "
 "POS Invoice, Lead,  and Delivery Note."
 msgstr ""
-"تفعيل معلمات وحدة تتبع Urchin في عرض السعر، أمر المبيعات، فاتورة المبيعات، فاتورة "
-"نقطة البيع، الزبون المحتمل، وإشعار التسليم."
+"تفعيل معلمات وحدة تتبع Urchin في عرض السعر، أمر البيع، فاتورة المبيعات، فاتورة نقطة "
+"البيع، الزبون المحتمل، وإشعار التسليم."
 
 #. Description of the 'Enable Accounting Dimensions' (Check) field in DocType
 #. 'Accounts Settings'
@@ -680,7 +680,7 @@ msgid ""
 "field, rather than 'Price List Rate' field."
 msgstr ""
 "إذا تم تحديد قاعدة التسعير لـ 'السعر'، فستتجاوز قائمة الأسعار. سعر قاعدة التسعير هو "
-"السعر النهائي، لذا لا ينبغي تطبيق أي خصم إضافي. وبالتالي في معاملات مثل أمر المبيعات "
+"السعر النهائي، لذا لا ينبغي تطبيق أي خصم إضافي. وبالتالي في معاملات مثل أمر البيع "
 "وأمر الشراء وغيرها، سيتم جلبها في حقل 'السعر' بدلاً من حقل 'سعر قائمة الأسعار'."
 
 #. Description of the 'Fixed Outgoing Email Account' (Link) field in DocType
@@ -985,7 +985,7 @@ msgstr "القيد المحاسبي الدوري غير مسموح به للشر
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:859
 msgid "Please save the Sales Order before adding a delivery schedule."
-msgstr "يرجى حفظ أمر المبيعات قبل إضافة جدول تسليم."
+msgstr "يرجى حفظ أمر البيع قبل إضافة جدول تسليم."
 
 #: erpnext/regional/united_arab_emirates/utils.py:26
 msgid "Please set Customer Address to determine if the transaction is an export."
@@ -1357,8 +1357,8 @@ msgid ""
 "Since {0} are Serial No/Batch No items, you cannot enable 'Recreate Stock Ledgers' in"
 " Repost Item Valuation."
 msgstr ""
-"بما أن {0} هي أصناف ذات أرقام تسلسلية/أرقام تشغيلات، فلا يمكنك تفعيل 'إعادة إنشاء "
-"دفاتر أستاذ المخزون' في إعادة ترحيل تقييم الصنف."
+"بما أن {0} أصناف ذات أرقام تسلسلية/أرقام دفعات، فلا يمكنك تفعيل 'إعادة إنشاء دفاتر "
+"أستاذ المخزون' في إعادة ترحيل تقييم الصنف."
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:561
 #, python-brace-format
@@ -3348,7 +3348,7 @@ msgstr "رقم الحساب"
 #: erpnext/accounts/doctype/account/account.py:359
 #, python-brace-format
 msgid "Account Number {0} already used in account {1}"
-msgstr "رقم الحساب {0} بالفعل مستخدم في الحساب {1}"
+msgstr "رقم الحساب {0} مستخدم بالفعل في الحساب {1}"
 
 #. Label of the account_opening_balance (Currency) field in DocType 'Bank
 #. Reconciliation Tool'
@@ -3450,7 +3450,7 @@ msgstr "لا يمكن تعيين حساب لديه حسابات فرعية كح�
 
 #: erpnext/accounts/doctype/account/account.py:438
 msgid "Account with existing transaction can not be converted to group."
-msgstr "لا يمكن تحويل حساب جرت عليه أي عملية إلى تصنيف مجموعة"
+msgstr "لا يمكن تحويل حساب عليه معاملات إلى مجموعة."
 
 #: erpnext/accounts/doctype/account/account.py:467
 msgid "Account with existing transaction can not be deleted"
@@ -3489,7 +3489,7 @@ msgstr "الحساب {0} لا ينتمي للشركة {1}"
 #: erpnext/accounts/doctype/account/account.py:587
 #, python-brace-format
 msgid "Account {0} does not exist"
-msgstr "حساب {0} غير موجود"
+msgstr "الحساب {0} غير موجود"
 
 #: erpnext/accounts/report/general_ledger/general_ledger.py:70
 #, python-brace-format
@@ -3504,7 +3504,7 @@ msgstr "الحساب {0} غير موجود في مخطط لوحة المعلوم
 #: erpnext/accounts/doctype/mode_of_payment/mode_of_payment.py:48
 #, python-brace-format
 msgid "Account {0} does not match with Company {1} in Mode of Account: {2}"
-msgstr "الحساب {0} لا يتطابق مع الشركة {1} في طريقة الحساب: {2}"
+msgstr "الحساب {0} لا يتطابق مع الشركة {1} في طريقة الدفع: {2}"
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.py:138
 #, python-brace-format
@@ -3534,7 +3534,7 @@ msgstr "الحساب {0} مجمد"
 #: erpnext/controllers/accounts_controller.py:1467
 #, python-brace-format
 msgid "Account {0} is invalid. Account Currency must be {1}"
-msgstr "الحساب {0} غير صحيح. يجب أن تكون عملة الحساب {1}"
+msgstr "الحساب {0} غير صالح. يجب أن تكون عملة الحساب {1}"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:347
 #, python-brace-format
@@ -3544,7 +3544,7 @@ msgstr "يجب أن يكون الحساب {0} من نوع مصروف"
 #: erpnext/accounts/doctype/account/account.py:152
 #, python-brace-format
 msgid "Account {0}: Parent account {1} can not be a ledger"
-msgstr "الحساب {0}: الحساب الرئيسي {1} لا يمكن أن يكون حساب دفتر أستاذ"
+msgstr "الحساب {0}: لا يمكن أن يكون الحساب الرئيسي {1} حساب قيد (غير مجموعة)"
 
 #: erpnext/accounts/doctype/account/account.py:158
 #, python-brace-format
@@ -3583,7 +3583,7 @@ msgstr "الحساب: {0} غير مسموح به بموجب قيد الدفع"
 #: erpnext/controllers/accounts_controller.py:3266
 #, python-brace-format
 msgid "Account: {0} with currency: {1} can not be selected"
-msgstr "الحساب: {0} مع العملة: {1} لا يمكن اختياره"
+msgstr "لا يمكن اختيار الحساب {0} ذي العملة {1}"
 
 #: erpnext/setup/setup_wizard/data/designation.txt:1
 msgid "Accountant"
@@ -3942,7 +3942,7 @@ msgstr "الحسابات المُضمّنة في التقرير"
 #: erpnext/accounts/doctype/financial_report_template/financial_report_template.js:166
 #: erpnext/accounts/doctype/financial_report_template/financial_report_template.js:191
 msgid "Accounts Missing from Report"
-msgstr "الحسابات المفقودة من التقرير"
+msgstr "حسابات غير موجودة في التقرير"
 
 #. Option for the 'Write Off Based On' (Select) field in DocType 'Journal
 #. Entry'
@@ -4024,7 +4024,7 @@ msgstr "إعدادات الحسابات"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:1319
 msgid "Accounts table cannot be blank."
-msgstr "جدول الحسابات لا يمكن أن يكون فارغا."
+msgstr "لا يمكن أن يكون جدول الحسابات فارغًا."
 
 #. Label of the merge_accounts (Table) field in DocType 'Ledger Merge'
 #: erpnext/accounts/doctype/ledger_merge/ledger_merge.json
@@ -4449,7 +4449,7 @@ msgstr "الكمية الفعلية في المخزون"
 #: erpnext/public/js/controllers/accounts.js:197
 #, python-brace-format
 msgid "Actual type tax cannot be included in Item rate in row {0}"
-msgstr "نوع الضريبة الفعلي لا يمكن تضمينه في معدل الصنف في الصف {0}"
+msgstr "لا يمكن تضمين ضريبة من النوع الفعلي في سعر الصنف في الصف {0}"
 
 #: erpnext/manufacturing/report/material_requirements_planning_report/material_requirements_planning_report.py:1020
 msgid "Ad-hoc Qty"
@@ -5035,7 +5035,7 @@ msgstr "العناوين وجهات الاتصال"
 msgid ""
 "Address needs to be linked to a Company. Please add a row for Company in the Links "
 "table."
-msgstr "يجب ربط العنوان بشركة. الرجاء إضافة صف للشركة في جدول الروابط."
+msgstr "يجب ربط العنوان بشركة. يرجى إضافة صف للشركة في جدول الروابط."
 
 #. Description of the 'Determine Address Tax Category From' (Select) field in
 #. DocType 'Accounts Settings'
@@ -5172,7 +5172,7 @@ msgstr "مبلغ السلفة"
 #: erpnext/controllers/taxes_and_totals.py:927
 #, python-brace-format
 msgid "Advance amount cannot be greater than {0} {1}"
-msgstr "قيمة الدفعة المقدمة لا يمكن أن تكون أكبر من {0} {1}"
+msgstr "لا يمكن أن يكون مبلغ الدفعة المقدمة أكبر من {0} {1}"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:867
 #, python-brace-format
@@ -7860,7 +7860,7 @@ msgstr ""
 #: erpnext/manufacturing/doctype/routing/routing.py:50
 #, python-brace-format
 msgid "At row #{0}: the sequence id {1} cannot be less than previous row sequence id {2}"
-msgstr "في الصف # {0}: لا يمكن أن يكون معرف التسلسل {1} أقل من معرف تسلسل الصف السابق {2}"
+msgstr "في الصف #{0}: لا يمكن أن يكون معرّف التسلسل {1} أقل من معرّف تسلسل الصف السابق {2}"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:733
 #, python-brace-format
@@ -7961,7 +7961,7 @@ msgstr "قيمة السمة"
 
 #: erpnext/stock/doctype/item/item.py:959
 msgid "Attribute table is mandatory"
-msgstr "جدول الخصائص إلزامي"
+msgstr "جدول السمات إلزامي"
 
 #: erpnext/stock/doctype/item_attribute/item_attribute.py:107
 #, python-brace-format
@@ -7999,7 +7999,7 @@ msgstr "مدقق الحسابات"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_connector.py:67
 msgid "Authentication Failed"
-msgstr "المصادقة فشلت"
+msgstr "فشلت المصادقة"
 
 #. Label of the authorised_by_section (Section Break) field in DocType
 #. 'Contract'
@@ -8367,7 +8367,7 @@ msgstr "تاريخ الإتاحة للاستخدام"
 
 #: erpnext/assets/doctype/asset/asset.py:382
 msgid "Available for use date is required"
-msgstr "مطلوب تاريخ متاح للاستخدام"
+msgstr "تاريخ الإتاحة للاستخدام مطلوب"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:953
 #, python-brace-format
@@ -8622,7 +8622,7 @@ msgstr "مستوى قائمة المواد"
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 #: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
 msgid "BOM No"
-msgstr "رقم قائمة مكونات المواد"
+msgstr "رقم قائمة المواد"
 
 #. Label of the bom_no (Link) field in DocType 'Work Order Operation'
 #: erpnext/manufacturing/doctype/work_order_operation/work_order_operation.json
@@ -8654,7 +8654,7 @@ msgstr "كمية قائمة المواد"
 
 #: erpnext/stock/report/item_prices/item_prices.py:60
 msgid "BOM Rate"
-msgstr "سعر أو معدل قائمة مكونات المواد"
+msgstr "سعر أو معدل قائمة المواد"
 
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/bom_scrap_item/bom_scrap_item.json
@@ -8747,7 +8747,7 @@ msgstr "قائمة المواد وكمية المنتج النهائي إلزا�
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.js:1344
 msgid "BOM and Manufacturing Quantity are required"
-msgstr "مطلوب، قائمة مكونات المواد و كمية التصنيع"
+msgstr "مطلوب، قائمة المواد و كمية التصنيع"
 
 #. Label of the bom_and_work_order_tab (Tab Break) field in DocType
 #. 'Manufacturing Settings'
@@ -8758,7 +8758,7 @@ msgstr "قائمة المواد والإنتاج"
 #: erpnext/stock/doctype/material_request/material_request.js:386
 #: erpnext/stock/doctype/stock_entry/stock_entry.js:758
 msgid "BOM does not contain any stock item"
-msgstr "فاتورة الموارد لا تحتوي على أي صنف مخزون"
+msgstr "قائمة المواد لا تحتوي على أي صنف مخزني"
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_updation_utils.py:85
 #, python-brace-format
@@ -8778,12 +8778,12 @@ msgstr "قائمة المواد {0} لا تنتمي إلى الصنف {1}"
 #: erpnext/manufacturing/doctype/bom/bom.py:1468
 #, python-brace-format
 msgid "BOM {0} must be active"
-msgstr "قائمة مكونات المواد {0} يجب أن تكون نشطة"
+msgstr "قائمة المواد {0} يجب أن تكون نشطة"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:1471
 #, python-brace-format
 msgid "BOM {0} must be submitted"
-msgstr "قائمة مكونات المواد {0} يجب أن تكون مسجلة"
+msgstr "يجب ترحيل قائمة المواد {0}"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:839
 #, python-brace-format
@@ -9879,7 +9879,7 @@ msgstr "عدد فترات الفوترة"
 
 #: erpnext/accounts/doctype/subscription_plan/subscription_plan.py:41
 msgid "Billing Interval Count cannot be less than 1"
-msgstr "لا يمكن أن يكون عدد فترات إعداد الفواتير أقل من 1"
+msgstr "لا يمكن أن يكون عدد فترات الفوترة أقل من 1"
 
 #: erpnext/accounts/doctype/subscription/subscription.py:366
 msgid "Billing Interval in Subscription Plan must be Month to follow calendar months"
@@ -10524,7 +10524,7 @@ msgstr "الشراء والبيع"
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:219
 #, python-brace-format
 msgid "Buying must be checked, if Applicable For is selected as {0}"
-msgstr "يجب أن يتم التحقق الشراء، إذا تم تحديد مطبق للك {0}"
+msgstr "يجب تحديد (الشراء) إذا كانت قيمة (ينطبق على) هي {0}"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:13
 msgid ""
@@ -10928,7 +10928,7 @@ msgstr "لا يمكن تغيير إعداد حساب المخزون"
 
 #: erpnext/controllers/sales_and_purchase_return.py:438
 msgid "Cannot Create Return"
-msgstr "لا يمكن إنشاء إرجاع"
+msgstr "لا يمكن إنشاء مرتجع"
 
 #: erpnext/stock/doctype/item/item.py:666 erpnext/stock/doctype/item/item.py:679
 #: erpnext/stock/doctype/item/item.py:693
@@ -10950,7 +10950,7 @@ msgstr "لا يمكن إعادة ترحيل قيود دفتر الأستاذ ل�
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:226
 #, python-brace-format
 msgid "Cannot amend {0} {1}, please create a new one instead."
-msgstr "لا يمكن تعديل {0} {1}، يرجى إنشاء واحد جديد بدلاً من ذلك."
+msgstr "لا يمكن تعديل {0} {1}، يرجى إنشاء مستند جديد بدلًا من ذلك."
 
 #: erpnext/accounts/doctype/tax_withholding_entry/tax_withholding_entry.py:1293
 msgid "Cannot apply TDS against multiple parties in one entry"
@@ -11063,7 +11063,7 @@ msgstr "لا يمكن التحويل إلى مجموعة لأنه تم تحدي�
 
 #: erpnext/accounts/doctype/account/account.py:276
 msgid "Cannot covert to Group because Account Type is selected."
-msgstr "لا يمكن تحويل الحساب إلى تصنيف مجموعة لأن نوع الحساب تم اختياره."
+msgstr "لا يمكن التحويل إلى مجموعة لأن نوع الحساب محدد."
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:1011
 msgid "Cannot create Stock Reservation Entries for future dated Purchase Receipts."
@@ -11100,7 +11100,7 @@ msgstr "لا يمكن أن تعلن بانها فقدت، لأنه تم تقدي
 #: erpnext/accounts/doctype/purchase_taxes_and_charges_template/purchase_taxes_and_charges_template.js:16
 #: erpnext/accounts/doctype/purchase_taxes_and_charges_template/purchase_taxes_and_charges_template.js:26
 msgid "Cannot deduct when category is for 'Valuation' or 'Valuation and Total'"
-msgstr "لا يمكن الخصم عندما تكون الفئة \"التقييم\" أو \"التقييم والإجمالي\""
+msgstr "لا يمكن الخصم عندما تكون الفئة 'التقييم' أو 'التقييم والإجمالي'"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:1828
 msgid "Cannot delete Exchange Gain/Loss row"
@@ -11181,7 +11181,7 @@ msgstr "لا يمكن تخفيض الكمية عن الكمية المطلوبة
 msgid ""
 "Cannot refer row number greater than or equal to current row number for this Charge "
 "type"
-msgstr "لا يمكن أن يشير رقم الصف أكبر من أو يساوي رقم الصف الحالي لهذا النوع المسؤول"
+msgstr "لا يمكن الإشارة إلى رقم صف أكبر من رقم الصف الحالي أو مساوٍ له لهذا النوع من الرسوم"
 
 #: erpnext/accounts/doctype/bank/bank.js:63
 msgid "Cannot retrieve link token for update. Check Error Log for more information"
@@ -11201,8 +11201,8 @@ msgid ""
 "Cannot select charge type as 'On Previous Row Amount' or 'On Previous Row Total' for "
 "first row"
 msgstr ""
-"لا يمكن تحديد نوع التهمة باسم ' في الصف السابق المبلغ ' أو ' في السابق صف إجمالي \" ل"
-" لصف الأول"
+"لا يمكن اختيار نوع الرسوم 'على مبلغ الصف السابق' أو 'على إجمالي الصف السابق' للصف "
+"الأول"
 
 #: erpnext/selling/doctype/quotation/quotation.py:287
 msgid "Cannot set as Lost as Sales Order is made."
@@ -11211,7 +11211,7 @@ msgstr "لا يمكن أن تعين كخسارة لأنه تم تقديم أمر
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.py:91
 #, python-brace-format
 msgid "Cannot set authorization on basis of Discount for {0}"
-msgstr "لا يمكن تحديد التخويل على أساس الخصم ل {0}"
+msgstr "لا يمكن تعيين التفويض على أساس الخصم لـ {0}"
 
 #: erpnext/stock/doctype/item/item.py:757
 msgid "Cannot set multiple Item Defaults for a company."
@@ -11754,7 +11754,7 @@ msgstr "تحقق ما إذا كان هو وحدة الزراعة المائية"
 #. in DocType 'Work Order'
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 msgid "Check if material transfer entry is not required"
-msgstr "تحقق مما إذا كان إدخال نقل المواد غير مطلوب"
+msgstr "حدّد هذا إذا كان قيد نقل المواد غير مطلوب"
 
 #: erpnext/accounts/doctype/journal_entry_template/journal_entry_template.py:58
 #, python-brace-format
@@ -11843,7 +11843,7 @@ msgstr "رقم الصك / السند المرجع"
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts_accounts_receivable.html:134
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.html:113
 msgid "Cheques Required"
-msgstr "الشيكات المطلوبة"
+msgstr "الشيكات مطلوبة"
 
 #. Name of a report
 #: erpnext/accounts/report/cheques_and_deposits_incorrectly_cleared/cheques_and_deposits_incorrectly_cleared.json
@@ -12009,8 +12009,8 @@ msgid ""
 "Click on Import Invoices button once the zip file has been attached to the document. "
 "Any errors related to processing will be shown in the Error Log."
 msgstr ""
-"انقر على زر استيراد الفواتير بمجرد إرفاق الملف المضغوط بالوثيقة. سيتم عرض أي أخطاء "
-"متعلقة بالمعالجة في سجل الأخطاء."
+"انقر زر (استيراد الفواتير) بعد إرفاق الملف المضغوط بالمستند. ستظهر أي أخطاء في "
+"المعالجة في سجل الأخطاء."
 
 #: erpnext/templates/emails/confirm_appointment.html:3
 msgid "Click on the link below to verify your email and confirm the appointment"
@@ -14016,7 +14016,7 @@ msgstr "لا يمكن تحويل مركز التكلفة الذي له حركا�
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:63
 msgid "Cost Center with existing transactions can not be converted to ledger"
-msgstr "مركز التكلفة مع المعاملات الحالية لا يمكن تحويلها إلى حساب استاد"
+msgstr "لا يمكن تحويل مركز تكلفة عليه معاملات إلى غير مجموعة"
 
 #: erpnext/accounts/doctype/cost_center_allocation/cost_center_allocation.py:152
 #, python-brace-format
@@ -14165,9 +14165,7 @@ msgstr "تعذر إنشاء الزبون تلقائيًا بسبب الحقول 
 msgid ""
 "Could not create Credit Note automatically, please uncheck 'Issue Credit Note' and "
 "submit again"
-msgstr ""
-"تعذر إنشاء إشعار دائن تلقائيًا، يُرجى إلغاء تحديد \"إصدار إشعار دائن\" وترحيله مرة "
-"أخرى"
+msgstr "تعذر إنشاء إشعار دائن تلقائيًا، يرجى إلغاء تحديد \"إصدار إشعار دائن\" وترحيله مرة أخرى"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:353
 msgid "Could not detect the Company for updating Bank Accounts"
@@ -14187,7 +14185,7 @@ msgstr "تعذر العثور على مسار لـ "
 #: erpnext/accounts/report/financial_statements.py:242
 #, python-brace-format
 msgid "Could not retrieve information for {0}."
-msgstr "تعذر استرداد المعلومات ل {0}."
+msgstr "تعذر استرداد المعلومات لـ {0}."
 
 #: erpnext/buying/doctype/supplier_scorecard_period/supplier_scorecard_period.py:80
 #, python-brace-format
@@ -14414,11 +14412,11 @@ msgstr "إنشاء فاتورة مبيعات"
 
 #: erpnext/utilities/activation.py:97
 msgid "Create Sales Order"
-msgstr "إنشاء أمر مبيعات"
+msgstr "إنشاء أمر بيع"
 
 #: erpnext/utilities/activation.py:96
 msgid "Create Sales Orders to help you plan your work and deliver on-time"
-msgstr "قم بإنشاء أوامر المبيعات لمساعدتك في تخطيط عملك وتقديمه في الوقت المحدد"
+msgstr "قم بإنشاء أوامر البيع لمساعدتك في تخطيط عملك وتقديمه في الوقت المحدد"
 
 #: erpnext/stock/dashboard/item_dashboard.js:283
 #: erpnext/stock/doctype/material_request/material_request.js:500
@@ -14975,24 +14973,24 @@ msgstr "العملة وقائمة الأسعار"
 
 #: erpnext/accounts/doctype/account/account.py:346
 msgid "Currency can not be changed after making entries using some other currency"
-msgstr "لا يمكن تغيير العملة بعد إجراء إدخالات باستخدام بعض العملات الأخرى"
+msgstr "لا يمكن تغيير العملة بعد إنشاء قيود بعملة أخرى"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1587
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1655
 #: erpnext/accounts/utils.py:2457
 #, python-brace-format
 msgid "Currency for {0} must be {1}"
-msgstr "العملة ل {0} يجب أن تكون {1}"
+msgstr "يجب أن تكون عملة {0} هي {1}"
 
 #: erpnext/accounts/doctype/period_closing_voucher/period_closing_voucher.py:130
 #, python-brace-format
 msgid "Currency of the Closing Account must be {0}"
-msgstr "عملة الحساب الختامي يجب أن تكون {0}"
+msgstr "يجب أن تكون عملة حساب الإقفال {0}"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:685
 #, python-brace-format
 msgid "Currency of the price list {0} must be {1} or {2}"
-msgstr "العملة من قائمة الأسعار {0} يجب أن تكون {1} أو {2}"
+msgstr "يجب أن تكون عملة قائمة الأسعار {0} هي {1} أو {2}"
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:298
 #, python-brace-format
@@ -16238,7 +16236,7 @@ msgstr "حقل مدين إلى مطلوب"
 #: erpnext/accounts/general_ledger.py:534
 #, python-brace-format
 msgid "Debit and Credit not equal for {0} #{1}. Difference is {2}."
-msgstr "المدين و الدائن غير متساوي ل {0} # {1}. الفرق هو {2}."
+msgstr "المدين و الدائن غير متساوي لـ {0} # {1}. الفرق هو {2}."
 
 #. Label of the debit (Currency) field in DocType 'Journal Entry Account'
 #: erpnext/accounts/doctype/journal_entry_account/journal_entry_account.json
@@ -16386,7 +16384,7 @@ msgstr "قائمة المواد الافتراضية"
 #: erpnext/stock/doctype/item/item.py:472
 #, python-brace-format
 msgid "Default BOM ({0}) must be active for this item or its template"
-msgstr "يجب أن تكون قائمة المواد الافتراضية ({0}) نشطة لهذا الصنف أو قوالبه"
+msgstr "يجب أن تكون قائمة المواد الافتراضية ({0}) نشطة لهذا الصنف أو لقالبه"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.py:2232
 #, python-brace-format
@@ -16767,7 +16765,7 @@ msgstr ""
 #: erpnext/stock/doctype/item/item.py:937
 #, python-brace-format
 msgid "Default Unit of Measure for Variant '{0}' must be same as in Template '{1}'"
-msgstr "وحدة القياس الافتراضية للمتغير '{0}' يجب أن تكون كما في النمودج '{1}'"
+msgstr "يجب أن تكون وحدة القياس الافتراضية للمتغير '{0}' مطابقة لها في القالب '{1}'"
 
 #. Label of the valuation_method (Select) field in DocType 'Stock Settings'
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
@@ -17866,7 +17864,7 @@ msgstr "تم تعطيل الأسعار شاملة الضريبة لأن هذا {
 
 #: erpnext/accounts/doctype/sales_taxes_and_charges_template/sales_taxes_and_charges_template.py:79
 msgid "Disabled template must not be default template"
-msgstr "يجب ألا يكون النموذج المعطل هو النموذج الافتراضي"
+msgstr "يجب ألا يكون القالب المعطّل هو القالب الافتراضي"
 
 #. Description of the 'Scan Mode' (Check) field in DocType 'Stock
 #. Reconciliation'
@@ -18684,7 +18682,7 @@ msgstr "نوع مستند مكرر"
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.py:71
 #, python-brace-format
 msgid "Duplicate Entry. Please check Authorization Rule {0}"
-msgstr "إدخال مكرر. يرجى التحقق من قاعدة التخويل {0}"
+msgstr "إدخال مكرر. يرجى مراجعة قاعدة التفويض {0}"
 
 #: erpnext/assets/doctype/asset/asset.py:414
 msgid "Duplicate Finance Book"
@@ -18788,7 +18786,7 @@ msgstr "داين"
 #: erpnext/regional/italy/utils.py:318 erpnext/regional/italy/utils.py:325
 #: erpnext/regional/italy/utils.py:430
 msgid "E-Invoicing Information Missing"
-msgstr "الفواتير الإلكترونية معلومات مفقودة"
+msgstr "معلومات الفوترة الإلكترونية مفقودة"
 
 #. Option for the 'Barcode Type' (Select) field in DocType 'Item Barcode'
 #: erpnext/stock/doctype/item_barcode/item_barcode.json
@@ -18861,7 +18859,7 @@ msgstr "تعديل السلة"
 
 #: erpnext/controllers/item_variant.py:155
 msgid "Edit Not Allowed"
-msgstr "تحرير غير مسموح به"
+msgstr "التعديل غير مسموح به"
 
 #: erpnext/public/js/utils/crm_activities.js:186
 msgid "Edit Note"
@@ -19240,7 +19238,7 @@ msgstr "الموظف لا يمكن أن يقدم تقريرا إلى نفسه."
 #: erpnext/assets/doctype/asset_movement/asset_movement.py:109
 #, python-brace-format
 msgid "Employee is required while issuing Asset {0}"
-msgstr "الموظف مطلوب أثناء إصدار الأصول {0}"
+msgstr "الموظف مطلوب عند تسليم الأصل {0}"
 
 #: erpnext/assets/doctype/asset_movement/asset_movement.py:92
 #: erpnext/assets/doctype/asset_movement/asset_movement.py:113
@@ -19545,7 +19543,7 @@ msgstr "سنة الانتهاء"
 
 #: erpnext/accounts/report/financial_statements.py:133
 msgid "End Year cannot be before Start Year"
-msgstr "نهاية العام لا يمكن أن يكون قبل بداية العام"
+msgstr "لا يمكن أن تكون سنة الانتهاء قبل سنة البدء"
 
 #: erpnext/accounts/doctype/process_deferred_accounting/process_deferred_accounting.js:48
 #: erpnext/accounts/doctype/process_deferred_accounting/process_deferred_accounting.py:37
@@ -19774,7 +19772,7 @@ msgstr "إرج"
 #: erpnext/assets/doctype/asset_repair/asset_repair.json
 #: erpnext/bulk_transaction/doctype/bulk_transaction_log_detail/bulk_transaction_log_detail.json
 msgid "Error Description"
-msgstr "وصف خاطئ"
+msgstr "وصف الخطأ"
 
 #: erpnext/accounts/doctype/opening_invoice_creation_tool/opening_invoice_creation_tool.py:277
 msgid "Error Occurred"
@@ -20164,7 +20162,7 @@ msgstr "تاريخ التسليم المتوقع"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:413
 msgid "Expected Delivery Date should be after Sales Order Date"
-msgstr "يجب أن يكون تاريخ التسليم المتوقع بعد تاريخ أمر المبيعات"
+msgstr "يجب أن يكون تاريخ التسليم المتوقع بعد تاريخ أمر البيع"
 
 #. Label of the expected_end_date (Datetime) field in DocType 'Job Card'
 #. Label of the expected_end_date (Date) field in DocType 'Project'
@@ -20292,7 +20290,7 @@ msgstr "حساب النفقات"
 
 #: erpnext/controllers/stock_controller.py:880
 msgid "Expense Account Missing"
-msgstr "حساب المصاريف مفقود"
+msgstr "حساب المصروفات مفقود"
 
 #. Option for the 'Reference Type' (Select) field in DocType 'Journal Entry
 #. Account'
@@ -20314,7 +20312,7 @@ msgstr "تغيير رأس المصاريف"
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:601
 #, python-brace-format
 msgid "Expense account is mandatory for item {0}"
-msgstr "اجباري حساب النفقات للصنف {0}"
+msgstr "حساب المصروفات إلزامي للصنف {0}"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:81
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:140
@@ -20814,7 +20812,7 @@ msgstr "نموذج التقرير المالي {0} معطل"
 #: erpnext/accounts/doctype/financial_report_template/financial_report_engine.py:245
 #, python-brace-format
 msgid "Financial Report Template {0} not found"
-msgstr "لم يتم العثور على نموذج التقرير المالي {0}"
+msgstr "لم يُعثر على قالب التقرير المالي {0}"
 
 #. Name of a Workspace
 #: erpnext/accounts/workspace/financial_reports/financial_reports.json
@@ -21034,7 +21032,7 @@ msgstr "موعد الاستجابة الأولى"
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:906
 #, python-brace-format
 msgid "First Response SLA Failed by {}"
-msgstr "فشل اتفاقية مستوى الخدمة للاستجابة الأولى بواسطة {}"
+msgstr "أخفق {} في اتفاقية مستوى الخدمة للاستجابة الأولى"
 
 #. Label of the first_response_time (Duration) field in DocType 'Opportunity'
 #. Label of the first_response_time (Duration) field in DocType 'Issue'
@@ -21670,11 +21668,11 @@ msgstr "من الزبائن"
 
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.py:43
 msgid "From Date and To Date are Mandatory"
-msgstr "من تاريخ وتاريخ إلزامي"
+msgstr "تاريخ البدء وتاريخ الانتهاء إلزاميان"
 
 #: erpnext/accounts/report/financial_statements.py:138
 msgid "From Date and To Date are mandatory"
-msgstr "تاريخ البدء وتاريخ الانتهاء إلزامي"
+msgstr "تاريخ البدء وتاريخ الانتهاء إلزاميان"
 
 #: erpnext/accounts/report/tax_withholding_details/tax_withholding_details.py:25
 msgid "From Date and To Date are required"
@@ -21703,7 +21701,7 @@ msgstr "تاريخ البدء إلزامي"
 #: erpnext/stock/report/batch_wise_balance_history/batch_wise_balance_history.py:34
 #: erpnext/stock/report/cogs_by_item_group/cogs_by_item_group.py:38
 msgid "From Date must be before To Date"
-msgstr "يجب أن تكون من تاريخ إلى تاريخ قبل"
+msgstr "يجب أن يكون تاريخ البدء قبل تاريخ الانتهاء"
 
 #: erpnext/accounts/report/trial_balance/trial_balance.py:68
 #, python-brace-format
@@ -21746,7 +21744,7 @@ msgstr "من الموظف"
 #: erpnext/assets/doctype/asset_movement/asset_movement.py:98
 #, python-brace-format
 msgid "From Employee is required while issuing Asset {0}"
-msgstr "يلزم إدخال بيانات الموظف عند إصدار الأصل {0}"
+msgstr "(من الموظف) مطلوب عند تسليم الأصل {0}"
 
 #. Label of the from_external_ecomm_platform (Check) field in DocType 'Coupon
 #. Code'
@@ -21762,9 +21760,7 @@ msgstr "من السنة المالية"
 
 #: erpnext/accounts/doctype/budget/budget.py:108
 msgid "From Fiscal Year cannot be greater than To Fiscal Year"
-msgstr ""
-"لا يمكن أن تكون قيمة السنة المالية من السنة المالية الحالية أكبر من قيمة السنة "
-"المالية المنتهية."
+msgstr "لا يمكن أن تكون السنة المالية الأولى بعد السنة المالية الأخيرة"
 
 #. Label of the from_folio_no (Data) field in DocType 'Share Transfer'
 #: erpnext/accounts/doctype/share_transfer/share_transfer.json
@@ -21915,7 +21911,7 @@ msgstr "من المستودع"
 #: erpnext/buying/report/requested_items_to_order_and_receive/requested_items_to_order_and_receive.py:32
 #: erpnext/selling/report/sales_order_analysis/sales_order_analysis.py:37
 msgid "From and To Dates are required."
-msgstr "مطلوب من وإلى التواريخ."
+msgstr "تاريخا البدء والانتهاء مطلوبان."
 
 #: erpnext/stock/report/itemwise_recommended_reorder_level/itemwise_recommended_reorder_level.py:166
 msgid "From and To dates are required"
@@ -22589,7 +22585,7 @@ msgstr "نقل البضائع"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:2221
 #, python-brace-format
 msgid "Goods are already received against the outward entry {0}"
-msgstr "تم استلام البضائع بالفعل مقابل الإدخال الخارجي {0}"
+msgstr "استُلمت البضائع بالفعل مقابل القيد الصادر {0}"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:190
 msgid "Government"
@@ -22898,7 +22894,7 @@ msgstr "تجميع حسب السند"
 
 #: erpnext/stock/utils.py:416
 msgid "Group node warehouse is not allowed to select for transactions"
-msgstr "لا يسمح مستودع عقدة مجموعة لتحديد للمعاملات"
+msgstr "لا يُسمح باختيار مستودع من نوع مجموعة في المعاملات"
 
 #. Label of the group_same_items (Check) field in DocType 'POS Invoice'
 #. Label of the group_same_items (Check) field in DocType 'Purchase Invoice'
@@ -23569,7 +23565,7 @@ msgstr "إذا تم تحديده، سيتم اعتبار مبلغ الضريبة
 msgid ""
 "If checked, the tax amount will be considered as already included in the Print Rate /"
 " Print Amount"
-msgstr "إذا كانت محددة، سيتم النظر في مقدار ضريبة كمدرجة بالفعل في قيم الطباعة / مقدار الطباعة"
+msgstr "عند التحديد، يُعتبر مبلغ الضريبة مُضمَّنًا بالفعل في سعر الطباعة / مبلغ الطباعة"
 
 #: erpnext/public/js/setup_wizard.js:56
 msgid ""
@@ -24791,7 +24787,7 @@ msgstr "لا يمكن أن تكون الزيادة 0"
 #: erpnext/controllers/item_variant.py:113
 #, python-brace-format
 msgid "Increment for Attribute {0} cannot be 0"
-msgstr "الاضافة للخاصية {0} لا يمكن أن تكون 0"
+msgstr "لا يمكن أن تكون الزيادة للسمة {0} صفرًا"
 
 #. Label of the indentation_level (Int) field in DocType 'Financial Report Row'
 #: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
@@ -24893,19 +24889,19 @@ msgstr "تم رفض الفحص"
 #: erpnext/controllers/stock_controller.py:1425
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 msgid "Inspection Required"
-msgstr "التفتيش مطلوب"
+msgstr "الفحص مطلوب"
 
 #. Label of the inspection_required_before_delivery (Check) field in DocType
 #. 'Item'
 #: erpnext/stock/doctype/item/item.json
 msgid "Inspection Required before Delivery"
-msgstr "التفتيش المطلوبة قبل تسليم"
+msgstr "الفحص مطلوب قبل التسليم"
 
 #. Label of the inspection_required_before_purchase (Check) field in DocType
 #. 'Item'
 #: erpnext/stock/doctype/item/item.json
 msgid "Inspection Required before Purchase"
-msgstr "التفتيش المطلوبة قبل الشراء"
+msgstr "الفحص مطلوب قبل الشراء"
 
 #: erpnext/controllers/stock_controller.py:1438
 #: erpnext/manufacturing/doctype/job_card/job_card.py:796
@@ -24941,7 +24937,7 @@ msgstr "صنف مذكرة التركيب"
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:639
 #, python-brace-format
 msgid "Installation Note {0} has already been submitted"
-msgstr "مذكرة التسليم {0} ارسلت"
+msgstr "مذكرة التركيب {0} مُرحَّلة بالفعل"
 
 #. Label of the installation_status (Select) field in DocType 'Delivery Note'
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
@@ -25249,7 +25245,7 @@ msgstr "مبلغ غير صالح"
 
 #: erpnext/controllers/item_variant.py:128
 msgid "Invalid Attribute"
-msgstr "خاصية غير صالحة"
+msgstr "سمة غير صالحة"
 
 #: erpnext/controllers/accounts_controller.py:622
 msgid "Invalid Auto Repeat Date"
@@ -25265,7 +25261,7 @@ msgstr "أمر شامل غير صالح للزبون والصنف المحدد"
 
 #: erpnext/quality_management/doctype/quality_procedure/quality_procedure.py:72
 msgid "Invalid Child Procedure"
-msgstr "إجراء الطفل غير صالح"
+msgstr "إجراء فرعي غير صالح"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:225
 msgid "Invalid Company Field"
@@ -25376,7 +25372,7 @@ msgstr "كمية غير صالحة"
 
 #: erpnext/controllers/accounts_controller.py:1456
 msgid "Invalid Quantity"
-msgstr "كمية غير صحيحة"
+msgstr "كمية غير صالحة"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.py:435
 msgid "Invalid Query"
@@ -25384,7 +25380,7 @@ msgstr "استعلام غير صالح"
 
 #: erpnext/selling/page/point_of_sale/pos_past_order_summary.js:198
 msgid "Invalid Return"
-msgstr "إرجاع غير صالح"
+msgstr "مرتجع غير صالح"
 
 #: erpnext/accounts/doctype/pos_closing_entry/pos_closing_entry.py:207
 msgid "Invalid Sales Invoices"
@@ -25405,7 +25401,7 @@ msgstr "حزمة الرقم التسلسلي والدفعة غير صالحة"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1019
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1041
 msgid "Invalid Source and Target Warehouse"
-msgstr "مصدر ومستودع هدف غير صالحين"
+msgstr "المستودع المصدر والمستودع الهدف غير صالحين"
 
 #: erpnext/controllers/item_variant.py:145
 msgid "Invalid Value"
@@ -25462,12 +25458,12 @@ msgstr "قيمة غير صالحة {0} لـ {1} مقابل الحساب {2}"
 #: erpnext/accounts/doctype/pricing_rule/utils.py:196
 #, python-brace-format
 msgid "Invalid {0}"
-msgstr "غير صالح {0}"
+msgstr "{0} غير صالح"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:2353
 #, python-brace-format
 msgid "Invalid {0} for Inter Company Transaction."
-msgstr "غير صالح {0} للمعاملات بين الشركات."
+msgstr "{0} غير صالح للمعاملات بين الشركات."
 
 #: erpnext/accounts/report/general_ledger/general_ledger.py:101
 #: erpnext/controllers/sales_and_purchase_return.py:34
@@ -25652,7 +25648,7 @@ msgstr "نوع الفاتورة"
 
 #: erpnext/projects/doctype/timesheet/timesheet.py:420
 msgid "Invoice already created for all billing hours"
-msgstr "الفاتورة التي تم إنشاؤها بالفعل لجميع ساعات الفوترة"
+msgstr "أُنشئت الفاتورة بالفعل لجميع ساعات الفوترة"
 
 #. Label of the invoice_and_billing_tab (Tab Break) field in DocType 'Accounts
 #. Settings'
@@ -25662,7 +25658,7 @@ msgstr "الفاتورة والفوترة"
 
 #: erpnext/projects/doctype/timesheet/timesheet.py:417
 msgid "Invoice can't be made for zero billing hour"
-msgstr "لا يمكن إجراء الفاتورة لمدة صفر ساعة"
+msgstr "لا يمكن إنشاء فاتورة لصفر ساعة فوترة"
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts_accounts_receivable.html:171
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.html:144
@@ -26055,7 +26051,7 @@ msgstr "صنف وهمي"
 #. Label of the po_required (Select) field in DocType 'Buying Settings'
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Is Purchase Order Required for Purchase Invoice & Receipt Creation?"
-msgstr "هل طلب الشراء مطلوب لإنشاء فاتورة الشراء والإيصال؟"
+msgstr "هل أمر الشراء مطلوب لإنشاء فاتورة الشراء وإشعار الاستلام؟"
 
 #. Label of the pr_required (Select) field in DocType 'Buying Settings'
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
@@ -27242,7 +27238,7 @@ msgstr ""
 #: erpnext/stock/get_item_details.py:1079
 #, python-brace-format
 msgid "Item Price updated for {0} in Price List {1}"
-msgstr "سعر الصنف محدث ل{0} في قائمة الأسعار {1}"
+msgstr "سعر الصنف محدث لـ {0} في قائمة الأسعار {1}"
 
 #. Name of a report
 #. Label of a Link in the Stock Workspace
@@ -27423,7 +27419,7 @@ msgstr "إعدادات متغيرات الأصناف"
 #: erpnext/stock/doctype/item/item.js:902
 #, python-brace-format
 msgid "Item Variant {0} already exists with same attributes"
-msgstr "متغير الصنف {0} موجود بالفعل مع نفس الخصائص"
+msgstr "متغير الصنف {0} موجود بالفعل بالسمات نفسها"
 
 #: erpnext/stock/doctype/item/item.py:807
 msgid "Item Variants updated"
@@ -27590,7 +27586,7 @@ msgstr "الصنف {0} غير موجود"
 #: erpnext/manufacturing/doctype/bom/bom.py:670
 #, python-brace-format
 msgid "Item {0} does not exist in the system or has expired"
-msgstr "الصنف{0} غير موجود في النظام أو انتهت صلاحيته"
+msgstr "الصنف {0} غير موجود في النظام أو انتهت صلاحيته"
 
 #: erpnext/controllers/stock_controller.py:515
 #, python-brace-format
@@ -27605,7 +27601,7 @@ msgstr "تم إدخال الصنف {0} عدة مرات."
 #: erpnext/controllers/sales_and_purchase_return.py:221
 #, python-brace-format
 msgid "Item {0} has already been returned"
-msgstr "تمت إرجاع الصنف{0} من قبل"
+msgstr "أُرجع الصنف {0} من قبل"
 
 #: erpnext/assets/doctype/asset/asset.py:345
 #, python-brace-format
@@ -29554,7 +29550,7 @@ msgstr "إلزامي لحساب الربح والخسارة"
 
 #: erpnext/selling/doctype/quotation/quotation.py:618
 msgid "Mandatory Missing"
-msgstr "إلزامي مفقود"
+msgstr "حقل إلزامي مفقود"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:637
 msgid "Mandatory Purchase Order"
@@ -29598,8 +29594,8 @@ msgid ""
 "Manual entry cannot be created! Disable automatic entry for deferred accounting in "
 "accounts settings and try again"
 msgstr ""
-"لا يمكن إنشاء الإدخال اليدوي! قم بتعطيل الإدخال التلقائي للمحاسبة المؤجلة في إعدادات "
-"الحسابات وحاول مرة أخرى"
+"لا يمكن إنشاء قيد يدوي! عطّل القيد التلقائي للمحاسبة المؤجلة في إعدادات الحسابات ثم "
+"حاول مرة أخرى"
 
 #. Label of the manufacture_details (Section Break) field in DocType 'Purchase
 #. Invoice Item'
@@ -30159,7 +30155,7 @@ msgstr "لم يتم إنشاء طلب المواد، ككمية للمواد ا�
 #: erpnext/stock/doctype/material_request/material_request.py:137
 #, python-brace-format
 msgid "Material Request of maximum {0} can be made for Item {1} against Sales Order {2}"
-msgstr "المادة يمكن طلب الحد الأقصى {0} للصنف {1} من أمر المبيعات {2}"
+msgstr "المادة يمكن طلب الحد الأقصى {0} للصنف {1} من أمر البيع {2}"
 
 #. Description of the 'Material Request' (Link) field in DocType 'Stock Entry
 #. Detail'
@@ -30193,7 +30189,7 @@ msgstr "طلبات مواد"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:450
 msgid "Material Requests Required"
-msgstr "طلبات المواد المطلوبة"
+msgstr "طلبات المواد مطلوبة"
 
 #. Label of a Link in the Buying Workspace
 #. Name of a report
@@ -30697,7 +30693,7 @@ msgstr "مين امت"
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:228
 msgid "Min Amt can not be greater than Max Amt"
-msgstr "مين آمت لا يمكن أن يكون أكبر من ماكس آمت"
+msgstr "لا يمكن أن يكون الحد الأدنى للمبلغ أكبر من الحد الأقصى"
 
 #. Label of the min_grade (Percent) field in DocType 'Supplier Scorecard
 #. Scoring Standing'
@@ -30871,7 +30867,7 @@ msgstr "حزمة الرقم التسلسلي مفقودة"
 
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.js:154
 msgid "Missing email template for dispatch. Please set one in Delivery Settings."
-msgstr "قالب بريد إلكتروني مفقود للإرسال. يرجى ضبط واحد في إعدادات التسليم."
+msgstr "قالب البريد الإلكتروني للإرسال مفقود. يرجى تعيينه في إعدادات التسليم."
 
 #: erpnext/manufacturing/doctype/bom/bom.py:1183
 #: erpnext/manufacturing/doctype/work_order/work_order.py:1465
@@ -31143,7 +31139,7 @@ msgstr "تتوفر حقول شركة متعددة: {0}. يرجى التحديد 
 #: erpnext/controllers/accounts_controller.py:1302
 #, python-brace-format
 msgid "Multiple fiscal years exist for the date {0}. Please set company in Fiscal Year"
-msgstr "يوجد سنوات مالية متعددة لنفس التاريخ {0}. الرجاء تحديد الشركة لهذه السنة المالية"
+msgstr "يوجد سنوات مالية متعددة لنفس التاريخ {0}. يرجى تحديد الشركة لهذه السنة المالية"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1688
 msgid "Multiple items cannot be marked as finished item"
@@ -31159,7 +31155,7 @@ msgstr "الموسيقى"
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:267
 #: erpnext/utilities/transaction_base.py:566
 msgid "Must be Whole Number"
-msgstr "يجب أن يكون عدد صحيح"
+msgstr "يجب أن يكون عددًا صحيحًا"
 
 #. Description of the 'Import from Google Sheets' (Data) field in DocType 'Bank
 #. Statement Import'
@@ -31194,7 +31190,7 @@ msgstr "اسم المستفيد"
 
 #: erpnext/accounts/doctype/account/account_tree.js:126
 msgid "Name of new Account. Note: Please don't create accounts for Customers and Suppliers"
-msgstr "اسم الحساب الجديد. ملاحظة: الرجاء عدم إنشاء حسابات للزبائن والموردين"
+msgstr "اسم الحساب الجديد. ملاحظة: يرجى عدم إنشاء حسابات للزبائن والموردين"
 
 #. Description of the 'Distribution Name' (Data) field in DocType 'Monthly
 #. Distribution'
@@ -32368,7 +32364,7 @@ msgstr "ملاحظة: لن يتم إنشاء قيد الدفع نظرا لأن \
 
 #: erpnext/accounts/doctype/cost_center/cost_center.js:30
 msgid "Note: This Cost Center is a Group. Cannot make accounting entries against groups."
-msgstr "ملاحظة: مركز التكلفة هذا هو مجموعة. لا يمكن إجراء القيود المحاسبية مقابل المجموعات."
+msgstr "ملاحظة: مركز التكلفة هذا مجموعة. لا يمكن إنشاء قيود محاسبية على المجموعات."
 
 #: erpnext/stock/doctype/item/item.py:662
 #, python-brace-format
@@ -33322,7 +33318,7 @@ msgstr "توجيه العمليات"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:1192
 msgid "Operations cannot be left blank"
-msgstr "لا يمكن ترك (العمليات) فارغة"
+msgstr "لا يمكن ترك العمليات فارغة"
 
 #. Label of the operator (Link) field in DocType 'Downtime Entry'
 #: erpnext/manufacturing/doctype/downtime_entry/downtime_entry.json
@@ -33833,7 +33829,7 @@ msgstr "الشيكات والإيداعات المعلقة للتسوية"
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:405
 #, python-brace-format
 msgid "Outstanding for {0} cannot be less than zero ({1})"
-msgstr "غير المسددة ل {0} لا يمكن أن يكون أقل من الصفر ( {1} )"
+msgstr "لا يمكن أن يكون المبلغ المستحق لـ {0} أقل من الصفر ({1})"
 
 #. Option for the 'Payment Request Type' (Select) field in DocType 'Payment
 #. Request'
@@ -33965,7 +33961,7 @@ msgstr "الشروط المتداخلة التي تم العثور عليها ب
 #. DocType 'Manufacturing Settings'
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.json
 msgid "Overproduction Percentage For Sales Order"
-msgstr "نسبة الإنتاج الزائد لأمر المبيعات"
+msgstr "نسبة الإنتاج الزائد لأمر البيع"
 
 #. Label of the overproduction_percentage_for_work_order (Percent) field in
 #. DocType 'Manufacturing Settings'
@@ -34477,7 +34473,7 @@ msgstr "المبلغ المدفوع بعد الضريبة (عملة الشركة
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1927
 #, python-brace-format
 msgid "Paid Amount cannot be greater than total negative outstanding amount {0}"
-msgstr "المبلغ المدفوع لا يمكن أن يكون أكبر من إجمالي المبلغ القائم السالب {0}"
+msgstr "لا يمكن أن يكون المبلغ المدفوع أكبر من إجمالي المبلغ المستحق السالب {0}"
 
 #. Label of the paid_from_account_type (Data) field in DocType 'Payment Entry'
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
@@ -34674,7 +34670,7 @@ msgstr "المهمة الرئيسية {0} ليست مهمة قالب"
 #: erpnext/projects/doctype/task/task.py:191
 #, python-brace-format
 msgid "Parent Task {0} must be a Group Task"
-msgstr "يجب أن تكون المهمة الرئيسية {0} مهمة جماعية"
+msgstr "يجب أن تكون المهمة الأصل {0} مهمة مجموعة"
 
 #. Label of the parent_territory (Link) field in DocType 'Territory'
 #: erpnext/setup/doctype/territory/territory.json
@@ -35033,7 +35029,7 @@ msgstr "اسم الطرف/صاحب الحساب (كشف حساب مصرفي)"
 #. Label of the party_not_required (Check) field in DocType 'Journal Entry'
 #: erpnext/accounts/doctype/journal_entry/journal_entry.json
 msgid "Party Not Required"
-msgstr "لا يشترط وجود طرف ثالث"
+msgstr "الطرف غير مطلوب"
 
 #. Name of a DocType
 #: erpnext/selling/doctype/party_specific_item/party_specific_item.json
@@ -35111,7 +35107,7 @@ msgstr "يمكن تعيين نوع الطرف والطرف فقط لحسابات
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.py:627
 #, python-brace-format
 msgid "Party Type and Party is mandatory for {0} account"
-msgstr "نوع الطرف والحزب إلزامي لحساب {0}"
+msgstr "نوع الطرف والطرف إلزاميان لحساب {0}"
 
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.py:161
 #, python-brace-format
@@ -35393,7 +35389,7 @@ msgstr "قيد الدفع {0} مرتبط بالطلب {1}، تحقق مما إذ
 
 #: erpnext/selling/page/point_of_sale/pos_payment.js:378
 msgid "Payment Failed"
-msgstr "عملية الدفع فشلت"
+msgstr "فشل الدفع"
 
 #. Label of the party_section (Section Break) field in DocType 'Bank
 #. Transaction'
@@ -35613,7 +35609,7 @@ msgstr "نوع طلب الدفع"
 #: erpnext/accounts/doctype/payment_request/payment_request.py:631
 #, python-brace-format
 msgid "Payment Request for {0}"
-msgstr "طلب الدفع ل {0}"
+msgstr "طلب الدفع لـ {0}"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:573
 msgid "Payment Request is already created"
@@ -35774,7 +35770,7 @@ msgstr "خطأ في إلغاء ربط الدفع"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:889
 #, python-brace-format
 msgid "Payment against {0} {1} cannot be greater than Outstanding Amount {2}"
-msgstr "الدفعة مقابل {0} {1} لا يمكن أن تكون أكبر من المبلغ القائم {2}"
+msgstr "لا يمكن أن تكون الدفعة مقابل {0} {1} أكبر من المبلغ المستحق {2}"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:801
 msgid "Payment amount cannot be less than or equal to 0"
@@ -35782,7 +35778,7 @@ msgstr "لا يمكن أن يكون مبلغ الدفعة أقل من أو يس�
 
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:176
 msgid "Payment methods are mandatory. Please add at least one payment method."
-msgstr "طرق الدفع إلزامية. الرجاء إضافة طريقة دفع واحدة على الأقل."
+msgstr "طرق الدفع إلزامية. يرجى إضافة طريقة دفع واحدة على الأقل."
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.js:466
 #: erpnext/selling/page/point_of_sale/pos_payment.js:366
@@ -36086,7 +36082,7 @@ msgstr "تاريخ انتهاء الفترة"
 
 #: erpnext/accounts/doctype/period_closing_voucher/period_closing_voucher.py:68
 msgid "Period End Date cannot be greater than Fiscal Year End Date"
-msgstr "لا يمكن أن يكون تاريخ نهاية الفترة أكبر من تاريخ نهاية السنة المالية"
+msgstr "لا يمكن أن يكون تاريخ نهاية الفترة بعد تاريخ نهاية السنة المالية"
 
 #. Label of the period_name (Data) field in DocType 'Accounting Period'
 #: erpnext/accounts/doctype/accounting_period/accounting_period.json
@@ -36188,7 +36184,7 @@ msgstr "العنوان الدائم هو"
 #: erpnext/stock/report/stock_and_account_value_comparison/stock_and_account_value_comparison.py:18
 #, python-brace-format
 msgid "Perpetual inventory required for the company {0} to view this report."
-msgstr "المخزون الدائم المطلوب للشركة {0} لمشاهدة هذا التقرير."
+msgstr "الجرد الدائم مطلوب للشركة {0} لعرض هذا التقرير."
 
 #. Label of the personal_details (Tab Break) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json
@@ -36430,7 +36426,7 @@ msgstr "إعدادات Plaid"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:227
 msgid "Plaid transactions sync error"
-msgstr "خطأ في مزامنة المعاملات المنقوشة"
+msgstr "خطأ في مزامنة معاملات Plaid"
 
 #. Label of the plan (Link) field in DocType 'Subscription Plan Detail'
 #: erpnext/accounts/doctype/subscription_plan_detail/subscription_plan_detail.json
@@ -36584,22 +36580,22 @@ msgstr ""
 
 #: erpnext/selling/page/sales_funnel/sales_funnel.py:18
 msgid "Please Select a Company"
-msgstr "الرجاء تحديد شركة"
+msgstr "يرجى تحديد شركة"
 
 #: erpnext/selling/page/sales_funnel/sales_funnel.js:111
 msgid "Please Select a Company."
-msgstr "الرجاء تحديد شركة."
+msgstr "يرجى تحديد شركة."
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.js:162
 #: erpnext/stock/doctype/delivery_note/delivery_note.js:204
 msgid "Please Select a Customer"
-msgstr "الرجاء تحديد زبون"
+msgstr "يرجى تحديد زبون"
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.js:123
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.js:222
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.js:145
 msgid "Please Select a Supplier"
-msgstr "الرجاء تحديد مورد"
+msgstr "يرجى تحديد مورد"
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:161
 msgid "Please Set Priority"
@@ -36620,7 +36616,7 @@ msgstr "يرجى إضافة دور 'المورد' للمستخدم {0}."
 
 #: erpnext/selling/page/point_of_sale/pos_controller.js:101
 msgid "Please add Mode of payments and opening balance details."
-msgstr "الرجاء إضافة طريقة الدفع وتفاصيل الرصيد الافتتاحي."
+msgstr "يرجى إضافة طريقة الدفع وتفاصيل الرصيد الافتتاحي."
 
 #: erpnext/manufacturing/doctype/bom/bom.js:24
 msgid "Please add Operations first."
@@ -36637,7 +36633,7 @@ msgstr "يرجى إضافة حساب جذر لـ - {0}"
 
 #: erpnext/accounts/doctype/opening_invoice_creation_tool/opening_invoice_creation_tool.py:302
 msgid "Please add a Temporary Opening account in Chart of Accounts"
-msgstr "الرجاء إضافة حساب افتتاحي مؤقت في دليل الحسابات"
+msgstr "يرجى إضافة حساب افتتاحي مؤقت في دليل الحسابات"
 
 #: erpnext/public/js/utils/serial_no_batch_selector.js:650
 msgid "Please add atleast one Serial No / Batch No"
@@ -36655,7 +36651,7 @@ msgstr "يرجى إضافة الحساب إلى مستوى الشركة الجذ
 #: erpnext/accounts/doctype/account/account.py:233
 #, python-brace-format
 msgid "Please add the account to root level Company - {}"
-msgstr "الرجاء إضافة الحساب إلى شركة على مستوى الجذر - {}"
+msgstr "يرجى إضافة الحساب إلى شركة على مستوى الجذر - {}"
 
 #: erpnext/controllers/website_list_for_contact.py:298
 #, python-brace-format
@@ -36690,7 +36686,7 @@ msgstr "يرجى كتابة هذا الأصل بأحرف كبيرة قبل ال�
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:963
 msgid "Please check Multi Currency option to allow accounts with other currency"
-msgstr "يرجى اختيار الخيار عملات متعددة للسماح بحسابات مع عملة أخرى"
+msgstr "يرجى تفعيل خيار (عملات متعددة) للسماح بحسابات بعملة أخرى"
 
 #: erpnext/accounts/deferred_revenue.py:541
 #, python-brace-format
@@ -36713,7 +36709,7 @@ msgstr ""
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_connector.py:64
 msgid "Please check your Plaid client ID and secret values"
-msgstr "يرجى التحقق من معرّف عميل Plaid والقيم السرية"
+msgstr "يرجى التحقق من معرّف عميل Plaid وقيمه السرية"
 
 #: erpnext/crm/doctype/appointment/appointment.py:98
 #: erpnext/www/book_appointment/index.js:235
@@ -36722,21 +36718,21 @@ msgstr "يرجى التحقق من بريدك الإلكتروني لتأكيد 
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:374
 msgid "Please click on 'Generate Schedule'"
-msgstr "الرجاء انقر على \"إنشاء الجدول الزمني\""
+msgstr "يرجى النقر على \"إنشاء الجدول الزمني\""
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:386
 #, python-brace-format
 msgid "Please click on 'Generate Schedule' to fetch Serial No added for Item {0}"
-msgstr "الرجاء النقر على \"إنشاء جدول\" لجلب الرقم التسلسلي المضاف للصنف {0}"
+msgstr "يرجى النقر على \"إنشاء جدول\" لجلب الرقم التسلسلي المضاف للصنف {0}"
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:104
 msgid "Please click on 'Generate Schedule' to get schedule"
-msgstr "الرجاء الضغط على ' إنشاء الجدول ' للحصول على جدول"
+msgstr "يرجى الضغط على ' إنشاء الجدول ' للحصول على جدول"
 
 #: erpnext/selling/doctype/customer/customer.py:622
 #, python-brace-format
 msgid "Please contact any of the following users to extend the credit limits for {0}: {1}"
-msgstr "يرجى الاتصال بأي من المستخدمين التاليين لتمديد حدود الائتمان لـ {0}: {1}"
+msgstr "يرجى التواصل مع أحد المستخدمين التاليين لرفع حد الائتمان لـ {0}: {1}"
 
 #: erpnext/stock/doctype/stock_ledger_entry/stock_ledger_entry.py:341
 #, python-brace-format
@@ -36750,12 +36746,12 @@ msgstr "يرجى الاتصال بالمسؤول الخاص بك لتمديد ح
 
 #: erpnext/accounts/doctype/account/account.py:384
 msgid "Please convert the parent account in corresponding child company to a group account."
-msgstr "الرجاء تحويل الحساب الرئيسي في الشركة الفرعية المقابلة إلى حساب مجموعة."
+msgstr "يرجى تحويل الحساب الرئيسي في الشركة الفرعية المقابلة إلى حساب مجموعة."
 
 #: erpnext/selling/doctype/quotation/quotation.py:616
 #, python-brace-format
 msgid "Please create Customer from Lead {0}."
-msgstr "الرجاء إنشاء زبون من الزبون المحتمل {0}."
+msgstr "يرجى إنشاء زبون من الزبون المحتمل {0}."
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.py:132
 msgid "Please create Landed Cost Vouchers against Invoices that have 'Update Stock' enabled."
@@ -36772,7 +36768,7 @@ msgstr "يرجى إنشاء عملية شراء من مستند البيع ال�
 #: erpnext/assets/doctype/asset/asset.py:460
 #, python-brace-format
 msgid "Please create purchase receipt or purchase invoice for the item {0}"
-msgstr "الرجاء إنشاء إيصال شراء أو فاتورة شراء للصنف {0}"
+msgstr "يرجى إنشاء إيصال شراء أو فاتورة شراء للصنف {0}"
 
 #: erpnext/stock/doctype/item/item.py:690
 #, python-brace-format
@@ -36794,11 +36790,11 @@ msgstr "يرجى عدم إنشاء أكثر من 500 صنف في وقت واحد
 
 #: erpnext/accounts/doctype/budget/budget.py:180
 msgid "Please enable Applicable on Booking Actual Expenses"
-msgstr "يرجى تمكين Applicable على Booking Actual Expenses"
+msgstr "يرجى تفعيل (ينطبق على تسجيل المصروفات الفعلية)"
 
 #: erpnext/accounts/doctype/budget/budget.py:176
 msgid "Please enable Applicable on Purchase Order and Applicable on Booking Actual Expenses"
-msgstr "يرجى تمكين Applicable على أمر الشراء والتطبيق على المصروفات الفعلية للحجز"
+msgstr "يرجى تفعيل (ينطبق على أمر الشراء) و(ينطبق على تسجيل المصروفات الفعلية)"
 
 #: erpnext/stock/doctype/pick_list/pick_list.py:282
 msgid "Please enable Use Old Serial / Batch Fields to make_bundle"
@@ -36851,12 +36847,12 @@ msgstr "يرجى التأكد من أن الحساب {} {} حساب ذمم مد�
 msgid ""
 "Please enter <b>Difference Account</b> or set default <b>Stock Adjustment Account</b>"
 " for company {0}"
-msgstr "الرجاء إدخال <b>حساب الفرق</b> أو تعيين <b>حساب تسوية المخزون</b> الافتراضي للشركة {0}"
+msgstr "يرجى إدخال <b>حساب الفرق</b> أو تعيين <b>حساب تسوية المخزون</b> الافتراضي للشركة {0}"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:554
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1288
 msgid "Please enter Account for Change Amount"
-msgstr "الرجاء إدخال الحساب لمبلغ التغيير"
+msgstr "يرجى إدخال الحساب لمبلغ التغيير"
 
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.py:75
 msgid "Please enter Approving Role or Approving User"
@@ -36872,7 +36868,7 @@ msgstr "يرجى إدخال مركز التكلفة"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:419
 msgid "Please enter Delivery Date"
-msgstr "الرجاء إدخال تاريخ التسليم"
+msgstr "يرجى إدخال تاريخ التسليم"
 
 #: erpnext/setup/doctype/sales_person/sales_person_tree.js:9
 msgid "Please enter Employee Id of this sales person"
@@ -36880,20 +36876,20 @@ msgstr "يرجى إدخال معرّف الموظف الخاص بمندوب ال
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:979
 msgid "Please enter Expense Account"
-msgstr "الرجاء إدخال حساب النفقات"
+msgstr "يرجى إدخال حساب النفقات"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.js:83
 #: erpnext/stock/doctype/stock_entry/stock_entry.js:87
 msgid "Please enter Item Code to get Batch Number"
-msgstr "الرجاء إدخال رمز الصنف للحصول على رقم الدفعة"
+msgstr "يرجى إدخال رمز الصنف للحصول على رقم الدفعة"
 
 #: erpnext/public/js/controllers/transaction.js:2959
 msgid "Please enter Item Code to get batch no"
-msgstr "الرجاء إدخال كود الصنف للحصول على رقم الدفعة"
+msgstr "يرجى إدخال كود الصنف للحصول على رقم الدفعة"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.js:85
 msgid "Please enter Item first"
-msgstr "الرجاء إدخال الصنف أولا"
+msgstr "يرجى إدخال الصنف أولا"
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:224
 msgid "Please enter Maintenance Details first"
@@ -36902,27 +36898,27 @@ msgstr "يرجى إدخال تفاصيل الصيانة أولاً"
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:194
 #, python-brace-format
 msgid "Please enter Planned Qty for Item {0} at row {1}"
-msgstr "الرجاء إدخال الكمية المخططة للصنف {0} في الصف {1}"
+msgstr "يرجى إدخال الكمية المخططة للصنف {0} في الصف {1}"
 
 #: erpnext/setup/doctype/employee/employee.js:83
 msgid "Please enter Preferred Contact Email"
-msgstr "الرجاء إدخال البريد إلكتروني المفضل للاتصال"
+msgstr "يرجى إدخال البريد إلكتروني المفضل للاتصال"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.js:73
 msgid "Please enter Production Item first"
-msgstr "الرجاء إدخال صنف الإنتاج أولا"
+msgstr "يرجى إدخال صنف الإنتاج أولا"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.js:50
 msgid "Please enter Purchase Receipt first"
-msgstr "الرجاء إدخال إشعار استلام المشتريات أولا"
+msgstr "يرجى إدخال إشعار استلام المشتريات أولا"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.py:113
 msgid "Please enter Receipt Document"
-msgstr "الرجاء إدخال مستند الاستلام"
+msgstr "يرجى إدخال مستند الاستلام"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:1027
 msgid "Please enter Reference date"
-msgstr "الرجاء إدخال تاريخ المرجع"
+msgstr "يرجى إدخال تاريخ المرجع"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:395
 #, python-brace-format
@@ -36943,20 +36939,20 @@ msgstr "يرجى إدخال معلومات طرد الشحنة"
 
 #: erpnext/stock/doctype/quick_stock_balance/quick_stock_balance.js:30
 msgid "Please enter Warehouse and Date"
-msgstr "الرجاء إدخال المستودع والتاريخ"
+msgstr "يرجى إدخال المستودع والتاريخ"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:662
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1284
 msgid "Please enter Write Off Account"
-msgstr "الرجاء إدخال حساب الشطب"
+msgstr "يرجى إدخال حساب الشطب"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:717
 msgid "Please enter a valid number of deliveries"
-msgstr "يرجى إدخال عدد صحيح من عمليات التسليم"
+msgstr "يرجى إدخال عدد صالح من عمليات التسليم"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:658
 msgid "Please enter a valid quantity"
-msgstr "الرجاء إدخال كمية صحيحة"
+msgstr "يرجى إدخال كمية صحيحة"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:652
 msgid "Please enter at least one delivery date and quantity"
@@ -36964,15 +36960,15 @@ msgstr "يرجى إدخال تاريخ تسليم واحد على الأقل و�
 
 #: erpnext/accounts/doctype/cost_center/cost_center.js:114
 msgid "Please enter company name first"
-msgstr "الرجاء إدخال اسم الشركة أولاً"
+msgstr "يرجى إدخال اسم الشركة أولاً"
 
 #: erpnext/controllers/accounts_controller.py:2955
 msgid "Please enter default currency in Company Master"
-msgstr "الرجاء إدخال العملة الافتراضية في شركة الرئيسية"
+msgstr "يرجى إدخال العملة الافتراضية في شركة الرئيسية"
 
 #: erpnext/selling/doctype/sms_center/sms_center.py:129
 msgid "Please enter message before sending"
-msgstr "الرجاء إدخال الرسالة قبل الإرسال"
+msgstr "يرجى إدخال الرسالة قبل الإرسال"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.js:431
 msgid "Please enter mobile number first."
@@ -36980,7 +36976,7 @@ msgstr "يرجى إدخال رقم الجوال أولاً."
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:45
 msgid "Please enter parent cost center"
-msgstr "الرجاء إدخال مركز تكلفة الأب"
+msgstr "يرجى إدخال مركز تكلفة الأب"
 
 #: erpnext/public/js/utils/barcode_scanner.js:186
 #, python-brace-format
@@ -36997,7 +36993,7 @@ msgstr "يرجى إدخال الأرقام التسلسلية"
 
 #: erpnext/setup/doctype/company/company.js:214
 msgid "Please enter the company name to confirm"
-msgstr "الرجاء إدخال اسم الشركة للتأكيد"
+msgstr "يرجى إدخال اسم الشركة للتأكيد"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:713
 msgid "Please enter the first delivery date"
@@ -37005,7 +37001,7 @@ msgstr "يرجى إدخال تاريخ التسليم الأول"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:804
 msgid "Please enter the phone number first"
-msgstr "الرجاء إدخال رقم الهاتف أولاً"
+msgstr "يرجى إدخال رقم الهاتف أولاً"
 
 #: erpnext/controllers/buying_controller.py:1170
 #, python-brace-format
@@ -37014,17 +37010,17 @@ msgstr "يرجى إدخال {schedule_date}."
 
 #: erpnext/public/js/setup_wizard.js:97
 msgid "Please enter valid Financial Year Start and End Dates"
-msgstr "الرجاء إدخال تاريخ بداية السنة المالية وتاريخ النهاية"
+msgstr "يرجى إدخال تاريخ بداية السنة المالية وتاريخ النهاية"
 
 #: erpnext/setup/doctype/employee/employee.py:221
 #, python-brace-format
 msgid "Please enter {0}"
-msgstr "الرجاء إدخال {0}"
+msgstr "يرجى إدخال {0}"
 
 #: erpnext/public/js/utils/party.js:322
 #, python-brace-format
 msgid "Please enter {0} first"
-msgstr "الرجاء إدخال {0} أولاً"
+msgstr "يرجى إدخال {0} أولاً"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:450
 msgid "Please fill the Material Requests table"
@@ -37032,7 +37028,7 @@ msgstr "يرجى ملء جدول طلبات المواد"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:343
 msgid "Please fill the Sales Orders table"
-msgstr "يرجى ملء جدول أوامر المبيعات"
+msgstr "يرجى ملء جدول أوامر البيع"
 
 #: erpnext/stock/doctype/shipment/shipment.js:277
 msgid "Please first set Full Name, Email and Phone for the user"
@@ -37063,7 +37059,7 @@ msgstr "يرجى استيراد الحسابات مقابل الشركة الأ�
 
 #: erpnext/setup/doctype/employee/employee.py:180
 msgid "Please make sure the employees above report to another Active employee."
-msgstr "يرجى التأكد من أن الموظفين أعلاه يقدمون تقارير إلى موظف نشط آخر."
+msgstr "يرجى التأكد من أن الموظفين أعلاه يتبعون موظفًا نشطًا آخر."
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:374
 msgid ""
@@ -37098,7 +37094,7 @@ msgstr "يرجى ذكر قائمة المواد الحالية والجديدة 
 
 #: erpnext/selling/doctype/installation_note/installation_note.py:120
 msgid "Please pull items from Delivery Note"
-msgstr "الرجاء سحب الأصناف من إشعار التسليم"
+msgstr "يرجى سحب الأصناف من إشعار التسليم"
 
 #: erpnext/stock/doctype/shipment/shipment.js:444
 msgid "Please rectify and try again."
@@ -37116,11 +37112,11 @@ msgstr "يرجى الحفظ قبل المتابعة."
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.js:49
 msgid "Please save first"
-msgstr "يرجى حفظ أولا"
+msgstr "يرجى الحفظ أولًا"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.js:79
 msgid "Please select <b>Template Type</b> to download template"
-msgstr "يرجى تحديد <b>نوع</b> القالب لتنزيل القالب"
+msgstr "يرجى تحديد <b>نوع القالب</b> لتنزيل القالب"
 
 #: erpnext/controllers/taxes_and_totals.py:803
 #: erpnext/public/js/controllers/taxes_and_totals.js:782
@@ -37130,12 +37126,12 @@ msgstr "يرجى تحديد (تطبيق الخصم على)"
 #: erpnext/selling/doctype/sales_order/sales_order.py:1782
 #, python-brace-format
 msgid "Please select BOM against item {0}"
-msgstr "الرجاء اختيار قائمة المواد مقابل الصنف {0}"
+msgstr "يرجى اختيار قائمة المواد مقابل الصنف {0}"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:189
 #, python-brace-format
 msgid "Please select BOM for Item in Row {0}"
-msgstr "الرجاء تحديد قائمة المواد للصنف في الصف {0}"
+msgstr "يرجى تحديد قائمة المواد للصنف في الصف {0}"
 
 #: erpnext/controllers/buying_controller.py:636
 #, python-brace-format
@@ -37148,7 +37144,7 @@ msgstr "يرجى تحديد حساب المصرف"
 
 #: erpnext/accounts/doctype/purchase_taxes_and_charges_template/purchase_taxes_and_charges_template.js:13
 msgid "Please select Category first"
-msgstr "الرجاء تحديد التصنيف أولا"
+msgstr "يرجى تحديد التصنيف أولا"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:1504
 #: erpnext/public/js/controllers/accounts.js:94
@@ -37158,7 +37154,7 @@ msgstr "يرجى تحديد نوع الرسوم أولا"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:494
 msgid "Please select Company"
-msgstr "الرجاء اختيار شركة"
+msgstr "يرجى اختيار شركة"
 
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.js:139
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.py:75
@@ -37168,11 +37164,11 @@ msgstr "يرجى تحديد الشركة وتاريخ الترحيل لجلب ا
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:736
 #: erpnext/manufacturing/doctype/plant_floor/plant_floor.js:28
 msgid "Please select Company first"
-msgstr "الرجاء تحديد الشركة أولا"
+msgstr "يرجى تحديد الشركة أولا"
 
 #: erpnext/assets/doctype/asset_maintenance_log/asset_maintenance_log.py:52
 msgid "Please select Completion Date for Completed Asset Maintenance Log"
-msgstr "يرجى تحديد تاريخ الانتهاء لاستكمال سجل صيانة الأصول"
+msgstr "يرجى تحديد تاريخ الإنجاز لسجل صيانة الأصل المكتمل"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:200
 #: erpnext/maintenance/doctype/maintenance_visit/maintenance_visit.js:84
@@ -37182,7 +37178,7 @@ msgstr "يرجى اختيار الزبون أولا"
 
 #: erpnext/setup/doctype/company/company.py:533
 msgid "Please select Existing Company for creating Chart of Accounts"
-msgstr "الرجاء اختيار الشركة الحالية لإنشاء دليل الحسابات"
+msgstr "يرجى اختيار الشركة الحالية لإنشاء دليل الحسابات"
 
 #: erpnext/subcontracting/doctype/subcontracting_inward_order/subcontracting_inward_order.py:210
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.py:299
@@ -37196,7 +37192,7 @@ msgstr "يرجى اختيار رمز الصنف أولاً"
 
 #: erpnext/assets/doctype/asset_maintenance_log/asset_maintenance_log.py:55
 msgid "Please select Maintenance Status as Completed or remove Completion Date"
-msgstr "يرجى تحديد حالة الصيانة على أنها اكتملت أو أزل تاريخ الاكتمال"
+msgstr "يرجى جعل حالة الصيانة (مكتمل) أو إزالة تاريخ الإنجاز"
 
 #: erpnext/accounts/report/payment_period_based_on_invoice_date/payment_period_based_on_invoice_date.js:52
 #: erpnext/accounts/report/tax_withholding_details/tax_withholding_details.js:31
@@ -37216,16 +37212,16 @@ msgstr "يرجى تحديد تاريخ الترحيل قبل تحديد الطر
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:737
 msgid "Please select Posting Date first"
-msgstr "الرجاء تحديد تاريخ الترحيل أولا"
+msgstr "يرجى تحديد تاريخ الترحيل أولا"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:1237
 msgid "Please select Price List"
-msgstr "الرجاء اختيار قائمة الأسعار"
+msgstr "يرجى اختيار قائمة الأسعار"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:1784
 #, python-brace-format
 msgid "Please select Qty against item {0}"
-msgstr "الرجاء اختيار الكمية مقابل الصنف {0}"
+msgstr "يرجى اختيار الكمية مقابل الصنف {0}"
 
 #: erpnext/stock/doctype/item/item.py:356
 msgid "Please select Sample Retention Warehouse in Stock Settings first"
@@ -37238,11 +37234,11 @@ msgstr "يرجى تحديد أرقام تسلسلية/دفعات للحجز أو
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:230
 #, python-brace-format
 msgid "Please select Start Date and End Date for Item {0}"
-msgstr "الرجاء تحديد تاريخ البدء وتاريخ الانتهاء للصنف {0}"
+msgstr "يرجى تحديد تاريخ البدء وتاريخ الانتهاء للصنف {0}"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:276
 msgid "Please select Stock Asset Account"
-msgstr "الرجاء تحديد حساب أصول المخزون"
+msgstr "يرجى تحديد حساب أصول المخزون"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1605
 #, python-brace-format
@@ -37264,7 +37260,7 @@ msgstr "يرجى تحديد قائمة مواد"
 
 #: erpnext/accounts/party.py:427 erpnext/stock/doctype/pick_list/pick_list.py:1618
 msgid "Please select a Company"
-msgstr "الرجاء اختيار الشركة"
+msgstr "يرجى اختيار الشركة"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:268
 #: erpnext/manufacturing/doctype/bom/bom.js:680
@@ -37272,7 +37268,7 @@ msgstr "الرجاء اختيار الشركة"
 #: erpnext/public/js/controllers/accounts.js:277
 #: erpnext/public/js/controllers/transaction.js:3258
 msgid "Please select a Company first."
-msgstr "الرجاء تحديد شركة أولاً."
+msgstr "يرجى تحديد شركة أولاً."
 
 #: erpnext/selling/report/customer_wise_item_price/customer_wise_item_price.py:18
 msgid "Please select a Customer"
@@ -37288,7 +37284,7 @@ msgstr "يرجى تحديد أمر شراء تعاقد من الباطن."
 
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation.js:91
 msgid "Please select a Supplier"
-msgstr "الرجاء اختيار مورد"
+msgstr "يرجى اختيار مورد"
 
 #: erpnext/public/js/utils/serial_no_batch_selector.js:654
 msgid "Please select a Warehouse"
@@ -37316,11 +37312,11 @@ msgstr "يرجى تحديد تاريخ ووقت"
 
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:180
 msgid "Please select a default mode of payment"
-msgstr "الرجاء تحديد طريقة الدفع الافتراضية"
+msgstr "يرجى تحديد طريقة الدفع الافتراضية"
 
 #: erpnext/selling/page/point_of_sale/pos_item_cart.js:816
 msgid "Please select a field to edit from numpad"
-msgstr "الرجاء تحديد حقل لتعديله من المفكرة"
+msgstr "يرجى تحديد حقل لتعديله من المفكرة"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:709
 msgid "Please select a frequency for delivery schedule"
@@ -37346,7 +37342,7 @@ msgstr "يرجى تحديد أمر شراء صالح تم تكوينه للتع�
 #: erpnext/selling/doctype/quotation/quotation.js:246
 #, python-brace-format
 msgid "Please select a value for {0} quotation_to {1}"
-msgstr "يرجى اختيار قيمة ل {0} عرض مسعر إلى {1}"
+msgstr "يرجى اختيار قيمة لـ {0} في quotation_to {1}"
 
 #: erpnext/assets/doctype/asset_repair/asset_repair.js:194
 msgid "Please select an item code before setting the warehouse."
@@ -37362,7 +37358,7 @@ msgstr "يرجى تحديد صف واحد على الأقل لإصلاحه"
 
 #: erpnext/stock/report/stock_qty_vs_batch_qty/stock_qty_vs_batch_qty.js:50
 msgid "Please select at least one row with difference value"
-msgstr "يرجى تحديد صف واحد على الأقل بقيمة مختلفة"
+msgstr "يرجى تحديد صف واحد على الأقل فيه قيمة فرق"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:1296
 msgid "Please select atleast one item to continue"
@@ -37389,7 +37385,7 @@ msgstr "يرجى تحديد عامل تصفية الصنف أو المستودع
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:228
 msgid "Please select item code"
-msgstr "الرجاء تحديد رمز الصنف"
+msgstr "يرجى تحديد رمز الصنف"
 
 #: erpnext/public/js/stock_reservation.js:212
 #: erpnext/selling/doctype/sales_order/sales_order.js:419
@@ -37433,7 +37429,7 @@ msgstr "يرجى اختيار الزبون."
 #: erpnext/selling/report/sales_person_commission_summary/sales_person_commission_summary.py:43
 #: erpnext/selling/report/sales_person_wise_transaction_summary/sales_person_wise_transaction_summary.py:54
 msgid "Please select the document type first"
-msgstr "يرجى تحديد نوع الوثيقة أولاً"
+msgstr "يرجى تحديد نوع المستند أولًا"
 
 #: erpnext/stock/report/batch_item_expiry_status/batch_item_expiry_status.py:21
 msgid "Please select the required filters"
@@ -37445,13 +37441,13 @@ msgstr "يرجى تحديد نوع مستند صالح."
 
 #: erpnext/setup/doctype/holiday_list/holiday_list.py:52
 msgid "Please select weekly off day"
-msgstr "الرجاء اختيار يوم العطلة الاسبوعي"
+msgstr "يرجى اختيار يوم العطلة الاسبوعي"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:1222
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.py:616
 #, python-brace-format
 msgid "Please select {0} first"
-msgstr "الرجاء تحديد {0} أولا"
+msgstr "يرجى تحديد {0} أولا"
 
 #: erpnext/public/js/controllers/transaction.js:103
 msgid "Please set 'Apply Additional Discount On'"
@@ -37465,7 +37461,7 @@ msgstr "يرجى تعيين \"مركز تكلفة إهلاك الأصول\" في
 #: erpnext/assets/doctype/asset/depreciation.py:781
 #, python-brace-format
 msgid "Please set 'Gain/Loss Account on Asset Disposal' in Company {0}"
-msgstr "يرجى تحديد \"احساب لربح / الخسارة عند التخلص من الأصول\" للشركة {0}"
+msgstr "يرجى تعيين (حساب الأرباح/الخسائر عند استبعاد الأصول) في الشركة {0}"
 
 #: erpnext/accounts/general_ledger.py:558
 #, python-brace-format
@@ -37569,7 +37565,7 @@ msgstr ""
 
 #: erpnext/accounts/doctype/account/account_tree.js:19
 msgid "Please set a Company"
-msgstr "الرجاء تعيين شركة"
+msgstr "يرجى تعيين شركة"
 
 #: erpnext/assets/doctype/asset/asset.py:374
 #, python-brace-format
@@ -37625,14 +37621,14 @@ msgstr "يرجى تعيين حساب النقد أو المصرف الافترا
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:3024
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payment {}"
-msgstr "الرجاء تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
+msgstr "يرجى تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
 
 #: erpnext/accounts/doctype/pos_opening_entry/pos_opening_entry.py:96
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:200
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:3026
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payments {}"
-msgstr "الرجاء تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
+msgstr "يرجى تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
 
 #: erpnext/accounts/utils.py:2452
 #, python-brace-format
@@ -37684,7 +37680,7 @@ msgstr "يرجى تعيين العدد الافتتاحي للإهلاكات ا�
 
 #: erpnext/public/js/controllers/transaction.js:2647
 msgid "Please set recurring after saving"
-msgstr "يرجى تحديد (تكرار) بعد الحفظ"
+msgstr "يرجى تعيين التكرار بعد الحفظ"
 
 #: erpnext/regional/italy/utils.py:277
 msgid "Please set the Customer Address"
@@ -37722,7 +37718,7 @@ msgstr "يرجى إعداد جدول الحملة في الحملة {0}"
 #: erpnext/public/js/queries.js:67 erpnext/stock/report/reserved_stock/reserved_stock.py:26
 #, python-brace-format
 msgid "Please set {0}"
-msgstr "الرجاء تعيين {0}"
+msgstr "يرجى تعيين {0}"
 
 #: erpnext/public/js/queries.js:34 erpnext/public/js/queries.js:49
 #: erpnext/public/js/queries.js:82 erpnext/public/js/queries.js:103
@@ -37773,19 +37769,19 @@ msgstr ""
 
 #: erpnext/stock/get_item_details.py:329
 msgid "Please specify Company"
-msgstr "يرجى تحديد شركة"
+msgstr "يرجى تحديد الشركة"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.js:120
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.js:419
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.js:526
 msgid "Please specify Company to proceed"
-msgstr "الرجاء تحديد الشركة للمضى قدما"
+msgstr "يرجى تحديد الشركة للمضى قدما"
 
 #: erpnext/controllers/accounts_controller.py:3186
 #: erpnext/public/js/controllers/accounts.js:117
 #, python-brace-format
 msgid "Please specify a valid Row ID for row {0} in table {1}"
-msgstr "يرجى تحديد هوية الصف صالحة لصف {0} في الجدول {1}"
+msgstr "يرجى تحديد معرّف صف صالح للصف {0} في الجدول {1}"
 
 #: erpnext/public/js/queries.js:144
 #, python-brace-format
@@ -37794,7 +37790,7 @@ msgstr "يرجى تحديد {0} أولاً."
 
 #: erpnext/controllers/item_variant.py:46
 msgid "Please specify at least one attribute in the Attributes table"
-msgstr "يرجى تحديد خاصية واحدة على الأقل في جدول (الخاصيات)"
+msgstr "يرجى تحديد سمة واحدة على الأقل في جدول السمات"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:617
 msgid "Please specify either Quantity or Valuation Rate or both"
@@ -38456,7 +38452,7 @@ msgstr "يجب أن تكون قائمة الأسعار منطبقه للشراء
 #: erpnext/stock/doctype/price_list/price_list.py:84
 #, python-brace-format
 msgid "Price List {0} is disabled or does not exist"
-msgstr "قائمة الأسعار {0} تعطيل أو لا وجود لها"
+msgstr "قائمة الأسعار {0} معطّلة أو غير موجودة"
 
 #. Label of the price_not_uom_dependent (Check) field in DocType 'Price List'
 #: erpnext/stock/doctype/price_list/price_list.json
@@ -38485,7 +38481,7 @@ msgstr "السعر أو خصم المنتج"
 
 #: erpnext/accounts/doctype/promotional_scheme/promotional_scheme.py:149
 msgid "Price or product discount slabs are required"
-msgstr "ألواح سعر الخصم أو المنتج مطلوبة"
+msgstr "شرائح خصم السعر أو المنتج مطلوبة"
 
 #: erpnext/buying/report/supplier_quotation_comparison/supplier_quotation_comparison.py:235
 msgid "Price per Unit (Stock UOM)"
@@ -39392,7 +39388,7 @@ msgstr "تتبع المخزون حسب المشروع "
 
 #: erpnext/controllers/trends.py:421
 msgid "Project-wise data is not available for Quotation"
-msgstr "البيانات الخاصة بالمشروع غير متوفرة للعرض المسعر"
+msgstr "البيانات حسب المشروع غير متوفرة لعرض السعر"
 
 #. Label of the projected_on_hand (Float) field in DocType 'Material Request
 #. Item'
@@ -39795,7 +39791,7 @@ msgstr "اتجاهات فواتير الشراء"
 #: erpnext/assets/doctype/asset/asset.py:336
 #, python-brace-format
 msgid "Purchase Invoice cannot be made against an existing asset {0}"
-msgstr "لا يمكن إجراء فاتورة الشراء مقابل أصل موجود {0}"
+msgstr "لا يمكن إنشاء فاتورة شراء مقابل أصل موجود {0}"
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:446
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:460
@@ -39927,7 +39923,7 @@ msgstr "أمر الشراء مطلوب"
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:628
 #, python-brace-format
 msgid "Purchase Order Required for item {}"
-msgstr "طلب الشراء مطلوب للصنف {}"
+msgstr "أمر الشراء مطلوب للصنف {}"
 
 #. Name of a report
 #. Label of a chart in the Buying Workspace
@@ -39939,7 +39935,7 @@ msgstr "اتجاهات أوامر الشراء"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:1589
 msgid "Purchase Order already created for all Sales Order items"
-msgstr "تم إنشاء أمر الشراء بالفعل لجميع أصناف أوامر المبيعات"
+msgstr "تم إنشاء أمر الشراء بالفعل لجميع أصناف أوامر البيع"
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:335
 #, python-brace-format
@@ -39974,7 +39970,7 @@ msgstr "أوامر الشراء الأصناف المتأخرة"
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:282
 #, python-brace-format
 msgid "Purchase Orders are not allowed for {0} due to a scorecard standing of {1}."
-msgstr "لا يسمح بأوامر الشراء {0} بسبب وضع بطاقة النقاط {1}."
+msgstr "أوامر الشراء غير مسموح بها لـ {0} بسبب تصنيفه في بطاقة الأداء {1}."
 
 #. Label of the purchase_orders_to_bill (Check) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
@@ -40219,7 +40215,7 @@ msgstr "الغرض"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:514
 #, python-brace-format
 msgid "Purpose must be one of {0}"
-msgstr "الهدف يجب أن يكون واحد ل {0}"
+msgstr "يجب أن يكون الغرض أحد {0}"
 
 #. Label of the purposes (Table) field in DocType 'Maintenance Visit'
 #: erpnext/maintenance/doctype/maintenance_visit/maintenance_visit.json
@@ -40228,7 +40224,7 @@ msgstr "أغراض"
 
 #: erpnext/maintenance/doctype/maintenance_visit/maintenance_visit.py:56
 msgid "Purposes Required"
-msgstr "الأغراض المطلوبة"
+msgstr "الأغراض مطلوبة"
 
 #. Label of the putaway_rule (Link) field in DocType 'Purchase Receipt Item'
 #. Name of a DocType
@@ -40465,7 +40461,7 @@ msgstr "الكمية التي لا ينطبق عليها التكرار."
 #: erpnext/manufacturing/doctype/work_order/work_order.js:980
 #, python-brace-format
 msgid "Qty for {0}"
-msgstr "الكمية ل {0}"
+msgstr "الكمية لـ {0}"
 
 #. Label of the stock_qty (Float) field in DocType 'Purchase Order Item'
 #. Label of the stock_qty (Float) field in DocType 'Delivery Note Item'
@@ -40688,7 +40684,7 @@ msgstr "قراءة فحص الجودة"
 #. Label of the inspection_required (Check) field in DocType 'BOM'
 #: erpnext/manufacturing/doctype/bom/bom.json
 msgid "Quality Inspection Required"
-msgstr "فحص الجودة المطلوبة"
+msgstr "فحص الجودة مطلوب"
 
 #. Label of the quality_inspection_settings_section (Section Break) field in
 #. DocType 'Stock Settings'
@@ -41035,11 +41031,11 @@ msgstr "كمية لتصنيع"
 #: erpnext/manufacturing/doctype/work_order/work_order.py:2575
 #, python-brace-format
 msgid "Quantity to Manufacture can not be zero for the operation {0}"
-msgstr "لا يمكن أن تكون الكمية للتصنيع صفراً للتشغيل {0}"
+msgstr "لا يمكن أن تكون كمية التصنيع صفرًا للعملية {0}"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.py:1400
 msgid "Quantity to Manufacture must be greater than 0."
-msgstr "\"الكمية لتصنيع\" يجب أن تكون أكبر من 0."
+msgstr "يجب أن تكون كمية التصنيع أكبر من 0."
 
 #: erpnext/manufacturing/report/bom_stock_report/bom_stock_report.js:24
 msgid "Quantity to Produce"
@@ -41222,7 +41218,7 @@ msgstr "إعدادات طلب عروض الأسعار وأمر الشراء"
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.py:119
 #, python-brace-format
 msgid "RFQs are not allowed for {0} due to a scorecard standing of {1}"
-msgstr "لا يسمح ب رفق ل {0} بسبب وضع بطاقة الأداء ل {1}"
+msgstr "طلبات عروض الأسعار غير مسموح بها لـ {0} بسبب تصنيفه في بطاقة الأداء {1}"
 
 #. Label of the auto_indent (Check) field in DocType 'Stock Settings'
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
@@ -41661,7 +41657,7 @@ msgstr "المواد الخام مفقودة"
 #. 'Subcontracting Inward Order'
 #: erpnext/subcontracting/doctype/subcontracting_inward_order/subcontracting_inward_order.json
 msgid "Raw Materials Required"
-msgstr "المواد الخام المطلوبة"
+msgstr "المواد الخام مطلوبة"
 
 #. Label of the raw_materials_supplied (Section Break) field in DocType
 #. 'Purchase Invoice'
@@ -42017,7 +42013,7 @@ msgstr "قائمة الاستقبال"
 
 #: erpnext/selling/doctype/sms_center/sms_center.py:121
 msgid "Receiver List is empty. Please create Receiver List"
-msgstr "قائمة المرسل اليهم فارغة. يرجى إنشاء قائمة المرسل اليهم"
+msgstr "قائمة المستلمين فارغة. يرجى إنشاء قائمة المستلمين"
 
 #. Option for the 'Bank Guarantee Type' (Select) field in DocType 'Bank
 #. Guarantee'
@@ -42271,11 +42267,11 @@ msgstr "رقم المرجع"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:639
 #, python-brace-format
 msgid "Reference No & Reference Date is required for {0}"
-msgstr "رقم المرجع وتاريخه مطلوبان ل {0}"
+msgstr "رقم المرجع وتاريخه مطلوبان لـ {0}"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1209
 msgid "Reference No and Reference Date is mandatory for Bank transaction"
-msgstr "رقم المرجع و تاريخ المرجع إلزامي للمعاملة المصرفية"
+msgstr "رقم المرجع وتاريخ المرجع إلزاميان للمعاملة المصرفية"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:644
 msgid "Reference No is mandatory if you entered Reference Date"
@@ -42637,7 +42633,7 @@ msgstr "إعادة تسمية الدخول"
 
 #: erpnext/accounts/doctype/account/account.py:556
 msgid "Rename Not Allowed"
-msgstr "إعادة تسمية غير مسموح به"
+msgstr "إعادة التسمية غير مسموح بها"
 
 #. Name of a DocType
 #: erpnext/utilities/doctype/rename_tool/rename_tool.json
@@ -42793,7 +42789,7 @@ msgstr "عملة الإبلاغ"
 #: erpnext/accounts/doctype/account_closing_balance/account_closing_balance.py:164
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:311
 msgid "Reporting Currency Exchange Not Found"
-msgstr "تقرير: لم يتم العثور على صرف العملات"
+msgstr "لم يُعثر على سعر صرف عملة التقارير"
 
 #. Label of the reporting_currency_exchange_rate (Float) field in DocType
 #. 'Account Closing Balance'
@@ -43095,7 +43091,7 @@ msgstr "الطالب"
 #: erpnext/subcontracting/doctype/subcontracting_order_item/subcontracting_order_item.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt_item/subcontracting_receipt_item.json
 msgid "Required By"
-msgstr "المطلوبة من قبل"
+msgstr "مطلوب بحلول"
 
 #. Label of the schedule_date (Date) field in DocType 'Request for Quotation'
 #. Label of the schedule_date (Date) field in DocType 'Request for Quotation
@@ -43147,7 +43143,7 @@ msgstr "مطلوب في تاريخ"
 #: erpnext/subcontracting/doctype/subcontracting_order_supplied_item/subcontracting_order_supplied_item.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt_supplied_item/subcontracting_receipt_supplied_item.json
 msgid "Required Qty"
-msgstr "مطلوب الكمية"
+msgstr "الكمية المطلوبة"
 
 #: erpnext/buying/report/subcontracted_item_to_be_received/subcontracted_item_to_be_received.py:44
 #: erpnext/buying/report/subcontracted_raw_materials_to_be_transferred/subcontracted_raw_materials_to_be_transferred.py:37
@@ -43544,7 +43540,7 @@ msgstr "مسار مفتاح نتيجة الاستجابة"
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:99
 #, python-brace-format
 msgid "Response Time for {0} priority in row {1} can't be greater than Resolution Time."
-msgstr "لا يمكن أن يكون وقت الاستجابة {0} للأولوية في الصف {1} أكبر من وقت الحل."
+msgstr "لا يمكن أن يكون وقت الاستجابة للأولوية {0} في الصف {1} أكبر من وقت الحل."
 
 #. Label of the response_and_resolution_time_section (Section Break) field in
 #. DocType 'Service Level Agreement'
@@ -44036,7 +44032,7 @@ msgstr "نوع الجذر إلزامي"
 
 #: erpnext/accounts/doctype/account/account.py:215
 msgid "Root cannot be edited."
-msgstr "الجذرلا يمكن تعديل."
+msgstr "لا يمكن تعديل الجذر."
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:47
 msgid "Root cannot have a parent cost center"
@@ -44204,27 +44200,27 @@ msgstr "اسم التوجيه"
 #: erpnext/controllers/sales_and_purchase_return.py:225
 #, python-brace-format
 msgid "Row # {0}: Cannot return more than {1} for Item {2}"
-msgstr "الصف # {0}: لا يمكن الارجاع أكثر من {1} للصنف {2}"
+msgstr "الصف #{0}: لا يمكن الارجاع أكثر من {1} للصنف {2}"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:186
 #, python-brace-format
 msgid "Row # {0}: Please add Serial and Batch Bundle for Item {1}"
-msgstr "الصف رقم {0}: يرجى إضافة حزمة الرقم التسلسلي والدفعة للصنف {1}"
+msgstr "الصف #{0}: يرجى إضافة حزمة الرقم التسلسلي والدفعة للصنف {1}"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:205
 #, python-brace-format
 msgid "Row # {0}: Please enter quantity for Item {1} as it is not zero."
-msgstr "الصف رقم {0}: يرجى إدخال كمية للصنف {1} لأنها ليست صفرًا."
+msgstr "الصف #{0}: يرجى إدخال كمية للصنف {1} لأنها ليست صفرًا."
 
 #: erpnext/controllers/sales_and_purchase_return.py:150
 #, python-brace-format
 msgid "Row # {0}: Rate cannot be greater than the rate used in {1} {2}"
-msgstr "الصف # {0}: لا يمكن أن يكون المعدل أكبر من المعدل المستخدم في {1} {2}"
+msgstr "الصف #{0}: لا يمكن أن يكون المعدل أكبر من المعدل المستخدم في {1} {2}"
 
 #: erpnext/controllers/sales_and_purchase_return.py:134
 #, python-brace-format
 msgid "Row # {0}: Returned Item {1} does not exist in {2} {3}"
-msgstr "الصف رقم {0}: الصنف الذي تم إرجاعه {1} غير موجود في {2} {3}"
+msgstr "الصف #{0}: الصنف الذي تم إرجاعه {1} غير موجود في {2} {3}"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:563
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:2073
@@ -44236,108 +44232,108 @@ msgstr "الصف #{0} (جدول الدفع): يجب أن يكون المبلغ �
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:2068
 #, python-brace-format
 msgid "Row #{0} (Payment Table): Amount must be positive"
-msgstr "الصف رقم {0} (جدول الدفع): يجب أن يكون المبلغ موجبا"
+msgstr "الصف #{0} (جدول الدفع): يجب أن يكون المبلغ موجبا"
 
 #: erpnext/stock/doctype/item/item.py:549
 #, python-brace-format
 msgid "Row #{0}: A reorder entry already exists for warehouse {1} with reorder type {2}."
-msgstr "الصف رقم {0}: يوجد بالفعل قيد إعادة طلب للمستودع {1} بنوع إعادة الطلب {2}."
+msgstr "الصف #{0}: يوجد بالفعل قيد إعادة طلب للمستودع {1} بنوع إعادة الطلب {2}."
 
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:327
 #, python-brace-format
 msgid "Row #{0}: Acceptance Criteria Formula is incorrect."
-msgstr "الصف رقم {0}: صيغة معايير القبول غير صحيحة."
+msgstr "الصف #{0}: صيغة معايير القبول غير صحيحة."
 
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:307
 #, python-brace-format
 msgid "Row #{0}: Acceptance Criteria Formula is required."
-msgstr "الصف رقم {0}: صيغة معايير القبول مطلوبة."
+msgstr "الصف #{0}: صيغة معايير القبول مطلوبة."
 
 #: erpnext/controllers/subcontracting_controller.py:125
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:534
 #, python-brace-format
 msgid "Row #{0}: Accepted Warehouse and Rejected Warehouse cannot be same"
-msgstr "الصف رقم {0}: لا يمكن أن يكون المستودع المقبول والمستودع المرفوض متماثلين"
+msgstr "الصف #{0}: لا يمكن أن يكون المستودع المقبول والمستودع المرفوض متماثلين"
 
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:527
 #, python-brace-format
 msgid "Row #{0}: Accepted Warehouse is mandatory for the accepted Item {1}"
-msgstr "الصف رقم {0}: المستودع المقبول إلزامي للصنف المقبول {1}"
+msgstr "الصف #{0}: المستودع المقبول إلزامي للصنف المقبول {1}"
 
 #: erpnext/controllers/accounts_controller.py:1290
 #, python-brace-format
 msgid "Row #{0}: Account {1} does not belong to company {2}"
-msgstr "الصف # {0}: الحساب {1} لا ينتمي إلى الشركة {2}"
+msgstr "الصف #{0}: الحساب {1} لا ينتمي إلى الشركة {2}"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:396
 #, python-brace-format
 msgid ""
 "Row #{0}: Allocated Amount cannot be greater than Outstanding Amount of Payment "
 "Request {1}"
-msgstr "الصف رقم {0}: لا يمكن أن يكون المبلغ المخصص أكبر من المبلغ المستحق لطلب الدفع {1}"
+msgstr "الصف #{0}: لا يمكن أن يكون المبلغ المخصص أكبر من المبلغ المستحق لطلب الدفع {1}"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:372
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:477
 #, python-brace-format
 msgid "Row #{0}: Allocated Amount cannot be greater than outstanding amount."
-msgstr "الصف # {0}: المبلغ المخصص لا يمكن أن يكون أكبر من المبلغ المستحق."
+msgstr "الصف #{0}: المبلغ المخصص لا يمكن أن يكون أكبر من المبلغ المستحق."
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:489
 #, python-brace-format
 msgid ""
 "Row #{0}: Allocated amount:{1} is greater than outstanding amount:{2} for Payment "
 "Term {3}"
-msgstr "الصف رقم {0}: المبلغ المخصص:{1} أكبر من المبلغ المستحق:{2} لشرط الدفع {3}"
+msgstr "الصف #{0}: المبلغ المخصص:{1} أكبر من المبلغ المستحق:{2} لشرط الدفع {3}"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:275
 #, python-brace-format
 msgid "Row #{0}: Amount must be a positive number"
-msgstr "الصف رقم {0}: يجب أن يكون المبلغ رقمًا موجبًا"
+msgstr "الصف #{0}: يجب أن يكون المبلغ رقمًا موجبًا"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:417
 #, python-brace-format
 msgid "Row #{0}: Asset {1} cannot be sold, it is already {2}"
-msgstr "الصف رقم {0}: لا يمكن بيع الأصل {1}، فهو بالفعل {2}"
+msgstr "الصف #{0}: لا يمكن بيع الأصل {1}، فهو بالفعل {2}"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:422
 #, python-brace-format
 msgid "Row #{0}: Asset {1} is already sold"
-msgstr "الصف رقم {0}: تم بيع الأصل {1} بالفعل"
+msgstr "الصف #{0}: تم بيع الأصل {1} بالفعل"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:330
 #, python-brace-format
 msgid "Row #{0}: BOM is not specified for subcontracting item {0}"
-msgstr "الصف رقم {0}: لم يتم تحديد قائمة المواد لصنف التعاقد من الباطن {0}"
+msgstr "الصف #{0}: لم يتم تحديد قائمة المواد لصنف التعاقد من الباطن {0}"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:298
 #, python-brace-format
 msgid "Row #{0}: BOM not found for FG Item {1}"
-msgstr "الصف #{0}: لم يتم العثور على قائمة مكونات المنتج النهائي {1}"
+msgstr "الصف #{0}: لم يُعثر على قائمة مواد لصنف المنتج النهائي {1}"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:441
 #, python-brace-format
 msgid "Row #{0}: Batch No {1} is already selected."
-msgstr "الصف رقم {0}: تم تحديد رقم الدفعة {1} بالفعل."
+msgstr "الصف #{0}: تم تحديد رقم الدفعة {1} بالفعل."
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:868
 #, python-brace-format
 msgid "Row #{0}: Cannot allocate more than {1} against payment term {2}"
-msgstr "الصف رقم {0}: لا يمكن تخصيص أكثر من {1} مقابل شرط الدفع {2}"
+msgstr "الصف #{0}: لا يمكن تخصيص أكثر من {1} مقابل شرط الدفع {2}"
 
 #: erpnext/controllers/accounts_controller.py:3764
 #, python-brace-format
 msgid "Row #{0}: Cannot delete item {1} which has already been billed."
-msgstr "الصف # {0}: لا يمكن حذف الصنف {1} الذي تم تحرير فاتورة به بالفعل."
+msgstr "الصف #{0}: لا يمكن حذف الصنف {1} الذي تم تحرير فاتورة به بالفعل."
 
 #: erpnext/controllers/accounts_controller.py:3738
 #, python-brace-format
 msgid "Row #{0}: Cannot delete item {1} which has already been delivered"
-msgstr "الصف # {0}: لا يمكن حذف الصنف {1} الذي تم تسليمه بالفعل"
+msgstr "الصف #{0}: لا يمكن حذف الصنف {1} الذي تم تسليمه بالفعل"
 
 #: erpnext/controllers/accounts_controller.py:3757
 #, python-brace-format
 msgid "Row #{0}: Cannot delete item {1} which has already been received"
-msgstr "الصف # {0}: لا يمكن حذف الصنف {1} الذي تم استلامه بالفعل"
+msgstr "الصف #{0}: لا يمكن حذف الصنف {1} الذي تم استلامه بالفعل"
 
 #: erpnext/controllers/accounts_controller.py:3744
 #, python-brace-format
@@ -44354,49 +44350,47 @@ msgstr "الصف #{0}: لا يمكن حذف الصنف {1} الذي تم طلب�
 msgid ""
 "Row #{0}: Cannot set Rate if the billed amount is greater than the amount for Item "
 "{1}."
-msgstr "الصف رقم {0}: لا يمكن تعيين السعر إذا كان المبلغ المفوتر أكبر من مبلغ الصنف {1}."
+msgstr "الصف #{0}: لا يمكن تعيين السعر إذا كان المبلغ المفوتر أكبر من مبلغ الصنف {1}."
 
 #: erpnext/manufacturing/doctype/job_card/job_card.py:1110
 #, python-brace-format
 msgid "Row #{0}: Cannot transfer more than Required Qty {1} for Item {2} against Job Card {3}"
-msgstr ""
-"الصف رقم {0}: لا يمكن تحويل أكثر من الكمية المطلوبة {1} للصنف {2} مقابل بطاقة العمل "
-"{3}"
+msgstr "الصف #{0}: لا يمكن تحويل أكثر من الكمية المطلوبة {1} للصنف {2} مقابل بطاقة العمل {3}"
 
 #: erpnext/selling/doctype/product_bundle/product_bundle.py:87
 #, python-brace-format
 msgid "Row #{0}: Child Item should not be a Product Bundle. Please remove Item {1} and Save"
-msgstr "الصف رقم {0}: يجب ألا يكون الصنف الفرعي عبارة عن حزمة منتج. يرجى إزالة الصنف {1} وحفظه"
+msgstr "الصف #{0}: يجب ألا يكون الصنف الفرعي عبارة عن حزمة منتج. يرجى إزالة الصنف {1} وحفظه"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:250
 #, python-brace-format
 msgid "Row #{0}: Consumed Asset {1} cannot be Draft"
-msgstr "الصف رقم {0}: لا يمكن أن يكون الأصل المستهلك {1} مسودة"
+msgstr "الصف #{0}: لا يمكن أن يكون الأصل المستهلك {1} مسودة"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:253
 #, python-brace-format
 msgid "Row #{0}: Consumed Asset {1} cannot be cancelled"
-msgstr "الصف رقم {0}: لا يمكن إلغاء الأصل المستهلك {1}"
+msgstr "الصف #{0}: لا يمكن إلغاء الأصل المستهلك {1}"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:235
 #, python-brace-format
 msgid "Row #{0}: Consumed Asset {1} cannot be the same as the Target Asset"
-msgstr "الصف رقم {0}: لا يمكن أن يكون الأصل المستهلك {1} هو نفس الأصل المستهدف"
+msgstr "الصف #{0}: لا يمكن أن يكون الأصل المستهلك {1} هو نفس الأصل المستهدف"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:244
 #, python-brace-format
 msgid "Row #{0}: Consumed Asset {1} cannot be {2}"
-msgstr "الصف رقم {0}: لا يمكن أن يكون الأصل المستهلك {1} {2}"
+msgstr "الصف #{0}: لا يمكن أن يكون الأصل المستهلك {1} {2}"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:258
 #, python-brace-format
 msgid "Row #{0}: Consumed Asset {1} does not belong to company {2}"
-msgstr "الصف رقم {0}: الأصل المستهلك {1} لا ينتمي إلى الشركة {2}"
+msgstr "الصف #{0}: الأصل المستهلك {1} لا ينتمي إلى الشركة {2}"
 
 #: erpnext/accounts/doctype/sales_invoice_item/sales_invoice_item.py:110
 #, python-brace-format
 msgid "Row #{0}: Cost Center {1} does not belong to company {2}"
-msgstr "الصف # {0}: مركز التكلفة {1} لا ينتمي لشركة {2}"
+msgstr "الصف #{0}: مركز التكلفة {1} لا ينتمي لشركة {2}"
 
 #: erpnext/accounts/doctype/tax_withholding_entry/tax_withholding_entry.py:211
 #, python-brace-format
@@ -44406,28 +44400,28 @@ msgstr "الصف #{0}: لم يتم العثور على عدد كافٍ من {1} 
 #: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.py:88
 #, python-brace-format
 msgid "Row #{0}: Cumulative threshold cannot be less than Single Transaction threshold"
-msgstr "الصف رقم {0}: لا يمكن أن يكون الحد التراكمي أقل من حد المعاملة الواحدة"
+msgstr "الصف #{0}: لا يمكن أن يكون الحد التراكمي أقل من حد المعاملة الواحدة"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.py:347
 #, python-brace-format
 msgid "Row #{0}: Customer Provided Item {1} cannot be added multiple times."
-msgstr "الصف رقم {0}: لا يمكن إضافة الصنف المقدَّم من الزبون {1} أكثر من مرة."
+msgstr "الصف #{0}: لا يمكن إضافة الصنف المقدَّم من الزبون {1} أكثر من مرة."
 
 #: erpnext/controllers/subcontracting_inward_controller.py:218
 #: erpnext/controllers/subcontracting_inward_controller.py:360
 #, python-brace-format
 msgid "Row #{0}: Customer Provided Item {1} is not a part of Work Order {2}"
-msgstr "الصف رقم {0}: الصنف المقدَّم من الزبون {1} ليس جزءًا من أمر العمل {2}"
+msgstr "الصف #{0}: الصنف المقدَّم من الزبون {1} ليس جزءًا من أمر العمل {2}"
 
 #: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.py:61
 #, python-brace-format
 msgid "Row #{0}: Dates overlapping with other row in group {1}"
-msgstr "الصف رقم {0}: التواريخ متداخلة مع صف آخر في المجموعة {1}"
+msgstr "الصف #{0}: التواريخ متداخلة مع صف آخر في المجموعة {1}"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:354
 #, python-brace-format
 msgid "Row #{0}: Default BOM not found for FG Item {1}"
-msgstr "الصف رقم {0}: لم يتم العثور على قائمة مواد افتراضية للصنف المنتج النهائي {1}"
+msgstr "الصف #{0}: لم يتم العثور على قائمة مواد افتراضية للصنف المنتج النهائي {1}"
 
 #: erpnext/assets/doctype/asset/asset.py:681
 #, python-brace-format
@@ -44437,45 +44431,45 @@ msgstr "الصف #{0}: تاريخ بداية الإهلاك مطلوب"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:333
 #, python-brace-format
 msgid "Row #{0}: Duplicate entry in References {1} {2}"
-msgstr "الصف # {0}: إدخال مكرر في المراجع {1} {2}"
+msgstr "الصف #{0}: إدخال مكرر في المراجع {1} {2}"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:328
 #, python-brace-format
 msgid "Row #{0}: Expected Delivery Date cannot be before Purchase Order Date"
-msgstr "الصف # {0}: تاريخ التسليم المتوقع لا يمكن أن يكون قبل تاريخ أمر الشراء"
+msgstr "الصف #{0}: تاريخ التسليم المتوقع لا يمكن أن يكون قبل تاريخ أمر الشراء"
 
 #: erpnext/controllers/stock_controller.py:877
 #, python-brace-format
 msgid "Row #{0}: Expense Account not set for the Item {1}. {2}"
-msgstr "الصف رقم {0}: لم يتم تعيين حساب المصروف للصنف {1}. {2}"
+msgstr "الصف #{0}: لم يتم تعيين حساب المصروف للصنف {1}. {2}"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:359
 #: erpnext/selling/doctype/sales_order/sales_order.py:301
 #, python-brace-format
 msgid "Row #{0}: Finished Good Item Qty can not be zero"
-msgstr "الصف رقم {0}: لا يمكن أن تكون كمية الصنف المنتج النهائي صفرًا"
+msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف المنتج النهائي صفرًا"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:341
 #: erpnext/selling/doctype/sales_order/sales_order.py:281
 #, python-brace-format
 msgid "Row #{0}: Finished Good Item is not specified for service item {1}"
-msgstr "الصف رقم {0}: لم يتم تحديد صنف المنتج النهائي لصنف الخدمة {1}"
+msgstr "الصف #{0}: لم يتم تحديد صنف المنتج النهائي لصنف الخدمة {1}"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:348
 #: erpnext/selling/doctype/sales_order/sales_order.py:288
 #, python-brace-format
 msgid "Row #{0}: Finished Good Item {1} must be a sub-contracted item"
-msgstr "الصف رقم {0}: يجب أن يكون صنف المنتج النهائي {1} صنفًا متعاقدًا عليه من الباطن"
+msgstr "الصف #{0}: يجب أن يكون صنف المنتج النهائي {1} صنفًا متعاقدًا عليه من الباطن"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:470
 #, python-brace-format
 msgid "Row #{0}: Finished Good must be {1}"
-msgstr "الصف رقم {0}: يجب أن يكون المنتج النهائي {1}"
+msgstr "الصف #{0}: يجب أن يكون المنتج النهائي {1}"
 
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:515
 #, python-brace-format
 msgid "Row #{0}: Finished Good reference is mandatory for Scrap Item {1}."
-msgstr "الصف رقم {0}: مرجع المنتج النهائي إلزامي لصنف الخردة {1}."
+msgstr "الصف #{0}: مرجع المنتج النهائي إلزامي لصنف الخردة {1}."
 
 #: erpnext/controllers/subcontracting_inward_controller.py:168
 #: erpnext/controllers/subcontracting_inward_controller.py:291
@@ -44486,12 +44480,12 @@ msgstr "الصف #{0}: بالنسبة للمنتج المقدم من الزبو�
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:687
 #, python-brace-format
 msgid "Row #{0}: For {1}, you can select reference document only if account gets credited"
-msgstr "الصف رقم {0}: بالنسبة لـ {1}، يمكنك تحديد مستند مرجعي فقط إذا تم إضافة رصيد للحساب"
+msgstr "الصف #{0}: بالنسبة لـ {1}، يمكنك تحديد مستند مرجعي فقط إذا تم إضافة رصيد للحساب"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:697
 #, python-brace-format
 msgid "Row #{0}: For {1}, you can select reference document only if account gets debited"
-msgstr "الصف رقم {0}: بالنسبة لـ {1}، يمكنك تحديد مستند مرجعي فقط إذا تم خصم رصيد من الحساب"
+msgstr "الصف #{0}: بالنسبة لـ {1}، يمكنك تحديد مستند مرجعي فقط إذا تم خصم رصيد من الحساب"
 
 #: erpnext/assets/doctype/asset/asset.py:664
 #, python-brace-format
@@ -44501,17 +44495,17 @@ msgstr "الصف #{0}: يجب أن يكون تكرار الإهلاك أكبر �
 #: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.py:50
 #, python-brace-format
 msgid "Row #{0}: From Date cannot be before To Date"
-msgstr "الصف رقم {0}: لا يمكن أن يكون تاريخ البدء قبل تاريخ الانتهاء"
+msgstr "الصف #{0}: لا يمكن أن يكون تاريخ البدء قبل تاريخ الانتهاء"
 
 #: erpnext/manufacturing/doctype/job_card/job_card.py:862
 #, python-brace-format
 msgid "Row #{0}: From Time and To Time fields are required"
-msgstr "الصف رقم {0}: حقلا وقت البدء ووقت الانتهاء مطلوبان"
+msgstr "الصف #{0}: حقلا وقت البدء ووقت الانتهاء مطلوبان"
 
 #: erpnext/public/js/utils/barcode_scanner.js:427
 #, python-brace-format
 msgid "Row #{0}: Item added"
-msgstr "الصف # {0}: تمت إضافة الصنف"
+msgstr "الصف #{0}: تمت إضافة الصنف"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1536
 #, python-brace-format
@@ -44521,22 +44515,22 @@ msgstr "الصف #{0}: لا يمكن نقل الصنف {1} إلى أكثر من 
 #: erpnext/buying/utils.py:98
 #, python-brace-format
 msgid "Row #{0}: Item {1} does not exist"
-msgstr "الصف رقم {0}: الصنف {1} غير موجود"
+msgstr "الصف #{0}: الصنف {1} غير موجود"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1628
 #, python-brace-format
 msgid "Row #{0}: Item {1} has been picked, please reserve stock from the Pick List."
-msgstr "الصف رقم {0}: تم انتقاء الصنف {1}، يرجى حجز المخزون من قائمة الانتقاء."
+msgstr "الصف #{0}: تم انتقاء الصنف {1}، يرجى حجز المخزون من قائمة الانتقاء."
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:448
 #, python-brace-format
 msgid "Row #{0}: Item {1} has no stock in warehouse {2}."
-msgstr "الصف رقم {0}: لا يوجد رصيد للصنف {1} في المستودع {2}."
+msgstr "الصف #{0}: لا يوجد رصيد للصنف {1} في المستودع {2}."
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:455
 #, python-brace-format
 msgid "Row #{0}: Item {1} in warehouse {2}: Available {3}, Needed {4}."
-msgstr "الصف رقم {0}: الصنف {1} في المستودع {2}: المتاح {3}، المطلوب {4}."
+msgstr "الصف #{0}: الصنف {1} في المستودع {2}: المتاح {3}، المطلوب {4}."
 
 #: erpnext/controllers/subcontracting_inward_controller.py:63
 #, python-brace-format
@@ -44549,61 +44543,61 @@ msgid ""
 "Row #{0}: Item {1} is not a Serialized/Batched Item. It cannot have a Serial No/Batch"
 " No against it."
 msgstr ""
-"الصف # {0}: الصنف {1} ليس صنفًا تسلسليًا / مُجمَّع. لا يمكن أن يكون له رقم مسلسل / لا"
-" دفعة ضده."
+"الصف #{0}: الصنف {1} ليس صنفًا تسلسليًا / مُجمَّع. لا يمكن أن يكون له رقم مسلسل / لا "
+"دفعة ضده."
 
 #: erpnext/controllers/subcontracting_inward_controller.py:113
 #: erpnext/controllers/subcontracting_inward_controller.py:491
 #, python-brace-format
 msgid "Row #{0}: Item {1} is not a part of Subcontracting Inward Order {2}"
-msgstr "الصف رقم {0}: الصنف {1} ليس جزءًا من أمر التعاقد من الباطن الوارد {2}"
+msgstr "الصف #{0}: الصنف {1} ليس جزءًا من أمر التعاقد من الباطن الوارد {2}"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:269
 #, python-brace-format
 msgid "Row #{0}: Item {1} is not a service item"
-msgstr "الصف رقم {0}: الصنف {1} ليس صنف خدمة"
+msgstr "الصف #{0}: الصنف {1} ليس صنف خدمة"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:223
 #, python-brace-format
 msgid "Row #{0}: Item {1} is not a stock item"
-msgstr "الصف رقم {0}: الصنف {1} ليس صنف مخزون"
+msgstr "الصف #{0}: الصنف {1} ليس صنف مخزون"
 
 #: erpnext/controllers/subcontracting_inward_controller.py:126
 #, python-brace-format
 msgid "Row #{0}: Item {1} mismatch. Changing of item code is not permitted."
-msgstr "الصف رقم {0}: عدم تطابق الصنف {1}. تغيير رمز الصنف غير مسموح به."
+msgstr "الصف #{0}: عدم تطابق الصنف {1}. تغيير رمز الصنف غير مسموح به."
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:764
 #, python-brace-format
 msgid ""
 "Row #{0}: Journal Entry {1} does not have account {2} or already matched against "
 "another voucher"
-msgstr "الصف رقم {0}: قيد اليومية {1} لا يحتوي على الحساب {2} أو تمت مطابقته بالفعل مع سند آخر"
+msgstr "الصف #{0}: قيد اليومية {1} لا يحتوي على الحساب {2} أو تمت مطابقته بالفعل مع سند آخر"
 
 #: erpnext/assets/doctype/asset/asset.py:675
 #, python-brace-format
 msgid "Row #{0}: Next Depreciation Date cannot be before Available-for-use Date"
-msgstr "الصف رقم {0}: لا يمكن أن يكون تاريخ الإهلاك التالي قبل تاريخ التوفر للاستخدام"
+msgstr "الصف #{0}: لا يمكن أن يكون تاريخ الإهلاك التالي قبل تاريخ التوفر للاستخدام"
 
 #: erpnext/assets/doctype/asset/asset.py:670
 #, python-brace-format
 msgid "Row #{0}: Next Depreciation Date cannot be before Purchase Date"
-msgstr "الصف رقم {0}: لا يمكن أن يكون تاريخ الإهلاك التالي قبل تاريخ الشراء"
+msgstr "الصف #{0}: لا يمكن أن يكون تاريخ الإهلاك التالي قبل تاريخ الشراء"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:668
 #, python-brace-format
 msgid "Row #{0}: Not allowed to change Supplier as Purchase Order already exists"
-msgstr "الصف رقم {0}: غير مسموح تغيير المورد لأن أمر الشراء موجود مسبقاً"
+msgstr "الصف #{0}: غير مسموح تغيير المورد لأن أمر الشراء موجود مسبقاً"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1711
 #, python-brace-format
 msgid "Row #{0}: Only {1} available to reserve for the Item {2}"
-msgstr "الصف رقم {0}: متاح {1} فقط للحجز للصنف {2}"
+msgstr "الصف #{0}: متاح {1} فقط للحجز للصنف {2}"
 
 #: erpnext/assets/doctype/asset/asset.py:638
 #, python-brace-format
 msgid "Row #{0}: Opening Accumulated Depreciation must be less than or equal to {1}"
-msgstr "الصف رقم {0}: يجب أن يكون الإهلاك المتراكم الافتتاحي أقل من أو يساوي {1}"
+msgstr "الصف #{0}: يجب أن يكون الإهلاك المتراكم الافتتاحي أقل من أو يساوي {1}"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:869
 #, python-brace-format
@@ -44617,22 +44611,22 @@ msgstr ""
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:1052
 #, python-brace-format
 msgid "Row #{0}: Please select Item Code in Assembly Items"
-msgstr "الصف رقم {0}: يرجى تحديد رمز الصنف في أصناف التجميع"
+msgstr "الصف #{0}: يرجى تحديد رمز الصنف في أصناف التجميع"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:1055
 #, python-brace-format
 msgid "Row #{0}: Please select the BOM No in Assembly Items"
-msgstr "الصف رقم {0}: يرجى تحديد رقم قائمة المواد في أصناف التجميع"
+msgstr "الصف #{0}: يرجى تحديد رقم قائمة المواد في أصناف التجميع"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:1049
 #, python-brace-format
 msgid "Row #{0}: Please select the Sub Assembly Warehouse"
-msgstr "الصف رقم {0}: يرجى تحديد مستودع التجميع الفرعي"
+msgstr "الصف #{0}: يرجى تحديد مستودع التجميع الفرعي"
 
 #: erpnext/stock/doctype/item/item.py:556
 #, python-brace-format
 msgid "Row #{0}: Please set reorder quantity"
-msgstr "الصف # {0}: يرجى تعيين إعادة ترتيب الكمية"
+msgstr "الصف #{0}: يرجى تعيين إعادة ترتيب الكمية"
 
 #: erpnext/controllers/accounts_controller.py:613
 #, python-brace-format
@@ -44640,19 +44634,19 @@ msgid ""
 "Row #{0}: Please update deferred revenue/expense account in item row or default "
 "account in company master"
 msgstr ""
-"الصف رقم {0}: يرجى تحديث حساب الإيرادات/المصروفات المؤجلة في صف الصنف أو الحساب "
+"الصف #{0}: يرجى تحديث حساب الإيرادات/المصروفات المؤجلة في صف الصنف أو الحساب "
 "الافتراضي في بيانات الشركة الرئيسية"
 
 #: erpnext/public/js/utils/barcode_scanner.js:425
 #, python-brace-format
 msgid "Row #{0}: Qty increased by {1}"
-msgstr "الصف رقم {0}: زادت الكمية بمقدار {1}"
+msgstr "الصف #{0}: زادت الكمية بمقدار {1}"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:226
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:272
 #, python-brace-format
 msgid "Row #{0}: Qty must be a positive number"
-msgstr "الصف رقم {0}: يجب أن تكون الكمية رقمًا موجبًا"
+msgstr "الصف #{0}: يجب أن تكون الكمية رقمًا موجبًا"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:429
 #, python-brace-format
@@ -44660,38 +44654,36 @@ msgid ""
 "Row #{0}: Qty should be less than or equal to Available Qty to Reserve (Actual Qty - "
 "Reserved Qty) {1} for Iem {2} against Batch {3} in Warehouse {4}."
 msgstr ""
-"الصف رقم {0}: يجب أن تكون الكمية أقل من أو تساوي الكمية المتاحة للحجز (الكمية الفعلية"
-" - الكمية المحجوزة) {1} للصنف {2} مقابل الدفعة {3} في المستودع {4}."
+"الصف #{0}: يجب أن تكون الكمية أقل من أو تساوي الكمية المتاحة للحجز (الكمية الفعلية - "
+"الكمية المحجوزة) {1} للصنف {2} مقابل الدفعة {3} في المستودع {4}."
 
 #: erpnext/controllers/stock_controller.py:1419
 #, python-brace-format
 msgid "Row #{0}: Quality Inspection is required for Item {1}"
-msgstr "الصف رقم {0}: فحص الجودة مطلوب للصنف {1}"
+msgstr "الصف #{0}: فحص الجودة مطلوب للصنف {1}"
 
 #: erpnext/controllers/stock_controller.py:1434
 #, python-brace-format
 msgid "Row #{0}: Quality Inspection {1} is not submitted for the item: {2}"
-msgstr "الصف رقم {0}: لم يتم ترحيل فحص الجودة {1} للصنف: {2}"
+msgstr "الصف #{0}: لم يتم ترحيل فحص الجودة {1} للصنف: {2}"
 
 #: erpnext/controllers/stock_controller.py:1449
 #, python-brace-format
 msgid "Row #{0}: Quality Inspection {1} was rejected for item {2}"
-msgstr "الصف رقم {0}: تم رفض فحص الجودة {1} للصنف {2}"
+msgstr "الصف #{0}: تم رفض فحص الجودة {1} للصنف {2}"
 
 #: erpnext/selling/doctype/product_bundle/product_bundle.py:96
 #, python-brace-format
 msgid ""
 "Row #{0}: Quantity cannot be a non-positive number. Please increase the quantity or "
 "remove the Item {1}"
-msgstr ""
-"الصف رقم {0}: لا يمكن أن تكون الكمية رقمًا غير موجب. يرجى زيادة الكمية أو إزالة الصنف"
-" {1}"
+msgstr "الصف #{0}: لا يمكن أن تكون الكمية رقمًا غير موجب. يرجى زيادة الكمية أو إزالة الصنف {1}"
 
 #: erpnext/controllers/accounts_controller.py:1453
 #: erpnext/controllers/accounts_controller.py:3878
 #, python-brace-format
 msgid "Row #{0}: Quantity for Item {1} cannot be zero."
-msgstr "الصف # {0}: كمية الصنف {1} لا يمكن أن يكون صفرا"
+msgstr "الصف #{0}: كمية الصنف {1} لا يمكن أن يكون صفرا"
 
 #: erpnext/controllers/subcontracting_inward_controller.py:532
 #, python-brace-format
@@ -44699,20 +44691,20 @@ msgid ""
 "Row #{0}: Quantity of Item {1} cannot be more than {2} {3} against Subcontracting "
 "Inward Order {4}"
 msgstr ""
-"الصف #{0}: لا يمكن أن تتجاوز كمية الصنف {1} الكمية {2} {3} في طلب الشراء الداخلي "
-"للتعاقد من الباطن {4}"
+"الصف #{0}: لا يمكن أن تتجاوز كمية الصنف {1} قيمة {2} {3} مقابل أمر التعاقد الوارد من "
+"الباطن {4}"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1696
 #, python-brace-format
 msgid "Row #{0}: Quantity to reserve for the Item {1} should be greater than 0."
-msgstr "الصف رقم {0}: يجب أن تكون الكمية المراد حجزها للصنف {1} أكبر من 0."
+msgstr "الصف #{0}: يجب أن تكون الكمية المراد حجزها للصنف {1} أكبر من 0."
 
 #: erpnext/controllers/accounts_controller.py:868
 #: erpnext/controllers/accounts_controller.py:880 erpnext/utilities/transaction_base.py:114
 #: erpnext/utilities/transaction_base.py:120
 #, python-brace-format
 msgid "Row #{0}: Rate must be same as {1}: {2} ({3} / {4})"
-msgstr "الصف رقم {0}: يجب أن يكون السعر هو نفسه {1}: {2} ({3} / {4})"
+msgstr "الصف #{0}: يجب أن يكون السعر هو نفسه {1}: {2} ({3} / {4})"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:1254
 #, python-brace-format
@@ -44727,23 +44719,23 @@ msgid ""
 "Row #{0}: Reference Document Type must be one of Sales Order, Sales Invoice, Journal "
 "Entry or Dunning"
 msgstr ""
-"الصف # {0}: يجب أن يكون نوع المستند المرجعي أحد أوامر المبيعات أو فاتورة المبيعات أو "
-"قيد اليومية أو المطالبة"
+"الصف #{0}: يجب أن يكون نوع المستند المرجعي أحد أوامر البيع أو فاتورة المبيعات أو قيد "
+"اليومية أو المطالبة"
 
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:508
 #, python-brace-format
 msgid "Row #{0}: Rejected Qty cannot be set for Scrap Item {1}."
-msgstr "الصف رقم {0}: لا يمكن تعيين كمية مرفوضة لصنف الخردة {1}."
+msgstr "الصف #{0}: لا يمكن تعيين كمية مرفوضة لصنف الخردة {1}."
 
 #: erpnext/controllers/subcontracting_controller.py:118
 #, python-brace-format
 msgid "Row #{0}: Rejected Warehouse is mandatory for the rejected Item {1}"
-msgstr "الصف رقم {0}: المستودع المرفوض إلزامي للصنف المرفوض {1}"
+msgstr "الصف #{0}: المستودع المرفوض إلزامي للصنف المرفوض {1}"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:425
 #, python-brace-format
 msgid "Row #{0}: Return Against is required for returning asset"
-msgstr "الصف رقم {0}: حقل \"مرتجع مقابل\" مطلوب لإرجاع الأصل"
+msgstr "الصف #{0}: حقل \"مرتجع مقابل\" مطلوب لإرجاع الأصل"
 
 #: erpnext/controllers/subcontracting_inward_controller.py:140
 #, python-brace-format
@@ -44760,7 +44752,7 @@ msgstr "الصف #{0}: لا يمكن أن تكون الكمية المُعادة
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:503
 #, python-brace-format
 msgid "Row #{0}: Scrap Item Qty cannot be zero"
-msgstr "الصف رقم {0}: لا يمكن أن تكون كمية صنف الخردة صفرًا"
+msgstr "الصف #{0}: لا يمكن أن تكون كمية صنف الخردة صفرًا"
 
 #: erpnext/controllers/selling_controller.py:296
 #, python-brace-format
@@ -44770,7 +44762,7 @@ msgid ""
 "\t\t\t\t\tyou can disable '{5}' in {6} to bypass\n"
 "\t\t\t\t\tthis validation."
 msgstr ""
-"الصف رقم {0}: سعر البيع للصنف {1} أقل من {2}.\n"
+"الصف #{0}: سعر البيع للصنف {1} أقل من {2}.\n"
 "\t\t\t\t\tيجب ألا يقل سعر البيع {3} عن {4}.<br><br>بدلاً من ذلك،\n"
 "\t\t\t\t\tيمكنك تعطيل '{5}' في {6} لتجاوز\n"
 "\t\t\t\t\tهذا التحقق."
@@ -44778,12 +44770,12 @@ msgstr ""
 #: erpnext/manufacturing/doctype/work_order/work_order.py:276
 #, python-brace-format
 msgid "Row #{0}: Sequence ID must be {1} or {2} for Operation {3}."
-msgstr "الصف رقم {0}: يجب أن يكون معرّف التسلسل {1} أو {2} للعملية {3}."
+msgstr "الصف #{0}: يجب أن يكون معرّف التسلسل {1} أو {2} للعملية {3}."
 
 #: erpnext/controllers/stock_controller.py:261
 #, python-brace-format
 msgid "Row #{0}: Serial No {1} does not belong to Batch {2}"
-msgstr "الصف # {0}: الرقم التسلسلي {1} لا ينتمي إلى الدُفعة {2}"
+msgstr "الصف #{0}: الرقم التسلسلي {1} لا ينتمي إلى الدُفعة {2}"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:378
 #, python-brace-format
@@ -44791,33 +44783,33 @@ msgid ""
 "Row #{0}: Serial No {1} for Item {2} is not available in {3} {4} or might be reserved"
 " in another {5}."
 msgstr ""
-"الصف رقم {0}: الرقم التسلسلي {1} للصنف {2} غير متوفر في {3} {4} أو قد يكون محجوزًا في"
-" {5} آخر."
+"الصف #{0}: الرقم التسلسلي {1} للصنف {2} غير متوفر في {3} {4} أو قد يكون محجوزًا في "
+"{5} آخر."
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:394
 #, python-brace-format
 msgid "Row #{0}: Serial No {1} is already selected."
-msgstr "الصف رقم {0}: تم تحديد الرقم التسلسلي {1} بالفعل."
+msgstr "الصف #{0}: تم تحديد الرقم التسلسلي {1} بالفعل."
 
 #: erpnext/controllers/accounts_controller.py:641
 #, python-brace-format
 msgid "Row #{0}: Service End Date cannot be before Invoice Posting Date"
-msgstr "الصف # {0}: لا يمكن أن يكون تاريخ انتهاء الخدمة قبل تاريخ ترحيل الفاتورة"
+msgstr "الصف #{0}: لا يمكن أن يكون تاريخ انتهاء الخدمة قبل تاريخ ترحيل الفاتورة"
 
 #: erpnext/controllers/accounts_controller.py:635
 #, python-brace-format
 msgid "Row #{0}: Service Start Date cannot be greater than Service End Date"
-msgstr "الصف # {0}: لا يمكن أن يكون تاريخ بدء الخدمة أكبر من تاريخ انتهاء الخدمة"
+msgstr "الصف #{0}: لا يمكن أن يكون تاريخ بدء الخدمة أكبر من تاريخ انتهاء الخدمة"
 
 #: erpnext/controllers/accounts_controller.py:629
 #, python-brace-format
 msgid "Row #{0}: Service Start and End Date is required for deferred accounting"
-msgstr "الصف # {0}: مطلوب بداية وتاريخ انتهاء الخدمة للمحاسبة المؤجلة"
+msgstr "الصف #{0}: مطلوب بداية وتاريخ انتهاء الخدمة للمحاسبة المؤجلة"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:491
 #, python-brace-format
 msgid "Row #{0}: Set Supplier for item {1}"
-msgstr "الصف # {0}: حدد المورد للصنف {1}"
+msgstr "الصف #{0}: حدد المورد للصنف {1}"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.py:381
 #, python-brace-format
@@ -44835,86 +44827,86 @@ msgid ""
 "Row #{0}: Source, Target Warehouse and Inventory Dimensions cannot be the exact same "
 "for Material Transfer"
 msgstr ""
-"الصف #{0}: لا يمكن أن تكون أبعاد المستودع المصدر والمستودع الهدف والمخزون متطابقة "
-"تمامًا في عملية نقل المواد."
+"الصف #{0}: لا يمكن أن يتطابق المستودع المصدر والمستودع الهدف وأبعاد المخزون تمامًا في "
+"نقل المواد"
 
 #: erpnext/manufacturing/doctype/workstation/workstation.py:105
 #, python-brace-format
 msgid "Row #{0}: Start Time and End Time are required"
-msgstr "الصف رقم {0}: وقت البدء ووقت الانتهاء مطلوبان"
+msgstr "الصف #{0}: وقت البدء ووقت الانتهاء مطلوبان"
 
 #: erpnext/manufacturing/doctype/workstation/workstation.py:108
 #, python-brace-format
 msgid "Row #{0}: Start Time must be before End Time"
-msgstr "الصف رقم {0}: يجب أن يكون وقت البدء قبل وقت الانتهاء"
+msgstr "الصف #{0}: يجب أن يكون وقت البدء قبل وقت الانتهاء"
 
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:209
 #, python-brace-format
 msgid "Row #{0}: Status is mandatory"
-msgstr "الصف رقم {0}: الحالة إلزامية"
+msgstr "الصف #{0}: الحالة إلزامية"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:449
 #, python-brace-format
 msgid "Row #{0}: Status must be {1} for Invoice Discounting {2}"
-msgstr "الصف # {0}: يجب أن تكون الحالة {1} بالنسبة لخصم الفاتورة {2}"
+msgstr "الصف #{0}: يجب أن تكون الحالة {1} بالنسبة لخصم الفاتورة {2}"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:403
 #, python-brace-format
 msgid "Row #{0}: Stock cannot be reserved for Item {1} against a disabled Batch {2}."
-msgstr "الصف رقم {0}: لا يمكن حجز المخزون للصنف {1} مقابل دفعة معطلة {2}."
+msgstr "الصف #{0}: لا يمكن حجز المخزون للصنف {1} مقابل دفعة معطلة {2}."
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1641
 #, python-brace-format
 msgid "Row #{0}: Stock cannot be reserved for a non-stock Item {1}"
-msgstr "الصف رقم {0}: لا يمكن حجز المخزون لصنف غير مخزني {1}"
+msgstr "الصف #{0}: لا يمكن حجز المخزون لصنف غير مخزني {1}"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1654
 #, python-brace-format
 msgid "Row #{0}: Stock cannot be reserved in group warehouse {1}."
-msgstr "الصف رقم {0}: لا يمكن حجز المخزون في مستودع مجموعة {1}."
+msgstr "الصف #{0}: لا يمكن حجز المخزون في مستودع مجموعة {1}."
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1668
 #, python-brace-format
 msgid "Row #{0}: Stock is already reserved for the Item {1}."
-msgstr "الصف رقم {0}: تم حجز المخزون بالفعل للصنف {1}."
+msgstr "الصف #{0}: تم حجز المخزون بالفعل للصنف {1}."
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:553
 #, python-brace-format
 msgid "Row #{0}: Stock is reserved for item {1} in warehouse {2}."
-msgstr "الصف رقم {0}: المخزون محجوز للصنف {1} في المستودع {2}."
+msgstr "الصف #{0}: المخزون محجوز للصنف {1} في المستودع {2}."
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:413
 #, python-brace-format
 msgid ""
 "Row #{0}: Stock not available to reserve for Item {1} against Batch {2} in Warehouse "
 "{3}."
-msgstr "الصف رقم {0}: المخزون غير متوفر للحجز للصنف {1} مقابل الدفعة {2} في المستودع {3}."
+msgstr "الصف #{0}: المخزون غير متوفر للحجز للصنف {1} مقابل الدفعة {2} في المستودع {3}."
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1234
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1682
 #, python-brace-format
 msgid "Row #{0}: Stock not available to reserve for the Item {1} in Warehouse {2}."
-msgstr "الصف رقم {0}: المخزون غير متوفر للحجز للصنف {1} في المستودع {2}."
+msgstr "الصف #{0}: المخزون غير متوفر للحجز للصنف {1} في المستودع {2}."
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1270
 #, python-brace-format
 msgid "Row #{0}: Stock quantity {1} ({2}) for item {3} cannot exceed {4}"
-msgstr "الصف رقم {0}: كمية المخزون {1} ({2}) للصنف {3} لا يمكن أن تتجاوز {4}"
+msgstr "الصف #{0}: كمية المخزون {1} ({2}) للصنف {3} لا يمكن أن تتجاوز {4}"
 
 #: erpnext/controllers/stock_controller.py:274
 #, python-brace-format
 msgid "Row #{0}: The batch {1} has already expired."
-msgstr "الصف رقم {0}: انتهت صلاحية الدفعة {1} بالفعل."
+msgstr "الصف #{0}: انتهت صلاحية الدفعة {1} بالفعل."
 
 #: erpnext/stock/doctype/item/item.py:565
 #, python-brace-format
 msgid "Row #{0}: The warehouse {1} is not a child warehouse of a group warehouse {2}"
-msgstr "الصف رقم {0}: المستودع {1} ليس مستودعًا تابعًا لمستودع المجموعة {2}"
+msgstr "الصف #{0}: المستودع {1} ليس مستودعًا تابعًا لمستودع المجموعة {2}"
 
 #: erpnext/manufacturing/doctype/workstation/workstation.py:181
 #, python-brace-format
 msgid "Row #{0}: Timings conflicts with row {1}"
-msgstr "الصف # {0}: التوقيت يتعارض مع الصف {1}"
+msgstr "الصف #{0}: التوقيت يتعارض مع الصف {1}"
 
 #: erpnext/assets/doctype/asset/asset.py:651
 #, python-brace-format
@@ -44922,8 +44914,8 @@ msgid ""
 "Row #{0}: Total Number of Depreciations cannot be less than or equal to Opening "
 "Number of Booked Depreciations"
 msgstr ""
-"الصف رقم {0}: لا يمكن أن يكون العدد الإجمالي للإهلاكات أقل من أو يساوي العدد "
-"الافتتاحي للإهلاكات المسجلة"
+"الصف #{0}: لا يمكن أن يكون العدد الإجمالي للإهلاكات أقل من أو يساوي العدد الافتتاحي "
+"للإهلاكات المسجلة"
 
 #: erpnext/assets/doctype/asset/asset.py:660
 #, python-brace-format
@@ -44942,40 +44934,40 @@ msgid ""
 "modify the quantity or valuation rate. Stock reconciliation with inventory dimensions"
 " is intended solely for performing opening entries."
 msgstr ""
-"الصف رقم {0}: لا يمكنك استخدام بُعد المخزون '{1}' في تسوية المخزون لتعديل الكمية أو "
-"سعر التقييم. تسوية المخزون بأبعاد المخزون مخصصة فقط لإجراء قيود افتتاحية."
+"الصف #{0}: لا يمكنك استخدام بُعد المخزون '{1}' في تسوية المخزون لتعديل الكمية أو سعر "
+"التقييم. تسوية المخزون بأبعاد المخزون مخصصة فقط لإجراء قيود افتتاحية."
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:429
 #, python-brace-format
 msgid "Row #{0}: You must select an Asset for Item {1}."
-msgstr "الصف رقم {0}: يجب عليك تحديد أصل للصنف {1}."
+msgstr "الصف #{0}: يجب عليك تحديد أصل للصنف {1}."
 
 #: erpnext/public/js/controllers/buying.js:263
 #, python-brace-format
 msgid "Row #{0}: {1} can not be negative for item {2}"
-msgstr "الصف # {0}: {1} لا يمكن أن يكون سالبا للصنف {2}"
+msgstr "الصف #{0}: {1} لا يمكن أن يكون سالبا للصنف {2}"
 
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:320
 #, python-brace-format
 msgid "Row #{0}: {1} is not a valid reading field. Please refer to the field description."
-msgstr "الصف رقم {0}: {1} ليس حقل قراءة صالحًا. يرجى الرجوع إلى وصف الحقل."
+msgstr "الصف #{0}: {1} ليس حقل قراءة صالحًا. يرجى الرجوع إلى وصف الحقل."
 
 #: erpnext/accounts/doctype/opening_invoice_creation_tool/opening_invoice_creation_tool.py:115
 #, python-brace-format
 msgid "Row #{0}: {1} is required to create the Opening {2} Invoices"
-msgstr "الصف رقم {0}: {1} مطلوب لإنشاء فواتير الافتتاح {2}"
+msgstr "الصف #{0}: {1} مطلوب لإنشاء فواتير الافتتاح {2}"
 
 #: erpnext/assets/doctype/asset_category/asset_category.py:89
 #, python-brace-format
 msgid ""
 "Row #{0}: {1} of {2} should be {3}. Please update the {1} or select a different "
 "account."
-msgstr "الصف رقم {0}: {1} لـ {2} يجب أن يكون {3}. يرجى تحديث {1} أو تحديد حساب مختلف."
+msgstr "الصف #{0}: {1} لـ {2} يجب أن يكون {3}. يرجى تحديث {1} أو تحديد حساب مختلف."
 
 #: erpnext/buying/utils.py:106
 #, python-brace-format
 msgid "Row #{1}: Warehouse is mandatory for stock Item {0}"
-msgstr "الصف رقم {1}: المستودع إلزامي لصنف المخزون {0}"
+msgstr "الصف #{1}: المستودع إلزامي لصنف المخزون {0}"
 
 #: erpnext/controllers/buying_controller.py:311
 #, python-brace-format
@@ -45130,7 +45122,7 @@ msgstr "الصف {0} الكمية المنتقاة أقل من الكمية ال
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1560
 #, python-brace-format
 msgid "Row {0}# Item {1} not found in 'Raw Materials Supplied' table in {2} {3}"
-msgstr "الصف {0}# لم يتم العثور على الصنف {1} في جدول 'المواد الخام الموردة' في {2} {3}"
+msgstr "الصف {0} لم يتم العثور على الصنف {1} في جدول 'المواد الخام الموردة' في {2} {3}"
 
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:273
 #, python-brace-format
@@ -45244,7 +45236,7 @@ msgstr "الصف {0}: إما مرجع صنف إشعار التسليم أو مر
 #: erpnext/controllers/taxes_and_totals.py:1329
 #, python-brace-format
 msgid "Row {0}: Exchange Rate is mandatory"
-msgstr "الصف {0}: سعر صرف إلزامي"
+msgstr "الصف {0}: سعر الصرف إلزامي"
 
 #: erpnext/assets/doctype/asset/asset.py:609
 #, python-brace-format
@@ -45291,7 +45283,7 @@ msgstr "الصف {0}: للمورد {1}، مطلوب عنوان البريد ال
 #: erpnext/projects/doctype/timesheet/timesheet.py:161
 #, python-brace-format
 msgid "Row {0}: From Time and To Time is mandatory."
-msgstr "صف {0}: (من الوقت) و (إلى وقت) تكون إلزامية."
+msgstr "الصف {0}: وقت البدء ووقت الانتهاء إلزاميان."
 
 #: erpnext/manufacturing/doctype/job_card/job_card.py:306
 #: erpnext/projects/doctype/timesheet/timesheet.py:225
@@ -45307,7 +45299,7 @@ msgstr "الصف {0}: مستودع المصدر إلزامي للتحويلات 
 #: erpnext/manufacturing/doctype/job_card/job_card.py:297
 #, python-brace-format
 msgid "Row {0}: From time must be less than to time"
-msgstr "الصف {0}: من وقت يجب أن يكون أقل من الوقت"
+msgstr "الصف {0}: يجب أن يكون وقت البدء قبل وقت الانتهاء"
 
 #: erpnext/projects/doctype/timesheet/timesheet.py:167
 #, python-brace-format
@@ -45317,7 +45309,7 @@ msgstr "صف {0}: يجب أن تكون قيمة الساعات أكبر من ا�
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:787
 #, python-brace-format
 msgid "Row {0}: Invalid reference {1}"
-msgstr "الصف {0}: مرجع غير صالحة {1}"
+msgstr "الصف {0}: مرجع غير صالح {1}"
 
 #: erpnext/controllers/taxes_and_totals.py:128
 #, python-brace-format
@@ -45364,7 +45356,7 @@ msgstr "الصف {0}: تم إنشاء قسيمة تعبئة بالفعل للص�
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:813
 #, python-brace-format
 msgid "Row {0}: Party / Account does not match with {1} / {2} in {3} {4}"
-msgstr "الصف {0}: حزب / حساب لا يتطابق مع {1} / {2} في {3} {4}"
+msgstr "الصف {0}: الطرف / الحساب لا يتطابق مع {1} / {2} في {3} {4}"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:591
 #, python-brace-format
@@ -45419,7 +45411,7 @@ msgstr "الصف {0}: يرجى ضبط طريقة الدفع في جدول الد
 #: erpnext/regional/italy/utils.py:322
 #, python-brace-format
 msgid "Row {0}: Please set the correct code on Mode of Payment {1}"
-msgstr "الصف {0}: يرجى ضبط الكود الصحيح على طريقة الدفع {1}"
+msgstr "الصف {0}: يرجى تعيين الرمز الصحيح في طريقة الدفع {1}"
 
 #: erpnext/projects/doctype/timesheet_detail/timesheet_detail.py:114
 #, python-brace-format
@@ -45975,7 +45967,7 @@ msgstr "سبق أن تم ترحيل فاتورة المبيعات {0}"
 #: erpnext/selling/doctype/sales_order/sales_order.py:587
 #, python-brace-format
 msgid "Sales Invoice {0} must be deleted before cancelling this Sales Order"
-msgstr "يجب حذف فاتورة المبيعات {0} قبل إلغاء أمر المبيعات هذا"
+msgstr "يجب حذف فاتورة المبيعات {0} قبل إلغاء أمر البيع هذا"
 
 #. Label of the sales_monthly_history (Small Text) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
@@ -46122,24 +46114,24 @@ msgstr "صنف أمر البيع"
 #. Item'
 #: erpnext/buying/doctype/purchase_order_item/purchase_order_item.json
 msgid "Sales Order Packed Item"
-msgstr "صنف معبأ من أمر المبيعات"
+msgstr "صنف معبأ من أمر البيع"
 
 #. Label of the sales_order (Link) field in DocType 'Production Plan Item
 #. Reference'
 #: erpnext/manufacturing/doctype/production_plan_item_reference/production_plan_item_reference.json
 msgid "Sales Order Reference"
-msgstr "مرجع أمر المبيعات"
+msgstr "مرجع أمر البيع"
 
 #. Label of the sales_order_schedule_section (Section Break) field in DocType
 #. 'Sales Order Item'
 #: erpnext/selling/doctype/sales_order_item/sales_order_item.json
 msgid "Sales Order Schedule"
-msgstr "جدول أوامر المبيعات"
+msgstr "جدول أوامر البيع"
 
 #. Label of the sales_order_status (Select) field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json
 msgid "Sales Order Status"
-msgstr "حالة أمر المبيعات"
+msgstr "حالة أمر البيع"
 
 #. Name of a report
 #. Label of a chart in the Selling Workspace
@@ -46152,7 +46144,7 @@ msgstr "اتجاهات أوامر البيع"
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:282
 #, python-brace-format
 msgid "Sales Order required for Item {0}"
-msgstr "طلب البيع مطلوب للصنف {0}"
+msgstr "أمر البيع مطلوب للصنف {0}"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:352
 #, python-brace-format
@@ -46160,8 +46152,8 @@ msgid ""
 "Sales Order {0} already exists against Customer's Purchase Order {1}. To allow "
 "multiple Sales Orders, Enable {2} in {3}"
 msgstr ""
-"أمر المبيعات {0} موجود بالفعل مقابل أمر شراء الزبون {1}. للسماح بأوامر مبيعات متعددة،"
-" قم بتمكين {2} في {3}"
+"أمر البيع {0} موجود بالفعل مقابل أمر شراء الزبون {1}. للسماح بأوامر مبيعات متعددة، قم "
+"بتمكين {2} في {3}"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1400
 #, python-brace-format
@@ -46194,17 +46186,17 @@ msgstr "أوامر بيع"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:343
 msgid "Sales Orders Required"
-msgstr "أوامر المبيعات مطلوبة"
+msgstr "أوامر البيع مطلوبة"
 
 #. Label of the sales_orders_to_bill (Check) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Sales Orders to Bill"
-msgstr "أوامر المبيعات إلى الفاتورة"
+msgstr "أوامر البيع إلى الفاتورة"
 
 #. Label of the sales_orders_to_deliver (Check) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Sales Orders to Deliver"
-msgstr "أوامر المبيعات المطلوب تسليمها"
+msgstr "أوامر البيع المطلوب تسليمها"
 
 #. Label of the sales_partner (Link) field in DocType 'POS Invoice'
 #. Option for the 'Applicable For' (Select) field in DocType 'Pricing Rule'
@@ -46949,7 +46941,7 @@ msgstr "اختر الصنف البديل"
 
 #: erpnext/selling/doctype/quotation/quotation.js:342
 msgid "Select Alternative Items for Sales Order"
-msgstr "حدد أصنافًا بديلة لأمر المبيعات"
+msgstr "حدد أصنافًا بديلة لأمر البيع"
 
 #: erpnext/stock/doctype/item/item.js:715
 msgid "Select Attribute Values"
@@ -47182,7 +47174,7 @@ msgid ""
 "Select a Supplier from the Default Suppliers of the items below. On selection, a "
 "Purchase Order will be made against items belonging to the selected Supplier only."
 msgstr ""
-"حدد موردًا من الموردين الافتراضيين للأصناف أدناه. عند التحديد، سيتم إجراء طلب الشراء "
+"حدد موردًا من الموردين الافتراضيين للأصناف أدناه. عند التحديد، سيتم إجراء أمر الشراء "
 "مقابل الأصناف التي تنتمي إلى المورد المحدد فقط."
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.js:161
@@ -47203,7 +47195,7 @@ msgstr "حدد فاتورة لتحميل بيانات الملخص"
 
 #: erpnext/selling/doctype/quotation/quotation.js:357
 msgid "Select an item from each set to be used in the Sales Order."
-msgstr "حدد صنفًا من كل مجموعة ليتم استخدامه في أمر المبيعات."
+msgstr "حدد صنفًا من كل مجموعة ليتم استخدامه في أمر البيع."
 
 #: erpnext/stock/doctype/item/item.js:728
 msgid "Select at least one value from each of the attributes."
@@ -47288,8 +47280,8 @@ msgid ""
 " A Production Plan can also be created manually where you can select the Items to "
 "manufacture."
 msgstr ""
-"حدد ما إذا كنت تريد الحصول على الأصناف من أمر مبيعات أو طلب مواد. الآن حدد <b>أمر "
-"المبيعات</b>.\n"
+"حدد ما إذا كنت تريد الحصول على الأصناف من أمر بيع أو طلب مواد. الآن حدد <b>أمر "
+"البيع</b>.\n"
 "يمكن أيضًا إنشاء خطة إنتاج يدويًا حيث يمكنك تحديد الأصناف المراد تصنيعها."
 
 #: erpnext/setup/doctype/holiday_list/holiday_list.js:65
@@ -47410,7 +47402,7 @@ msgstr "إعدادات البيع"
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:214
 #, python-brace-format
 msgid "Selling must be checked, if Applicable For is selected as {0}"
-msgstr "يجب أن يتم التحقق البيع، إذا تم تحديد مطبق للك {0}"
+msgstr "يجب تحديد (البيع) إذا كانت قيمة (ينطبق على) هي {0}"
 
 #. Label of the semi_finished_good__finished_good_section (Section Break) field
 #. in DocType 'Job Card'
@@ -47772,7 +47764,7 @@ msgstr "لم يتم العثور على الرقم التسلسلي {0}"
 #: erpnext/selling/page/point_of_sale/pos_controller.js:855
 #, python-brace-format
 msgid "Serial No: {0} has already been transacted into another POS Invoice."
-msgstr "الرقم التسلسلي: تم بالفعل معاملة {0} في فاتورة نقطة بيع أخرى."
+msgstr "الرقم التسلسلي {0} استُخدم بالفعل في فاتورة نقطة بيع أخرى."
 
 #: erpnext/public/js/utils/barcode_scanner.js:292
 #: erpnext/public/js/utils/serial_no_batch_selector.js:16
@@ -48059,7 +48051,7 @@ msgstr "التسلسل لقيد إهلاك الأصل (قيد اليومية)"
 
 #: erpnext/buying/doctype/supplier/supplier.py:143
 msgid "Series is mandatory"
-msgstr "الترقيم المتسلسل إلزامي"
+msgstr "السلسلة إلزامية"
 
 #. Label of the service_address (Small Text) field in DocType 'Warranty Claim'
 #: erpnext/support/doctype/warranty_claim/warranty_claim.json
@@ -48574,8 +48566,8 @@ msgid ""
 "Setting Events to {0}, since the Employee attached to the below Sales Persons does "
 "not have a User ID{1}"
 msgstr ""
-"وضع الأحداث إلى {0}، لأن الموظف المرفقة أدناه الأشخاص المبيعات لايوجد هوية المستخدم "
-"{1}"
+"تعيين الأحداث إلى {0}، لأن الموظف المرتبط بمندوبي المبيعات أدناه ليس له معرّف "
+"مستخدم{1}"
 
 #: erpnext/stock/doctype/pick_list/pick_list.js:95
 msgid "Setting Item Locations..."
@@ -48799,7 +48791,7 @@ msgstr "عنوان الشحن لا ينتمي إلى {0}"
 
 #: erpnext/accounts/doctype/shipping_rule/shipping_rule.py:129
 msgid "Shipping Address does not have country, which is required for this Shipping Rule"
-msgstr "عنوان الشحن ليس لديه بلد، وهو مطلوب لقاعدة الشحن هذه"
+msgstr "عنوان الشحن لا يتضمن البلد، وهو مطلوب لقاعدة الشحن هذه"
 
 #. Label of the shipping_amount (Currency) field in DocType 'Shipping Rule'
 #. Label of the shipping_amount (Currency) field in DocType 'Shipping Rule
@@ -49445,7 +49437,7 @@ msgstr "مستودع المصدر إلزامي للصنف {0}."
 
 #: erpnext/assets/doctype/asset_movement/asset_movement.py:85
 msgid "Source and Target Location cannot be same"
-msgstr "لا يمكن أن يكون المصدر و الموقع الهدف نفسه"
+msgstr "لا يمكن أن يتطابق الموقع المصدر والموقع الهدف"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:817
 #, python-brace-format
@@ -49454,7 +49446,7 @@ msgstr "المصدر والمستودع المستهدف لا يمكن أن يك
 
 #: erpnext/stock/dashboard/item_dashboard.js:290
 msgid "Source and target warehouse must be different"
-msgstr "ويجب أن تكون مصدر ومستودع الهدف مختلفة"
+msgstr "يجب أن يختلف المستودع المصدر عن المستودع الهدف"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:152
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:254
@@ -49717,7 +49709,7 @@ msgstr "بداية السنة"
 
 #: erpnext/accounts/report/financial_statements.py:130
 msgid "Start Year and End Year are mandatory"
-msgstr "سنة البداية وسنة الانتهاء إلزامية"
+msgstr "سنة البدء وسنة الانتهاء إلزاميتان"
 
 #. Label of the section_break_18 (Section Break) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json
@@ -49781,12 +49773,12 @@ msgstr "الحالة والمرجع"
 
 #: erpnext/projects/doctype/project/project.py:712
 msgid "Status must be Cancelled or Completed"
-msgstr "يجب إلغاء الحالة أو إكمالها"
+msgstr "يجب أن تكون الحالة (ملغى) أو (مكتمل)"
 
 #: erpnext/controllers/status_updater.py:17
 #, python-brace-format
 msgid "Status must be one of {0}"
-msgstr "يجب أن تكون حالة واحدة من {0}"
+msgstr "يجب أن تكون الحالة أحد {0}"
 
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:275
 msgid "Status set to rejected as there are one or more rejected readings."
@@ -50603,7 +50595,7 @@ msgid ""
 "Material Request for Sales Order."
 msgstr ""
 "سيتم حجز المخزون عند ترحيل <b>إشعار استلام المشتريات</b> الذي تم إنشاؤه مقابل طلب "
-"مواد لأمر المبيعات."
+"مواد لأمر البيع."
 
 #: erpnext/stock/utils.py:548
 msgid ""
@@ -51539,7 +51531,7 @@ msgstr "تاريخ فاتورة المورد"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:1750
 msgid "Supplier Invoice Date cannot be greater than Posting Date"
-msgstr "تاريخ فاتورة المورد لا يمكن أن تكون أكبر من تاريخ الإنشاء"
+msgstr "لا يمكن أن يكون تاريخ فاتورة المورد بعد تاريخ الترحيل"
 
 #. Label of the bill_no (Data) field in DocType 'Payment Entry Reference'
 #. Label of the bill_no (Data) field in DocType 'Purchase Invoice'
@@ -51714,7 +51706,7 @@ msgstr "مرجع المورد"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:1684
 msgid "Supplier Required"
-msgstr "مطلوب مورد"
+msgstr "المورد مطلوب"
 
 #. Label of the supplier_score (Data) field in DocType 'Supplier Scorecard'
 #: erpnext/buying/doctype/supplier_scorecard/supplier_scorecard.json
@@ -53135,7 +53127,7 @@ msgstr "مندوب المبيعات مرتبط بـ {0}"
 #: erpnext/stock/doctype/pick_list/pick_list.py:172
 #, python-brace-format
 msgid "The Serial No at Row #{0}: {1} is not available in warehouse {2}."
-msgstr "الرقم التسلسلي في الصف رقم {0}: {1} غير متوفر في المستودع {2}."
+msgstr "الرقم التسلسلي في الصف #{0}: {1} غير متوفر في المستودع {2}."
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:2512
 #, python-brace-format
@@ -53210,24 +53202,24 @@ msgstr "سيقوم النظام بجلب قائمة المواد الافترا�
 
 #: erpnext/crm/doctype/appointment_booking_settings/appointment_booking_settings.py:67
 msgid "The difference between from time and To Time must be a multiple of Appointment"
-msgstr "يجب أن يكون الفرق بين الوقت والوقت مضاعفاً في المواعيد"
+msgstr "يجب أن يكون الفرق بين وقت البدء ووقت الانتهاء من مضاعفات مدة الموعد"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:177
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:185
 msgid "The field Asset Account cannot be blank"
-msgstr "لا يمكن أن يكون حقل الأصول حساب فارغًا"
+msgstr "لا يمكن ترك حقل حساب الأصول فارغًا"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:192
 msgid "The field Equity/Liability Account cannot be blank"
-msgstr "لا يمكن أن يكون حساب حقوق الملكية / المسؤولية فارغًا"
+msgstr "لا يمكن ترك حقل حساب حقوق الملكية/الالتزامات فارغًا"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:173
 msgid "The field From Shareholder cannot be blank"
-msgstr "لا يمكن ترك الحقل من المساهمين فارغا"
+msgstr "لا يمكن ترك حقل (من المساهم) فارغًا"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:181
 msgid "The field To Shareholder cannot be blank"
-msgstr "لا يمكن ترك الحقل للمساهم فارغا"
+msgstr "لا يمكن ترك حقل (إلى المساهم) فارغًا"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:413
 #, python-brace-format
@@ -53236,7 +53228,7 @@ msgstr "الحقل {0} في الصف {1} غير معين"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:188
 msgid "The fields From Shareholder and To Shareholder cannot be blank"
-msgstr "لا يمكن ترك الحقول من المساهمين والمساهم فارغا"
+msgstr "لا يمكن ترك حقلَي (من المساهم) و(إلى المساهم) فارغين"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:240
 msgid "The folio numbers are not matching"
@@ -53296,7 +53288,7 @@ msgstr "الوزن الكلي للحزمة. الوزن الصافي عادة + �
 #: erpnext/setup/doctype/holiday_list/holiday_list.py:126
 #, python-brace-format
 msgid "The holiday on {0} is not between From Date and To Date"
-msgstr "عطلة على {0} ليست بين من تاريخ وإلى تاريخ"
+msgstr "العطلة في {0} ليست بين تاريخ البدء وتاريخ الانتهاء"
 
 #: erpnext/controllers/buying_controller.py:1229
 #, python-brace-format
@@ -53451,7 +53443,7 @@ msgstr "الصنف المحدد لا يمكن أن يكون دفعة"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:194
 msgid "The seller and the buyer cannot be the same"
-msgstr "البائع والمشتري لا يمكن أن يكون هو نفسه"
+msgstr "لا يمكن أن يكون البائع والمشتري الشخص نفسه"
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:175
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:187
@@ -53548,7 +53540,7 @@ msgstr "يبدو أن الملف المرفوع ليس بتنسيق MT940 صال
 
 #: erpnext/edi/doctype/code_list/code_list_import.py:48
 msgid "The uploaded file does not match the selected Code List."
-msgstr "الملف الذي تم تحميله لا يتطابق مع قائمة الرموز المحددة."
+msgstr "الملف المرفوع لا يطابق قائمة الرموز المحددة."
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.js:10
 msgid "The user cannot submit the Serial and Batch Bundle manually"
@@ -53692,7 +53684,7 @@ msgstr "يمكن أن يكون هناك شرط قاعدة شحن واحد فقط
 msgid ""
 "There is already a valid Lower Deduction Certificate {0} for Supplier {1} against "
 "category {2} for this time period."
-msgstr "توجد بالفعل شهادة خصم أقل صالحة {0} للمورد {1} مقابل الفئة {2} لهذه الفترة الزمنية."
+msgstr "توجد بالفعل شهادة استقطاع مخفّض صالحة {0} للمورد {1} في الفئة {2} لهذه الفترة."
 
 #: erpnext/subcontracting/doctype/subcontracting_bom/subcontracting_bom.py:77
 #, python-brace-format
@@ -53860,7 +53852,7 @@ msgstr "هذه هي مجموعة الزبائن الجذرية والتي لا �
 
 #: erpnext/setup/doctype/department/department.js:14
 msgid "This is a root department and cannot be edited."
-msgstr "هذا هو قسم الجذر ولا يمكن تحريره."
+msgstr "هذا قسم جذري ولا يمكن تعديله."
 
 #: erpnext/setup/doctype/item_group/item_group.js:98
 msgid "This is a root item group and cannot be edited."
@@ -53872,11 +53864,11 @@ msgstr "هذا هو المندوب المبيعات الجذرية والتي ل
 
 #: erpnext/setup/doctype/supplier_group/supplier_group.js:43
 msgid "This is a root supplier group and cannot be edited."
-msgstr "هذه مجموعة مورِّد جذر ولا يمكن تحريرها."
+msgstr "هذه مجموعة موردين جذرية ولا يمكن تعديلها."
 
 #: erpnext/setup/doctype/territory/territory.js:22
 msgid "This is a root territory and cannot be edited."
-msgstr "هذا هو الجذر الأرض والتي لا يمكن تحريرها."
+msgstr "هذا إقليم جذري ولا يمكن تعديله."
 
 #: erpnext/stock/doctype/item/item_dashboard.py:7
 #, python-brace-format
@@ -54214,7 +54206,7 @@ msgstr "سجل الدوام للمهام."
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:893
 #, python-brace-format
 msgid "Timesheet {0} cannot be invoiced in its current state"
-msgstr "لا يمكن إصدار فاتورة لجدول الدوام {0} في حالته الحالية"
+msgstr "لا يمكن فوترة سجل الدوام {0} في حالته الحالية"
 
 #. Label of the timesheet_sb (Section Break) field in DocType 'Projects
 #. Settings'
@@ -54282,7 +54274,7 @@ msgstr "تاريخ الانتهاء إلزامي"
 #: erpnext/buying/report/subcontracted_raw_materials_to_be_transferred/subcontracted_raw_materials_to_be_transferred.py:11
 #: erpnext/selling/page/sales_funnel/sales_funnel.py:15
 msgid "To Date must be greater than From Date"
-msgstr "يجب أن يكون التاريخ أكبر من تاريخ"
+msgstr "يجب أن يكون تاريخ الانتهاء بعد تاريخ البدء"
 
 #: erpnext/accounts/report/trial_balance/trial_balance.py:77
 #, python-brace-format
@@ -54527,7 +54519,7 @@ msgstr "لإلغاء فاتورة المبيعات هذه، تحتاج إلى إ
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:118
 msgid "To create a Payment Request reference document is required"
-msgstr "لإنشاء مستند مرجع طلب الدفع مطلوب"
+msgstr "لإنشاء طلب دفع، يلزم مستند مرجعي"
 
 #: erpnext/assets/doctype/asset_category/asset_category.py:110
 msgid "To enable Capital Work in Progress Accounting,"
@@ -55126,12 +55118,12 @@ msgstr "إجمالي المبلغ المدفوع"
 
 #: erpnext/controllers/accounts_controller.py:2782
 msgid "Total Payment Amount in Payment Schedule must be equal to Grand / Rounded Total"
-msgstr "يجب أن يكون إجمالي مبلغ الدفع في جدول الدفع مساويا للمجموع الكبير / المستدير"
+msgstr "يجب أن يساوي إجمالي مبلغ الدفع في جدول الدفع الإجمالي الكلي / المقرّب"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:143
 #, python-brace-format
 msgid "Total Payment Request amount cannot be greater than {0} amount"
-msgstr "لا يمكن أن يكون إجمالي مبلغ طلب الدفع أكبر من {0} المبلغ"
+msgstr "لا يمكن أن يكون إجمالي مبلغ طلبات الدفع أكبر من مبلغ {0}"
 
 #: erpnext/regional/report/irs_1099/irs_1099.py:83
 msgid "Total Payments"
@@ -55238,7 +55230,7 @@ msgstr "إجمالي مبلغ المبيعات"
 #. Label of the total_sales_amount (Currency) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json
 msgid "Total Sales Amount (via Sales Order)"
-msgstr "إجمالي مبلغ المبيعات (عبر أمر المبيعات)"
+msgstr "إجمالي مبلغ المبيعات (عبر أمر البيع)"
 
 #. Name of a report
 #: erpnext/stock/report/total_stock_summary/total_stock_summary.json
@@ -55658,7 +55650,7 @@ msgstr "نوع المعاملة"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:153
 msgid "Transaction currency must be same as Payment Gateway currency"
-msgstr "يجب أن تكون العملة المعاملة نفس العملة بوابة الدفع"
+msgstr "يجب أن تكون عملة المعاملة هي عملة بوابة الدفع نفسها"
 
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:71
 #, python-brace-format
@@ -55672,7 +55664,7 @@ msgstr "لا يمكن أن يكون تاريخ المعاملة أقدم من ت
 #: erpnext/manufacturing/doctype/job_card/job_card.py:847
 #, python-brace-format
 msgid "Transaction not allowed against stopped Work Order {0}"
-msgstr "المعاملة غير مسموح بها في مقابل أمر العمل المتوقف {0}"
+msgstr "المعاملة غير مسموح بها مقابل أمر العمل المتوقف {0}"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1235
 #, python-brace-format
@@ -56161,7 +56153,7 @@ msgstr "معامل تحويل وحدة القياس ({0} -> {1}) غير موجو
 #: erpnext/buying/utils.py:43
 #, python-brace-format
 msgid "UOM Conversion factor is required in row {0}"
-msgstr "معامل تحويل وحدة القياس مطلوب في الصف: {0}"
+msgstr "معامل تحويل وحدة القياس مطلوب في الصف {0}"
 
 #. Label of the uom_name (Data) field in DocType 'UOM'
 #: erpnext/setup/doctype/uom/uom.json
@@ -56232,8 +56224,8 @@ msgid ""
 "Unable to find exchange rate for {0} to {1} for key date {2}. Please create a "
 "Currency Exchange record manually"
 msgstr ""
-"تعذر العثور على سعر الصرف من {0} إلى {1} لتاريخ المفتاح {2}. يرجى إنشاء سجل صرف "
-"العملات يدويا"
+"تعذّر العثور على سعر الصرف من {0} إلى {1} في التاريخ {2}. يرجى إنشاء سجل سعر صرف "
+"يدويًا"
 
 #: erpnext/accounts/doctype/account_closing_balance/account_closing_balance.py:165
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:312
@@ -56242,8 +56234,8 @@ msgid ""
 "Unable to find exchange rate for {0} to {1} for key date {2}. Please create a "
 "Currency Exchange record manually."
 msgstr ""
-"تعذر العثور على سعر الصرف من {0} إلى {1} لتاريخ المفتاح {2}. يرجى إنشاء سجل صرف "
-"العملات يدويا."
+"تعذّر العثور على سعر الصرف من {0} إلى {1} في التاريخ {2}. يرجى إنشاء سجل سعر صرف "
+"يدويًا."
 
 #: erpnext/buying/doctype/supplier_scorecard/supplier_scorecard.py:78
 #, python-brace-format
@@ -56653,7 +56645,7 @@ msgstr "تحديث المبلغ المفوتر في إشعار استلام ال
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 msgid "Update Billed Amount in Sales Order"
-msgstr "تحديث مبلغ فاتورة في أمر المبيعات"
+msgstr "تحديث مبلغ فاتورة في أمر البيع"
 
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.js:42
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.js:44
@@ -56816,9 +56808,7 @@ msgstr "تحميل فواتير XML"
 msgid ""
 "Upon submission of the Sales Order, Work Order, or Production Plan, the system will "
 "automatically reserve the stock."
-msgstr ""
-"عند ترحيل أمر المبيعات أو أمر العمل أو خطة الإنتاج، سيقوم النظام تلقائيًا بحجز "
-"المخزون."
+msgstr "عند ترحيل أمر البيع أو أمر العمل أو خطة الإنتاج، سيقوم النظام تلقائيًا بحجز المخزون."
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:311
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:423
@@ -56988,7 +56978,7 @@ msgstr "منتدى المستخدمين"
 #: erpnext/setup/doctype/sales_person/sales_person.py:113
 #, python-brace-format
 msgid "User ID not set for Employee {0}"
-msgstr "هوية المستخدم لم يتم تعيين موظف ل {0}"
+msgstr "هوية المستخدم لم يتم تعيين موظف لـ {0}"
 
 #. Label of the user_remark (Small Text) field in DocType 'Journal Entry'
 #. Label of the user_remark (Small Text) field in DocType 'Journal Entry
@@ -57024,7 +57014,7 @@ msgstr ""
 #: erpnext/setup/doctype/employee/employee.py:207
 #, python-brace-format
 msgid "User {0} is already assigned to Employee {1}"
-msgstr "المستخدم {0} تم تعيينه بالفعل إلى موظف {1}"
+msgstr "المستخدم {0} مرتبط بالفعل بالموظف {1}"
 
 #: erpnext/setup/doctype/employee/employee.py:245
 #, python-brace-format
@@ -57039,7 +57029,7 @@ msgstr "المستخدم {0}: تم إزالة دور الموظف لعدم وج�
 #: erpnext/accounts/doctype/pos_opening_entry/pos_opening_entry.py:62
 #, python-brace-format
 msgid "User {} is disabled. Please select valid user/cashier"
-msgstr "المستخدم {} معطل. الرجاء تحديد مستخدم / أمين صندوق صالح"
+msgstr "المستخدم {} معطل. يرجى تحديد مستخدم / أمين صندوق صالح"
 
 #. Description of the 'Set Landed Cost Based on Purchase Invoice Rate' (Check)
 #. field in DocType 'Buying Settings'
@@ -57185,11 +57175,11 @@ msgstr "حقلا 'صالح من' و'صالح حتى' إلزاميان للترا
 
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation.py:169
 msgid "Valid till Date cannot be before Transaction Date"
-msgstr "صالح حتى التاريخ لا يمكن أن يكون قبل تاريخ المعاملة"
+msgstr "لا يمكن أن يكون تاريخ (صالح حتى) قبل تاريخ المعاملة"
 
 #: erpnext/selling/doctype/quotation/quotation.py:158
 msgid "Valid till date cannot be before transaction date"
-msgstr "صالحة حتى تاريخ لا يمكن أن يكون قبل تاريخ المعاملة"
+msgstr "لا يمكن أن يكون تاريخ (صالح حتى) قبل تاريخ المعاملة"
 
 #. Label of the validate_applied_rule (Check) field in DocType 'Pricing Rule'
 #. Label of the validate_applied_rule (Check) field in DocType 'Promotional
@@ -57521,7 +57511,7 @@ msgstr "البديل القائم على"
 
 #: erpnext/stock/doctype/item/item.py:921
 msgid "Variant Based On cannot be changed"
-msgstr "لا يمكن تغيير المتغير بناءً على"
+msgstr "لا يمكن تغيير (المتغير بناءً على)"
 
 #: erpnext/stock/doctype/item/item.js:159
 msgid "Variant Details Report"
@@ -58114,7 +58104,7 @@ msgstr "المستودع {0} لا ينتمي إلى الشركة {1}."
 #: erpnext/stock/utils.py:409
 #, python-brace-format
 msgid "Warehouse {0} does not belong to company {1}"
-msgstr "مستودع {0} لا تنتمي إلى شركة {1}"
+msgstr "المستودع {0} لا ينتمي إلى الشركة {1}"
 
 #: erpnext/stock/doctype/warehouse/warehouse.py:306
 #, python-brace-format
@@ -58124,7 +58114,7 @@ msgstr "المستودع {0} غير موجود"
 #: erpnext/manufacturing/doctype/work_order/work_order.py:237
 #, python-brace-format
 msgid "Warehouse {0} is not allowed for Sales Order {1}, it should be {2}"
-msgstr "المستودع {0} غير مسموح به لأمر المبيعات {1}، يجب أن يكون {2}"
+msgstr "المستودع {0} غير مسموح به لأمر البيع {1}، يجب أن يكون {2}"
 
 #: erpnext/controllers/stock_controller.py:774
 #, python-brace-format
@@ -58163,7 +58153,7 @@ msgstr "لا يمكن تحويل المستودعات مع المعاملات ا
 
 #: erpnext/stock/doctype/warehouse/warehouse.py:175
 msgid "Warehouses with existing transaction can not be converted to ledger."
-msgstr "المستودعات مع الصفقة الحالية لا يمكن أن يتم تحويلها إلى دفتر الأستاذ."
+msgstr "لا يمكن تحويل المستودعات التي عليها معاملات إلى غير مجموعة."
 
 #. Option for the 'Action if Same Rate is Not Maintained Throughout  Internal
 #. Transaction' (Select) field in DocType 'Accounts Settings'
@@ -58508,8 +58498,8 @@ msgid ""
 "While creating account for Child Company {0}, parent account {1} not found. Please "
 "create the parent account in corresponding COA"
 msgstr ""
-"أثناء إنشاء حساب Child Company {0}، لم يتم العثور على الحساب الرئيسي {1}. الرجاء "
-"إنشاء الحساب الرئيسي في شهادة توثيق البرامج المقابلة"
+"أثناء إنشاء حساب للشركة التابعة {0}، لم يُعثر على الحساب الرئيسي {1}. يرجى إنشاء "
+"الحساب الرئيسي في دليل الحسابات المقابل"
 
 #. Description of the 'Use Transaction Date Exchange Rate' (Check) field in
 #. DocType 'Buying Settings'
@@ -59059,7 +59049,7 @@ msgstr "سنة التخرج"
 #: erpnext/accounts/doctype/fiscal_year/fiscal_year.py:111
 #, python-brace-format
 msgid "Year start date or end date is overlapping with {0}. To avoid please set company"
-msgstr "تاريخ البدء أو تاريخ الانتهاء العام يتداخل مع {0}. لتجنب ذلك الرجاء تعيين الشركة"
+msgstr "تاريخ البدء أو تاريخ الانتهاء العام يتداخل مع {0}. لتجنب ذلك يرجى تعيين الشركة"
 
 #: erpnext/edi/doctype/code_list/code_list_import.js:29
 msgid "You are importing data for the code list:"
@@ -59183,7 +59173,7 @@ msgstr "لا يمكنك إنشاء/تعديل أي قيود محاسبية حت�
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:936
 msgid "You cannot credit and debit same account at the same time"
-msgstr "لا يمكن إعطاء الحساب قيمة مدين وقيمة دائن في نفس الوقت"
+msgstr "لا يمكنك جعل الحساب نفسه مدينًا ودائنًا في الوقت ذاته"
 
 #: erpnext/projects/doctype/project_type/project_type.py:25
 msgid "You cannot delete Project Type 'External'"
@@ -59727,8 +59717,8 @@ msgid ""
 "{0} Retain Sample is based on batch, please check Has Batch No to retain sample of "
 "item"
 msgstr ""
-"{0} يعتمد الاحتفاظ بالعينة على الدُفعة، يُرجى تحديد \"رقم الدُفعة\" للاحتفاظ بعينة من"
-" الصنف"
+"{0} يعتمد الاحتفاظ بالعينة على الدُفعة، يرجى تحديد \"رقم الدُفعة\" للاحتفاظ بعينة من "
+"الصنف"
 
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.py:461
 #, python-brace-format
@@ -59773,7 +59763,7 @@ msgstr "{0} مقابل أمر بيع {1}"
 #: erpnext/quality_management/doctype/quality_procedure/quality_procedure.py:69
 #, python-brace-format
 msgid "{0} already has a Parent Procedure {1}."
-msgstr "{0} يحتوي بالفعل على إجراء الأصل {1}."
+msgstr "{0} لديه بالفعل إجراء أصل {1}."
 
 #: erpnext/accounts/report/general_ledger/general_ledger.py:63
 #: erpnext/accounts/report/pos_register/pos_register.py:111
@@ -59789,7 +59779,7 @@ msgstr "{0} أصول لا يمكن نقلها"
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:279
 #, python-brace-format
 msgid "{0} can not be negative"
-msgstr "{0} لا يمكن أن يكون سالبا"
+msgstr "لا يمكن أن يكون {0} سالبًا"
 
 #: erpnext/accounts/doctype/cost_center_allocation/cost_center_allocation.py:136
 #, python-brace-format
@@ -59839,7 +59829,7 @@ msgstr ""
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:157
 #, python-brace-format
 msgid "{0} does not belong to Company {1}"
-msgstr "{0} لا تنتمي إلى شركة {1}"
+msgstr "{0} لا ينتمي إلى الشركة {1}"
 
 #: erpnext/controllers/accounts_controller.py:349
 #, python-brace-format
@@ -59859,7 +59849,7 @@ msgstr "تم إدخال {0} مرتين {1} في ضرائب الصنف"
 #: erpnext/accounts/utils.py:134 erpnext/projects/doctype/activity_cost/activity_cost.py:40
 #, python-brace-format
 msgid "{0} for {1}"
-msgstr "{0} ل {1}"
+msgstr "{0} لـ {1}"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:452
 #, python-brace-format
@@ -59910,7 +59900,7 @@ msgstr "{0} قيد التشغيل بالفعل لـ {1}"
 #: erpnext/controllers/accounts_controller.py:172
 #, python-brace-format
 msgid "{0} is blocked so this transaction cannot proceed"
-msgstr "تم حظر {0} حتى لا تتم متابعة هذه المعاملة"
+msgstr "{0} محظور، لذلك لا يمكن متابعة هذه المعاملة"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1133
 #, python-brace-format
@@ -59931,7 +59921,7 @@ msgstr "{0} إلزامي. ربما لم يتم إنشاء سجل صرف العم
 #: erpnext/controllers/accounts_controller.py:3166
 #, python-brace-format
 msgid "{0} is mandatory. Maybe Currency Exchange record is not created for {1} to {2}."
-msgstr "{0} إلزامي. ربما لم يتم إنشاء سجل سعر صرف العملة ل{1} إلى {2}."
+msgstr "{0} إلزامي. ربما لم يتم إنشاء سجل سعر صرف العملة لـ {1} إلى {2}."
 
 #: erpnext/selling/doctype/customer/customer.py:234
 #, python-brace-format
@@ -59941,7 +59931,7 @@ msgstr "{0} ليس حسابًا مصرفيًا للشركة"
 #: erpnext/accounts/doctype/cost_center/cost_center.py:53
 #, python-brace-format
 msgid "{0} is not a group node. Please select a group node as parent cost center"
-msgstr "{0} ليست عقدة مجموعة. يرجى تحديد عقدة المجموعة كمركز تكلفة الأصل"
+msgstr "{0} ليس عقدة مجموعة. يرجى اختيار عقدة مجموعة لتكون مركز التكلفة الأصل"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:613
 #, python-brace-format
@@ -59961,7 +59951,7 @@ msgstr "{0} لم تتم إضافته في الجدول"
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:146
 #, python-brace-format
 msgid "{0} is not enabled in {1}"
-msgstr "{0} غير ممكّن في {1}"
+msgstr "{0} غير مفعّل في {1}"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:634
 #, python-brace-format
@@ -59996,7 +59986,7 @@ msgstr "{0} أصناف منتجة"
 #: erpnext/controllers/sales_and_purchase_return.py:218
 #, python-brace-format
 msgid "{0} must be negative in return document"
-msgstr "{0} يجب أن يكون سالبة في وثيقة الارجاع"
+msgstr "يجب أن يكون {0} سالبًا في مستند المرتجع"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:2366
 #, python-brace-format
@@ -60015,7 +60005,7 @@ msgstr "{0} لم يتم العثور على الصنف {1}"
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:706
 #, python-brace-format
 msgid "{0} parameter is invalid"
-msgstr "{0} المعلمة غير صالحة"
+msgstr "المعامل {0} غير صالح"
 
 #: erpnext/accounts/report/payment_period_based_on_invoice_date/payment_period_based_on_invoice_date.py:65
 #, python-brace-format
@@ -60055,7 +60045,7 @@ msgstr "مطلوب {0} وحدة من {1} في {2} مع بُعد المخزون: 
 #: erpnext/stock/stock_ledger.py:2173
 #, python-brace-format
 msgid "{0} units of {1} needed in {2} on {3} {4} for {5} to complete this transaction."
-msgstr "{0} وحدات من {1} لازمة ل {2} في {3} {4} ل {5} لإكمال هذه المعاملة."
+msgstr "{0} وحدات من {1} لازمة لـ {2} في {3} {4} لـ {5} لإكمال هذه المعاملة."
 
 #: erpnext/stock/stock_ledger.py:2260 erpnext/stock/stock_ledger.py:2305
 #, python-brace-format
@@ -60129,7 +60119,7 @@ msgid ""
 "{0} {1} has accounting entries in currency {2} for company {3}. Please select a "
 "receivable or payable account with currency {2}."
 msgstr ""
-"{0} يحتوي {1} على إدخالات محاسبية بالعملة {2} للشركة {3}. الرجاء تحديد حساب مستحق أو "
+"{0} يحتوي {1} على إدخالات محاسبية بالعملة {2} للشركة {3}. يرجى تحديد حساب مستحق أو "
 "دائن بالعملة {2}."
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:462
@@ -60151,7 +60141,7 @@ msgstr ""
 #: erpnext/stock/doctype/material_request/material_request.py:247
 #, python-brace-format
 msgid "{0} {1} has been modified. Please refresh."
-msgstr "تم تعديل {0} {1}، يرجى تحديث الصفحة من المتصفح"
+msgstr "عُدِّل {0} {1}. يرجى تحديث الصفحة."
 
 #: erpnext/stock/doctype/material_request/material_request.py:274
 #, python-brace-format
@@ -60187,7 +60177,7 @@ msgstr "{0} {1} يتم إلغاؤه أو إيقافه"
 #: erpnext/stock/doctype/material_request/material_request.py:264
 #, python-brace-format
 msgid "{0} {1} is cancelled so the action cannot be completed"
-msgstr "{0} {1} تم إلغاؤه لذلك لا يمكن إكمال الإجراء"
+msgstr "{0} {1} ملغى، لذلك لا يمكن إكمال الإجراء"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:851
 #, python-brace-format
@@ -60212,12 +60202,12 @@ msgstr "{0} {1} قدمت الفواتير بشكل كامل"
 #: erpnext/accounts/party.py:813
 #, python-brace-format
 msgid "{0} {1} is not active"
-msgstr "{0} {1} غير نشطة"
+msgstr "{0} {1} غير نشط"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:672
 #, python-brace-format
 msgid "{0} {1} is not associated with {2} {3}"
-msgstr "{0} {1} غير مرتبط {2} {3}"
+msgstr "{0} {1} غير مرتبط بـ {2} {3}"
 
 #: erpnext/accounts/utils.py:130
 #, python-brace-format
@@ -60283,7 +60273,7 @@ msgstr "{0} {1}: الحساب {2} غير فعال"
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:292
 #, python-brace-format
 msgid "{0} {1}: Accounting Entry for {2} can only be made in currency: {3}"
-msgstr "{0} {1}: قيد محاسبي ل {2} يمكن أن يتم فقط بالعملة: {3}"
+msgstr "{0} {1}: قيد محاسبي لـ {2} يمكن أن يتم فقط بالعملة: {3}"
 
 #: erpnext/controllers/stock_controller.py:906
 #, python-brace-format
@@ -60312,12 +60302,12 @@ msgstr ""
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:144
 #, python-brace-format
 msgid "{0} {1}: Customer is required against Receivable account {2}"
-msgstr "{0} {1}: الزبون مطلوب بالمقابلة بالحساب المدين {2}"
+msgstr "{0} {1}: الزبون مطلوب مقابل حساب الذمم المدينة {2}"
 
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:166
 #, python-brace-format
 msgid "{0} {1}: Either debit or credit amount is required for {2}"
-msgstr "{0} {1}: إما مبلغ دائن أو مدين مطلوب ل{2}"
+msgstr "{0} {1}: إما مبلغ دائن أو مدين مطلوب لـ {2}"
 
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:150
 #, python-brace-format
@@ -63465,36 +63455,34 @@ msgid ""
 "Row #{0}: Cannot cancel this Manufacturing Stock Entry as quantity of Secondary Item "
 "{1} produced cannot be less than quantity delivered."
 msgstr ""
-"الصف رقم {0}: لا يمكن إلغاء قيد مخزون التصنيع هذا لأن كمية الصنف الثانوي {1} المنتجة "
-"لا يمكن أن تقل عن الكمية المسلَّمة."
+"الصف #{0}: لا يمكن إلغاء قيد مخزون التصنيع هذا لأن كمية الصنف الثانوي {1} المنتجة لا "
+"يمكن أن تقل عن الكمية المسلَّمة."
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Cannot transfer {1} {2} of Item {3}. Maximum transferable quantity is {4} "
 "{2}."
 msgstr ""
-"الصف رقم {0}: لا يمكن تحويل {1} {2} من الصنف {3}. الحد الأقصى للكمية القابلة للتحويل "
-"هو {4} {2}."
+"الصف #{0}: لا يمكن تحويل {1} {2} من الصنف {3}. الحد الأقصى للكمية القابلة للتحويل هو "
+"{4} {2}."
 
 #, python-brace-format
 msgid "Row #{0}: Finished Good Item {1} cannot be added in the Secondary Items table."
-msgstr "الصف رقم {0}: لا يمكن إضافة صنف المنتج النهائي {1} في جدول الأصناف الثانوية."
+msgstr "الصف #{0}: لا يمكن إضافة صنف المنتج النهائي {1} في جدول الأصناف الثانوية."
 
 #, python-brace-format
 msgid "Row #{0}: Finished Good reference is mandatory for Secondary Item {1}."
-msgstr "الصف رقم {0}: مرجع المنتج النهائي إلزامي للصنف الثانوي {1}."
+msgstr "الصف #{0}: مرجع المنتج النهائي إلزامي للصنف الثانوي {1}."
 
 #, python-brace-format
 msgid "Row #{0}: Item {1} has zero rate but '{2}' is not enabled."
-msgstr "الصف رقم {0}: الصنف {1} سعره صفر لكن '{2}' غير مفعّل."
+msgstr "الصف #{0}: الصنف {1} سعره صفر لكن '{2}' غير مفعّل."
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Item {1} is not part of the source manufacture entry and cannot be added to"
 " this disassembly."
-msgstr ""
-"الصف رقم {0}: الصنف {1} ليس جزءاً من قيد التصنيع المصدر ولا يمكن إضافته إلى هذا "
-"التفكيك."
+msgstr "الصف #{0}: الصنف {1} ليس جزءاً من قيد التصنيع المصدر ولا يمكن إضافته إلى هذا التفكيك."
 
 #, python-brace-format
 msgid ""
@@ -63502,38 +63490,38 @@ msgid ""
 "from the source ({3}). Do not change the UOM, conversion factor or quantity of "
 "disassembly rows."
 msgstr ""
-"الصف رقم {0}: كمية الصنف {1} ({2} بوحدة قياس المخزون) لا تطابق الكمية المشتقة من "
-"المصدر ({3}). لا تغيّر وحدة القياس أو معامل التحويل أو الكمية في صفوف التفكيك."
+"الصف #{0}: كمية الصنف {1} ({2} بوحدة قياس المخزون) لا تطابق الكمية المشتقة من المصدر "
+"({3}). لا تغيّر وحدة القياس أو معامل التحويل أو الكمية في صفوف التفكيك."
 
 #, python-brace-format
 msgid "Row #{0}: Process Loss Percentage should be less than 100% for {1} Item {2}"
-msgstr "الصف رقم {0}: يجب أن تكون نسبة فاقد العملية أقل من 100% لـ {1} الصنف {2}"
+msgstr "الصف #{0}: يجب أن تكون نسبة فاقد العملية أقل من 100% لـ {1} الصنف {2}"
 
 #, python-brace-format
 msgid "Row #{0}: Rejected Qty cannot be set for Secondary Item {1}."
-msgstr "الصف رقم {0}: لا يمكن تعيين الكمية المرفوضة للصنف الثانوي {1}."
+msgstr "الصف #{0}: لا يمكن تعيين الكمية المرفوضة للصنف الثانوي {1}."
 
 #, python-brace-format
 msgid "Row #{0}: Secondary Item Qty cannot be zero"
-msgstr "الصف رقم {0}: لا يمكن أن تكون كمية الصنف الثانوي صفراً"
+msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف الثانوي صفراً"
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Warehouse {1} does not match with the warehouse {2} in Serial and Batch "
 "Bundle {3}."
-msgstr "الصف رقم {0}: المستودع {1} لا يطابق المستودع {2} في حزمة الرقم التسلسلي والدفعة {3}."
+msgstr "الصف #{0}: المستودع {1} لا يطابق المستودع {2} في حزمة الرقم التسلسلي والدفعة {3}."
 
 #, python-brace-format
 msgid "Row #{0}: {1} account is not of type {2}"
-msgstr "الصف رقم {0}: الحساب {1} ليس من النوع {2}"
+msgstr "الصف #{0}: الحساب {1} ليس من النوع {2}"
 
 #, python-brace-format
 msgid "Row #{0}: {1} is mandatory for the Inventory Dimension {2}."
-msgstr "الصف رقم {0}: {1} إلزامي لبُعد المخزون {2}."
+msgstr "الصف #{0}: {1} إلزامي لبُعد المخزون {2}."
 
 #, python-brace-format
 msgid "Row #{0}:Quantity for Item {1} cannot be zero."
-msgstr "الصف رقم {0}: لا يمكن أن تكون كمية الصنف {1} صفراً."
+msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف {1} صفراً."
 
 #, python-brace-format
 msgid "Row #{}: Either Party ID or Party Name is required"
@@ -65396,43 +65384,43 @@ msgid ""
 "Row #{0}: % of FG Cost needs a BOM secondary item. Choose Valuation Rate or Manual "
 "for {1}."
 msgstr ""
-"الصف رقم {0}: خيار نسبة من تكلفة المنتج النهائي يتطلب صنفًا ثانويًا في قائمة المواد. "
+"الصف #{0}: خيار نسبة من تكلفة المنتج النهائي يتطلب صنفًا ثانويًا في قائمة المواد. "
 "اختر سعر التقييم أو يدوي لـ {1}."
 
 #, python-brace-format
 msgid "Row #{0}: '{1}' cannot be used to search items."
-msgstr "الصف رقم {0}: لا يمكن استخدام '{1}' للبحث عن الأصناف."
+msgstr "الصف #{0}: لا يمكن استخدام '{1}' للبحث عن الأصناف."
 
 #, python-brace-format
 msgid "Row #{0}: '{1}' does not match {2}."
-msgstr "الصف رقم {0}: '{1}' لا يطابق {2}."
+msgstr "الصف #{0}: '{1}' لا يطابق {2}."
 
 #, python-brace-format
 msgid "Row #{0}: '{1}' is not a valid field of {2}."
-msgstr "الصف رقم {0}: '{1}' ليس حقلاً صالحًا في {2}."
+msgstr "الصف #{0}: '{1}' ليس حقلاً صالحًا في {2}."
 
 #, python-brace-format
 msgid ""
 "Row #{0}: FG / Semi FG Item is required for the operation {1} as 'Track Semi Finished"
 " Goods' is enabled."
 msgstr ""
-"الصف رقم {0}: صنف المنتج النهائي / نصف المصنّع مطلوب للعملية {1} لأن خيار 'تتبع السلع"
-" نصف المصنعة' مفعّل."
+"الصف #{0}: صنف المنتج النهائي / نصف المصنّع مطلوب للعملية {1} لأن خيار 'تتبع السلع "
+"نصف المصنعة' مفعّل."
 
 #, python-brace-format
 msgid "Row #{0}: Item {1} is already added with the same Type in the Secondary Items table."
-msgstr "الصف رقم {0}: الصنف {1} مضاف بالفعل بنفس النوع في جدول الأصناف الثانوية."
+msgstr "الصف #{0}: الصنف {1} مضاف بالفعل بنفس النوع في جدول الأصناف الثانوية."
 
 #, python-brace-format
 msgid "Row #{0}: Quantity must be greater than 0 for Item {1}"
-msgstr "الصف رقم {0}: يجب أن تكون الكمية أكبر من 0 للصنف {1}"
+msgstr "الصف #{0}: يجب أن تكون الكمية أكبر من 0 للصنف {1}"
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Reading {1} {2} is not a valid number in the {3} number format. Use {4} as "
 "the decimal separator."
 msgstr ""
-"الصف رقم {0}: القراءة {1} {2} ليست رقمًا صالحًا بتنسيق الأرقام {3}. استخدم {4} كفاصل "
+"الصف #{0}: القراءة {1} {2} ليست رقمًا صالحًا بتنسيق الأرقام {3}. استخدم {4} كفاصل "
 "عشري."
 
 #, python-brace-format
@@ -65440,7 +65428,7 @@ msgid ""
 "Row #{0}: The operation {1} has 'Is Final Finished Good' checked, so its FG / Semi FG"
 " Item must be {2}."
 msgstr ""
-"الصف رقم {0}: العملية {1} محدد لها خيار 'المنتج النهائي الأخير'، لذا يجب أن يكون صنف "
+"الصف #{0}: العملية {1} محدد لها خيار 'المنتج النهائي الأخير'، لذا يجب أن يكون صنف "
 "المنتج النهائي / نصف المصنّع الخاص بها {2}."
 
 #, python-brace-format
@@ -66359,8 +66347,8 @@ msgid ""
 "Cannot find a default warehouse for item {0}. Please select one in the Update Items "
 "dialog, or set a default in the Item Master or in the Company."
 msgstr ""
-"تعذّر العثور على مستودع افتراضي للصنف {0}. يُرجى اختيار مستودع في نافذة تحديث "
-"الأصناف، أو تعيين مستودع افتراضي في بيانات الصنف أو في الشركة."
+"تعذّر العثور على مستودع افتراضي للصنف {0}. يرجى اختيار مستودع في نافذة تحديث الأصناف، "
+"أو تعيين مستودع افتراضي في بيانات الصنف أو في الشركة."
 
 #, python-brace-format
 msgid "Cannot plan {0} {1} of Item {2} against Sales Order {3}. Only {4} {1} is left to plan."
@@ -66466,7 +66454,7 @@ msgid ""
 "Completed, Process Loss or Pending Qty is required for Job Card {0}, please start and"
 " complete the job card before submission"
 msgstr ""
-"الكمية المكتملة أو فاقد العملية أو الكمية المعلقة مطلوبة لبطاقة العمل {0}، يُرجى بدء "
+"الكمية المكتملة أو فاقد العملية أو الكمية المعلقة مطلوبة لبطاقة العمل {0}، يرجى بدء "
 "بطاقة العمل وإكمالها قبل الترحيل"
 
 #, python-brace-format
@@ -66499,7 +66487,7 @@ msgid "Convert to Sub Assembly"
 msgstr "تحويل إلى تجميع فرعي"
 
 msgid "Could not download the statement. Please try again."
-msgstr "تعذّر تنزيل الكشف. يُرجى المحاولة مرة أخرى."
+msgstr "تعذّر تنزيل الكشف. يرجى المحاولة مرة أخرى."
 
 msgid "Create Asset Maintenance"
 msgstr "إنشاء صيانة أصل"
@@ -67193,7 +67181,7 @@ msgid ""
 "No warehouse found for company {0}. Please set a Default Warehouse in Item Defaults "
 "or Company."
 msgstr ""
-"لم يُعثر على مستودع للشركة {0}. يُرجى تعيين مستودع افتراضي في الإعدادات الافتراضية "
+"لم يُعثر على مستودع للشركة {0}. يرجى تعيين مستودع افتراضي في الإعدادات الافتراضية "
 "للصنف أو في الشركة."
 
 #, python-brace-format
@@ -67349,7 +67337,7 @@ msgid ""
 "Opening stock creation has been queued and will be created in the background. Please "
 "check the Stock Reconciliation after some time."
 msgstr ""
-"أُدرج إنشاء مخزون أول المدة في قائمة الانتظار وسيُنشأ في الخلفية. يُرجى مراجعة جرد "
+"أُدرج إنشاء مخزون أول المدة في قائمة الانتظار وسيُنشأ في الخلفية. يرجى مراجعة جرد "
 "المخزون بعد قليل."
 
 msgid "Opens a POS shift with the cash in the drawer."
@@ -67441,40 +67429,40 @@ msgid ""
 "Please add at least one row in Item Defaults with a Company before setting opening "
 "stock."
 msgstr ""
-"يُرجى إضافة صف واحد على الأقل في الإعدادات الافتراضية للصنف مع شركة قبل تعيين مخزون "
+"يرجى إضافة صف واحد على الأقل في الإعدادات الافتراضية للصنف مع شركة قبل تعيين مخزون "
 "أول المدة."
 
 msgid "Please contact any of the following users for this transaction."
-msgstr "يُرجى التواصل مع أي من المستخدمين التاليين بشأن هذه المعاملة."
+msgstr "يرجى التواصل مع أي من المستخدمين التاليين بشأن هذه المعاملة."
 
 msgid "Please enter a valid date for when your financial year begins."
-msgstr "يُرجى إدخال تاريخ صالح لبداية سنتك المالية."
+msgstr "يرجى إدخال تاريخ صالح لبداية سنتك المالية."
 
 msgid "Please pick a company name other than Company."
-msgstr "يُرجى اختيار اسم شركة غير Company."
+msgstr "يرجى اختيار اسم شركة غير Company."
 
 msgid "Please select Sample Retention Warehouse in Company first"
-msgstr "يُرجى اختيار مستودع الاحتفاظ بالعينات في الشركة أولًا"
+msgstr "يرجى اختيار مستودع الاحتفاظ بالعينات في الشركة أولًا"
 
 msgid "Please select rows to create GL Reposting Entries"
-msgstr "يُرجى اختيار صفوف لإنشاء قيود إعادة ترحيل دفتر الأستاذ العام"
+msgstr "يرجى اختيار صفوف لإنشاء قيود إعادة ترحيل دفتر الأستاذ العام"
 
 #, python-brace-format
 msgid "Please select rows to create {0}"
-msgstr "يُرجى اختيار صفوف لإنشاء {0}"
+msgstr "يرجى اختيار صفوف لإنشاء {0}"
 
 #, python-brace-format
 msgid ""
 "Please set a Temporary Opening account for company {0} to create an Opening Stock "
 "reconciliation."
-msgstr "يُرجى تعيين حساب افتتاحي مؤقت للشركة {0} لإنشاء جرد مخزون أول المدة."
+msgstr "يرجى تعيين حساب افتتاحي مؤقت للشركة {0} لإنشاء جرد مخزون أول المدة."
 
 msgid "Please set company on the Document before requesting for invoices."
-msgstr "يُرجى تعيين الشركة في المستند قبل طلب الفواتير."
+msgstr "يرجى تعيين الشركة في المستند قبل طلب الفواتير."
 
 #, python-brace-format
 msgid "Please set {0} in Company {1} to retain samples."
-msgstr "يُرجى تعيين {0} في الشركة {1} للاحتفاظ بالعينات."
+msgstr "يرجى تعيين {0} في الشركة {1} للاحتفاظ بالعينات."
 
 msgid "Points a customer earned or spent under a loyalty program."
 msgstr "نقاط اكتسبها زبون أو أنفقها ضمن برنامج ولاء."
@@ -67699,20 +67687,18 @@ msgid ""
 "Row #{0}: % of Component Cost needs a BOM secondary item. Choose Valuation Rate or "
 "Manual for {1}."
 msgstr ""
-"الصف رقم {0}: تتطلب «% من تكلفة المكوّن» صنفًا ثانويًا في قائمة المواد. اختر سعر "
-"التقييم أو يدوي لـ {1}."
+"الصف #{0}: تتطلب «% من تكلفة المكوّن» صنفًا ثانويًا في قائمة المواد. اختر سعر التقييم "
+"أو يدوي لـ {1}."
 
 #, python-brace-format
 msgid "Row #{0}: Cannot return {1} of Batch {2}, only {3} was delivered and not returned yet."
-msgstr ""
-"الصف رقم {0}: لا يمكن إرجاع {1} من الدفعة {2}، إذ لم يُسلَّم منها إلا {3} ولم يُرجع "
-"بعد."
+msgstr "الصف #{0}: لا يمكن إرجاع {1} من الدفعة {2}، إذ لم يُسلَّم منها إلا {3} ولم يُرجع بعد."
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Company {1} does not match with the company {2} in Serial and Batch Bundle "
 "{3}."
-msgstr "الصف رقم {0}: الشركة {1} لا تطابق الشركة {2} في حزمة الرقم التسلسلي والدفعة {3}."
+msgstr "الصف #{0}: الشركة {1} لا تطابق الشركة {2} في حزمة الرقم التسلسلي والدفعة {3}."
 
 #, python-brace-format
 msgid ""
@@ -67720,23 +67706,23 @@ msgid ""
 "reserved against Sales Order {2}. Reserve the produced Serial Nos from the Sales "
 "Order."
 msgstr ""
-"الصف رقم {0}: تسليم الصنف {1} مضمون بالأرقام التسلسلية المنتجة، لكن لا يوجد رقم "
-"تسلسلي محجوز مقابل أمر البيع {2}. احجز الأرقام التسلسلية المنتجة من أمر البيع."
+"الصف #{0}: تسليم الصنف {1} مضمون بالأرقام التسلسلية المنتجة، لكن لا يوجد رقم تسلسلي "
+"محجوز مقابل أمر البيع {2}. احجز الأرقام التسلسلية المنتجة من أمر البيع."
 
 #, python-brace-format
 msgid "Row #{0}: Item {1} has Operation {2}. Set a Routing to create BOMs with operations."
-msgstr "الصف رقم {0}: للصنف {1} العملية {2}. عيّن توجيهًا لإنشاء قوائم مواد بعمليات."
+msgstr "الصف #{0}: للصنف {1} العملية {2}. عيّن توجيهًا لإنشاء قوائم مواد بعمليات."
 
 #, python-brace-format
 msgid "Row #{0}: Planned Qty must be greater than 0 for Item {1}."
-msgstr "الصف رقم {0}: يجب أن تكون الكمية المخططة أكبر من 0 للصنف {1}."
+msgstr "الصف #{0}: يجب أن تكون الكمية المخططة أكبر من 0 للصنف {1}."
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Serial No {1} is not reserved against Sales Order {2}. Deliver only the "
 "Serial Nos produced and reserved for it."
 msgstr ""
-"الصف رقم {0}: الرقم التسلسلي {1} غير محجوز مقابل أمر البيع {2}. سلّم فقط الأرقام "
+"الصف #{0}: الرقم التسلسلي {1} غير محجوز مقابل أمر البيع {2}. سلّم فقط الأرقام "
 "التسلسلية المنتجة والمحجوزة له."
 
 #, python-brace-format
@@ -67744,14 +67730,14 @@ msgid ""
 "Row #{0}: Stock cannot be reserved for the Item {1} as its delivery is ensured based "
 "on the produced Serial Nos. The Work Order will reserve them on manufacture."
 msgstr ""
-"الصف رقم {0}: لا يمكن حجز المخزون للصنف {1} لأن تسليمه مضمون بناءً على الأرقام "
-"التسلسلية المنتجة. سيحجزها أمر العمل عند التصنيع."
+"الصف #{0}: لا يمكن حجز المخزون للصنف {1} لأن تسليمه مضمون بناءً على الأرقام التسلسلية "
+"المنتجة. سيحجزها أمر العمل عند التصنيع."
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Target Warehouse {1} must be a Transit warehouse when Add to Transit is "
 "enabled."
-msgstr "الصف رقم {0}: يجب أن يكون المستودع الهدف {1} مستودع عبور عند تفعيل الإضافة إلى العبور."
+msgstr "الصف #{0}: يجب أن يكون المستودع الهدف {1} مستودع عبور عند تفعيل الإضافة إلى العبور."
 
 #, python-brace-format
 msgid ""
@@ -68584,7 +68570,7 @@ msgstr "{0} في {1}"
 
 #, python-brace-format
 msgid "{0} is both a finished good serial no and batch no in {1}, please specify which one"
-msgstr "{0} رقم تسلسلي ورقم دفعة لمنتج نهائي معًا في {1}، يُرجى تحديد أيهما"
+msgstr "{0} رقم تسلسلي ورقم دفعة لمنتج نهائي معًا في {1}، يرجى تحديد أيهما"
 
 #, python-brace-format
 msgid "{0} is not a child table"
@@ -68667,8 +68653,8 @@ msgid ""
 "Cannot create Intercompany {0}. All items in the source {1} have already been fully "
 "ordered. Please check the existing linked {2}s."
 msgstr ""
-"لا يمكن إنشاء {0} بين الشركات. جميع الأصناف في {1} المصدر طُلبت بالكامل بالفعل. يُرجى"
-" مراجعة {2} المرتبطة الموجودة."
+"لا يمكن إنشاء {0} بين الشركات. جميع الأصناف في {1} المصدر طُلبت بالكامل بالفعل. يرجى "
+"مراجعة {2} المرتبطة الموجودة."
 
 #, python-brace-format
 msgid "Cannot create a Subcontracting Order against Purchase Order {0} because it is {1}."
@@ -68679,8 +68665,8 @@ msgid ""
 "Cannot create recurring document: no exchange rate found for {0} to {1} on {2}. "
 "Please create a Currency Exchange record."
 msgstr ""
-"لا يمكن إنشاء المستند المتكرر: لم يُعثر على سعر صرف من {0} إلى {1} في {2}. يُرجى "
-"إنشاء سجل سعر صرف عملة."
+"لا يمكن إنشاء المستند المتكرر: لم يُعثر على سعر صرف من {0} إلى {1} في {2}. يرجى إنشاء "
+"سجل سعر صرف عملة."
 
 #, python-brace-format
 msgid "Cannot log time against cancelled Tasks: {0}"
@@ -68770,7 +68756,7 @@ msgstr "دمج الصفوف ذات رأس الحساب نفسه في دفتر ا
 
 #, python-brace-format
 msgid "Multiple {0} records match {1}. Please select the Party ID."
-msgstr "عدة سجلات {0} تطابق {1}. يُرجى اختيار معرّف الطرف."
+msgstr "عدة سجلات {0} تطابق {1}. يرجى اختيار معرّف الطرف."
 
 msgid ""
 "Must be positive. If the unit rate would change the opening amount through rounding, "
@@ -68787,7 +68773,7 @@ msgid ""
 "No active Subcontracting BOM found for Finished Good {0}. Please select the Service "
 "Item manually for these rows."
 msgstr ""
-"لم يُعثر على قائمة مواد تعاقد من الباطن نشطة للمنتج النهائي {0}. يُرجى اختيار صنف "
+"لم يُعثر على قائمة مواد تعاقد من الباطن نشطة للمنتج النهائي {0}. يرجى اختيار صنف "
 "الخدمة يدويًا لهذه الصفوف."
 
 #, python-brace-format
@@ -68808,7 +68794,7 @@ msgstr "أُضيفت العملية {0} عدة مرات في أمر العمل {
 msgid ""
 "Operation {0} is added multiple times in the work order {1}. Please select the "
 "operation row."
-msgstr "أُضيفت العملية {0} عدة مرات في أمر العمل {1}. يُرجى اختيار صف العملية."
+msgstr "أُضيفت العملية {0} عدة مرات في أمر العمل {1}. يرجى اختيار صف العملية."
 
 #, python-brace-format
 msgid "Original Quantity: {0}"
@@ -68835,43 +68821,43 @@ msgstr "المشروع {0} مكتمل بنسبة {1} فقط. أكمل مهامه
 
 #, python-brace-format
 msgid "Row # {0}: Cannot return {1}, only {2} {3} of its component {4} is left to return"
-msgstr "الصف رقم {0}: لا يمكن إرجاع {1}، إذ لم يتبقَّ للإرجاع إلا {2} {3} من مكوّنه {4}"
+msgstr "الصف #{0}: لا يمكن إرجاع {1}، إذ لم يتبقَّ للإرجاع إلا {2} {3} من مكوّنه {4}"
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Cannot change the UOM or conversion factor of Item {1} after part of it was"
 " received or delivered."
 msgstr ""
-"الصف رقم {0}: لا يمكن تغيير وحدة القياس أو معامل التحويل للصنف {1} بعد استلام جزء منه"
-" أو تسليمه."
+"الصف #{0}: لا يمكن تغيير وحدة القياس أو معامل التحويل للصنف {1} بعد استلام جزء منه أو "
+"تسليمه."
 
 #, python-brace-format
 msgid "Row #{0}: Item {1} does not match the item of its schedule row"
-msgstr "الصف رقم {0}: الصنف {1} لا يطابق صنف صف الجدول الخاص به"
+msgstr "الصف #{0}: الصنف {1} لا يطابق صنف صف الجدول الخاص به"
 
 #, python-brace-format
 msgid ""
 "Row #{0}: Item {1} must be a stock item with Supply Raw Materials for Purchase "
 "enabled for a Subcontracting Material Request"
 msgstr ""
-"الصف رقم {0}: يجب أن يكون الصنف {1} صنفًا مخزنيًا مع تفعيل «توريد المواد الخام "
-"للشراء» لطلب مواد تعاقد من الباطن"
+"الصف #{0}: يجب أن يكون الصنف {1} صنفًا مخزنيًا مع تفعيل «توريد المواد الخام للشراء» "
+"لطلب مواد تعاقد من الباطن"
 
 #, python-brace-format
 msgid "Row #{0}: Objective {1} is not part of Quality Goal {2}"
-msgstr "الصف رقم {0}: الهدف {1} ليس جزءًا من هدف الجودة {2}"
+msgstr "الصف #{0}: الهدف {1} ليس جزءًا من هدف الجودة {2}"
 
 #, python-brace-format
 msgid "Row #{0}: Parameter {1} is already added"
-msgstr "الصف رقم {0}: المعيار {1} مضاف بالفعل"
+msgstr "الصف #{0}: المعيار {1} مضاف بالفعل"
 
 #, python-brace-format
 msgid "Row #{0}: Parameter {1} is not part of Quality Feedback Template {2}"
-msgstr "الصف رقم {0}: المعيار {1} ليس جزءًا من قالب ملاحظات الجودة {2}"
+msgstr "الصف #{0}: المعيار {1} ليس جزءًا من قالب ملاحظات الجودة {2}"
 
 #, python-brace-format
 msgid "Row #{0}: Quantity must be a positive number"
-msgstr "الصف رقم {0}: يجب أن تكون الكمية رقمًا موجبًا"
+msgstr "الصف #{0}: يجب أن تكون الكمية رقمًا موجبًا"
 
 #, python-brace-format
 msgid "Row {0} is not part of Request for Quotation {1}."
@@ -83741,7 +83727,7 @@ msgstr ""
 
 #, python-brace-format
 msgid "Row {0}# Item {1} cannot be transferred more than {2} against {3} {4}"
-msgstr "الصف {0}#: لا يمكن نقل الصنف {1} بأكثر من {2} مقابل {3} {4}"
+msgstr "الصف {0}: لا يمكن نقل الصنف {1} بأكثر من {2} مقابل {3} {4}"
 
 #, python-brace-format
 msgid "Row {0}: Account {1} is a Group Account"
