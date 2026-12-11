@@ -571,7 +571,7 @@ msgstr "إجراء"
 
 #: hrms/hr/doctype/attendance_request/attendance_warnings.html:8
 msgid "Action on Submission"
-msgstr "الإجراء عند الإرسال"
+msgstr "الإجراء عند الاعتماد"
 
 #: frontend/src/components/WorkflowActionSheet.vue:19
 #: hrms/hr/doctype/interview/interview.js:36
@@ -836,7 +836,7 @@ msgstr "جميع الوظائف"
 
 #: hrms/hr/doctype/full_and_final_statement/full_and_final_statement.py:66
 msgid "All allocated assets should be returned before submission"
-msgstr "يجب إرجاع جميع الأصول المخصصة قبل الإرسال"
+msgstr "يجب إرجاع جميع الأصول المخصصة قبل الاعتماد"
 
 #: hrms/hr/doctype/employee_onboarding/employee_onboarding.py:48
 msgid "All the mandatory tasks for employee creation are not completed yet."
@@ -1284,7 +1284,7 @@ msgstr "تطبيق"
 #. Description of a DocType
 #: hrms/hr/doctype/leave_application/leave_application.json
 msgid "Apply / Approve Leaves"
-msgstr "طلب / اعتماد الإجازات"
+msgstr "طلب الإجازات / الموافقة عليها"
 
 #: frontend/src/components/ListFiltersActionSheet.vue:83
 msgid "Apply Filters"
@@ -1452,12 +1452,12 @@ msgstr "حالة الموافقة"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.py:118
 msgid "Approval Status must be 'Approved' or 'Rejected'"
-msgstr "يجب أن تكون حالة الاعتماد 'معتمد' أو 'مرفوض'"
+msgstr "يجب أن تكون حالة الموافقة 'موافق عليه' أو 'مرفوض'"
 
 #: frontend/src/components/RequestActionSheet.vue:108
 #: hrms/hr/doctype/shift_assignment_tool/shift_assignment_tool.js:119
 msgid "Approve"
-msgstr "اعتماد"
+msgstr "موافقة"
 
 #. Option for the 'Approval Status' (Select) field in DocType 'Expense Claim'
 #. Option for the 'Status' (Select) field in DocType 'Leave Application'
@@ -1467,7 +1467,7 @@ msgstr "اعتماد"
 #: hrms/hr/doctype/leave_application/leave_application.json
 #: hrms/hr/doctype/shift_request/shift_request.json
 msgid "Approved"
-msgstr "معتمد"
+msgstr "موافق عليه"
 
 #. Label of the approver (Link) field in DocType 'Department Approver'
 #. Label of the approver (Link) field in DocType 'Shift Assignment Tool'
@@ -1738,7 +1738,7 @@ msgstr "تم وضع علامة على الحضور للموظف {0} للتوار
 
 #: hrms/hr/doctype/attendance_request/attendance_warnings.html:2
 msgid "Attendance for the following dates will be skipped/overwritten on submission"
-msgstr "سيتم تخطي الحضور في التواريخ التالية أو استبداله عند الإرسال"
+msgstr "سيتم تخطي الحضور في التواريخ التالية أو استبداله عند الاعتماد"
 
 #: hrms/hr/doctype/attendance/attendance_list.js:95
 #, python-brace-format
@@ -1769,12 +1769,12 @@ msgstr "تم تسجيل الحضور بنجاح"
 #: hrms/hr/doctype/attendance_request/attendance_request.py:132
 #, python-brace-format
 msgid "Attendance not submitted for {0} as it is a Holiday."
-msgstr "لم يُرسَل الحضور ليوم {0} لأنه عطلة."
+msgstr "لم يُعتمَد الحضور ليوم {0} لأنه عطلة."
 
 #: hrms/hr/doctype/attendance_request/attendance_request.py:141
 #, python-brace-format
 msgid "Attendance not submitted for {0} as {1} is on leave."
-msgstr "لم يُرسَل الحضور ليوم {0} لأن {1} في إجازة."
+msgstr "لم يُعتمَد الحضور ليوم {0} لأن {1} في إجازة."
 
 #. Description of the 'Process Attendance After' (Date) field in DocType
 #. 'Shift
@@ -2240,12 +2240,12 @@ msgstr "لا يمكن تسجيل الحضور لموظف غير نشط {0}"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:62
 msgid "Cannot submit. Attendance is not marked for some employees."
-msgstr "لا يمكن الإرسال. لم يُسجَّل الحضور لبعض الموظفين."
+msgstr "لا يمكن الاعتماد. لم يُسجَّل الحضور لبعض الموظفين."
 
 #: hrms/hr/doctype/leave_allocation/leave_allocation.py:140
 #, python-brace-format
 msgid "Cannot update allocation for {0} after submission"
-msgstr "لا يمكن تحديث التخصيص لـ {0} بعد الإرسال"
+msgstr "لا يمكن تحديث التخصيص لـ {0} بعد الاعتماد"
 
 #: hrms/hr/doctype/goal/goal_list.js:101
 msgid "Cannot update status of Goal groups"
@@ -2863,7 +2863,7 @@ msgstr "تفاصيل التكلفة"
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1489
 #, python-brace-format
 msgid "Could not submit some Salary Slips: {}"
-msgstr "تعذّر إرسال بعض قسائم الرواتب: {}"
+msgstr "تعذّر اعتماد بعض قسائم الرواتب: {}"
 
 #: hrms/hr/doctype/goal/goal_tree.js:292
 msgid "Could not update Goal"
@@ -4768,7 +4768,7 @@ msgstr "تفاصيل ترقية الموظف"
 
 #: hrms/hr/doctype/employee_promotion/employee_promotion.py:20
 msgid "Employee Promotion cannot be submitted before Promotion Date"
-msgstr "لا يمكن إرسال ترقية الموظف قبل تاريخ الترقية"
+msgstr "لا يمكن اعتماد ترقية الموظف قبل تاريخ الترقية"
 
 #. Name of a DocType
 #: hrms/hr/doctype/employee_property_history/employee_property_history.json
@@ -4917,7 +4917,7 @@ msgstr "تفاصيل نقل الموظف"
 
 #: hrms/hr/doctype/employee_transfer/employee_transfer.py:17
 msgid "Employee Transfer cannot be submitted before Transfer Date"
-msgstr "لا يمكن إرسال نقل الموظف قبل تاريخ النقل"
+msgstr "لا يمكن اعتماد نقل الموظف قبل تاريخ النقل"
 
 #: hrms/hr/doctype/hr_settings/hr_settings.js:27
 msgid ""
@@ -5736,7 +5736,7 @@ msgstr "فشل"
 #: hrms/hr/utils.py:843
 #, python-brace-format
 msgid "Failed to create/submit {0} for employees:"
-msgstr "تعذّر إنشاء {0} أو إرساله للموظفين:"
+msgstr "تعذّر إنشاء {0} أو اعتماده للموظفين:"
 
 #: hrms/overrides/company.py:36
 #, python-brace-format
@@ -5760,7 +5760,7 @@ msgstr "فشل في إعداد الإعدادات الافتراضية للبل�
 
 #: hrms/hr/doctype/leave_policy_assignment/leave_policy_assignment.py:332
 msgid "Failed to submit some leave policy assignments:"
-msgstr "تعذّر إرسال بعض تعيينات سياسة الإجازات:"
+msgstr "تعذّر اعتماد بعض تعيينات سياسة الإجازات:"
 
 #: hrms/hr/doctype/interview/interview.py:205
 msgid "Failed to update the Job Applicant status"
@@ -7104,7 +7104,7 @@ msgid ""
 "about the error on this Payroll Entry and revert to the Submitted status"
 msgstr ""
 "في حالة حدوث أي خطأ أثناء هذه العملية في الخلفية، سيضيف النظام تعليقًا حول الخطأ في "
-"قيد الرواتب هذا ويعود إلى حالة \"مُرحَّل\""
+"قيد الرواتب هذا ويعود إلى حالة \"مُعتمَد\""
 
 #. Option for the 'Status' (Select) field in DocType 'Shift Assignment'
 #. Option for the 'Status' (Select) field in DocType 'Shift Assignment Tool'
@@ -8311,7 +8311,7 @@ msgstr "إجازة من دون راتب"
 #: hrms/payroll/doctype/salary_slip/salary_slip.py:480
 #, python-brace-format
 msgid "Leave Without Pay does not match with approved {} records"
-msgstr "لا تتطابق الإجازة بدون أجر مع سجلات {} المعتمدة"
+msgstr "لا تتطابق الإجازة بدون أجر مع سجلات {} الموافق عليها"
 
 #: hrms/hr/doctype/leave_ledger_entry/leave_ledger_entry.py:54
 #, python-brace-format
@@ -9368,8 +9368,8 @@ msgid ""
 "No salary slip found to submit for the above selected criteria OR salary slip already"
 " submitted"
 msgstr ""
-"لم يتم العثور على قسيمة راتب لإرسالها وفق المعايير المحددة أعلاه، أو أن قسيمة الراتب "
-"أُرسلت بالفعل"
+"لم يتم العثور على قسيمة راتب لاعتمادها وفق المعايير المحددة أعلاه، أو أن قسيمة الراتب "
+"اعتُمدت بالفعل"
 
 #: frontend/src/views/salary_slip/Dashboard.vue:50
 msgid "No salary slips found"
@@ -9638,12 +9638,12 @@ msgstr "لا يمكن الموافقة على هذا الطلب إلا للمخ�
 
 #: hrms/hr/doctype/exit_interview/exit_interview.py:45
 msgid "Only Completed documents can be submitted"
-msgstr "لا يمكن إرسال سوى المستندات المكتملة"
+msgstr "لا يمكن اعتماد سوى المستندات المكتملة"
 
 #: hrms/hr/doctype/employee_grievance/employee_grievance.py:13
 #, python-brace-format
 msgid "Only Employee Grievance with status {0} or {1} can be submitted"
-msgstr "لا يمكن إرسال شكوى الموظف إلا إذا كانت حالتها {0} أو {1}"
+msgstr "لا يمكن اعتماد شكوى الموظف إلا إذا كانت حالتها {0} أو {1}"
 
 #: hrms/hr/doctype/interview/interview.py:322
 msgid "Only Interviewer Are allowed to submit Interview Feedback"
@@ -9651,15 +9651,15 @@ msgstr "لا يُسمح بإرسال ملاحظات المقابلة إلا لل
 
 #: hrms/hr/doctype/interview/interview.py:26
 msgid "Only Interviews with Cleared or Rejected status can be submitted."
-msgstr "لا يمكن إرسال المقابلة إلا إذا كانت حالتها 'مقبولة' أو 'مرفوضة'."
+msgstr "لا يمكن اعتماد المقابلة إلا إذا كانت حالتها 'مقبولة' أو 'مرفوضة'."
 
 #: hrms/hr/doctype/leave_application/leave_application.py:103
 msgid "Only Leave Applications with status 'Approved' and 'Rejected' can be submitted"
-msgstr "لا يمكن إرسال طلب الإجازة إلا إذا كانت حالته 'معتمدة' أو 'مرفوضة'"
+msgstr "لا يمكن اعتماد طلب الإجازة إلا إذا كانت حالته 'موافق عليه' أو 'مرفوض'"
 
 #: hrms/hr/doctype/shift_request/shift_request.py:36
 msgid "Only Shift Request with status 'Approved' and 'Rejected' can be submitted"
-msgstr "لا يمكن إرسال طلب الوردية إلا إذا كانت حالته 'معتمدة' أو 'مرفوضة'"
+msgstr "لا يمكن اعتماد طلب الوردية إلا إذا كانت حالته 'موافق عليه' أو 'مرفوض'"
 
 #. Label of the only_tax_impact (Check) field in DocType 'Salary Component'
 #: hrms/payroll/doctype/salary_component/salary_component.json
@@ -9996,7 +9996,7 @@ msgstr "حساب الذمم الدائنة"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.py:110
 msgid "Payable Account is mandatory to submit an Expense Claim"
-msgstr "حساب الذمم الدائنة إلزامي لإرسال مطالبة المصروفات"
+msgstr "حساب الذمم الدائنة إلزامي لاعتماد مطالبة المصروفات"
 
 #. Label of the section_break_8 (Section Break) field in DocType 'Full and
 #. Final Statement'
@@ -10288,7 +10288,7 @@ msgstr "إلغاء {0} بشكل دائم"
 #: frontend/src/components/FormView.vue:255
 #, python-brace-format
 msgid "Permanently submit {0}"
-msgstr "إرسال {0} نهائيًا"
+msgstr "اعتماد {0} نهائيًا"
 
 #. Label of the phone_number (Data) field in DocType 'Job Applicant'
 #: hrms/hr/doctype/job_applicant/job_applicant.json
@@ -10588,7 +10588,7 @@ msgstr "يرجى تحديد {0} و{1} (إن وجد)، لحساب الضريبة 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:157
 #, python-brace-format
 msgid "Please submit the {0} before marking the cycle as Completed"
-msgstr "يرجى إرسال {0} قبل تحديد الدورة على أنها مكتملة"
+msgstr "يرجى اعتماد {0} قبل تحديد الدورة على أنها مكتملة"
 
 #: hrms/templates/emails/training_event.html:13
 msgid "Please update your status for this training event"
@@ -11847,7 +11847,7 @@ msgstr "تم إنشاء قسيمة راتب الموظف {0} بالفعل لسج
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:296
 msgid "Salary Slip submission is queued. It may take a few minutes"
-msgstr "أُضيف إرسال قسائم الرواتب إلى قائمة الانتظار. قد يستغرق ذلك بضع دقائق"
+msgstr "أُضيف اعتماد قسائم الرواتب إلى قائمة الانتظار. قد يستغرق ذلك بضع دقائق"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1414
 #, python-brace-format
@@ -11872,7 +11872,7 @@ msgstr "تم إنشاء قسائم الرواتب"
 #. Entry'
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.json
 msgid "Salary Slips Submitted"
-msgstr "تم إرسال قسائم الرواتب"
+msgstr "تم اعتماد قسائم الرواتب"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1456
 #, python-brace-format
@@ -11884,7 +11884,7 @@ msgstr "قسائم الرواتب موجودة بالفعل للموظفين {}�
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1481
 #, python-brace-format
 msgid "Salary Slips submitted for period from {0} to {1}"
-msgstr "تم إرسال قسائم الرواتب للفترة من {0} إلى {1}"
+msgstr "تم اعتماد قسائم الرواتب للفترة من {0} إلى {1}"
 
 #. Label of the salary_structure (Link) field in DocType 'Bulk Salary
 #. Structure
@@ -11925,7 +11925,7 @@ msgstr "هيكل الراتب مفقود"
 #: hrms/regional/india/utils.py:29
 #, python-brace-format
 msgid "Salary Structure must be submitted before submission of {0}"
-msgstr "يجب إرسال هيكل الراتب قبل إرسال {0}"
+msgstr "يجب اعتماد هيكل الراتب قبل اعتماد {0}"
 
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:350
 #, python-brace-format
@@ -12005,14 +12005,14 @@ msgstr "تم إدخال نفس الشركة أكثر من مره"
 
 #: frontend/src/components/ExpenseItems.vue:23 frontend/src/components/ExpensesTable.vue:42
 msgid "Sanctioned"
-msgstr "معتمد"
+msgstr "موافق عليه"
 
 #. Label of the sanctioned_amount (Currency) field in DocType 'Expense Claim
 #. Detail'
 #: hrms/hr/doctype/expense_claim_detail/expense_claim_detail.json
 #: hrms/hr/report/unpaid_expense_claim/unpaid_expense_claim.py:21
 msgid "Sanctioned Amount"
-msgstr "المبلغ المعتمد"
+msgstr "المبلغ الموافق عليه"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.py:376
 #, python-brace-format
@@ -12405,7 +12405,7 @@ msgstr "تعيين تكرار تذكيرات العطلات"
 msgid ""
 "Set the properties that should be updated in the Employee master on promotion "
 "submission"
-msgstr "حدد الخصائص التي يجب تحديثها في سجل الموظف عند إرسال الترقية"
+msgstr "حدد الخصائص التي يجب تحديثها في سجل الموظف عند اعتماد الترقية"
 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:205
 #, python-brace-format
@@ -12436,7 +12436,7 @@ msgstr "تسوية مقابل السلف"
 
 #: hrms/hr/doctype/full_and_final_statement/full_and_final_statement.py:51
 msgid "Settle all Payables and Receivables before submission"
-msgstr "سوِّ جميع الذمم الدائنة والمدينة قبل الإرسال"
+msgstr "سوِّ جميع الذمم الدائنة والمدينة قبل الاعتماد"
 
 #. Option for the 'Status' (Select) field in DocType 'Full and Final
 #. Outstanding Statement'
@@ -12453,7 +12453,7 @@ msgstr "الإعدادات"
 #: hrms/hr/utils.py:685
 #, python-brace-format
 msgid "Shared with the user {0} with 'submit' permisions"
-msgstr "تمت مشاركته مع المستخدم {0} بصلاحية 'الإرسال'"
+msgstr "تمت مشاركته مع المستخدم {0} بصلاحية 'الترحيل'"
 
 #. Label of the shift (Link) field in DocType 'Attendance'
 #. Label of the shift (Link) field in DocType 'Attendance Request'
@@ -13016,16 +13016,16 @@ msgstr "الموضوع"
 #. Proof Submission'
 #: hrms/payroll/doctype/employee_tax_exemption_proof_submission/employee_tax_exemption_proof_submission.json
 msgid "Submission Date"
-msgstr "تاريخ الإرسال"
+msgstr "تاريخ التقديم"
 
 #: hrms/hr/doctype/leave_policy_assignment/leave_policy_assignment.py:343
 msgid "Submission Failed"
-msgstr "فشل الإرسال"
+msgstr "فشل الاعتماد"
 
 #: hrms/hr/doctype/interview_feedback/interview_feedback.py:39
 #, python-brace-format
 msgid "Submission of {0} before {1} is not allowed"
-msgstr "لا يُسمح بإرسال {0} قبل {1}"
+msgstr "لا يُسمح باعتماد {0} قبل {1}"
 
 #: frontend/src/components/RequestActionSheet.vue:126
 #: hrms/hr/doctype/job_requisition/job_requisition.js:75
@@ -13048,15 +13048,15 @@ msgstr "تقديم الإثبات"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.js:150
 msgid "Submit Salary Slip"
-msgstr "إرسال قسيمة الراتب"
+msgstr "اعتماد قسيمة الراتب"
 
 #: hrms/hr/doctype/leave_application/leave_application.js:108
 msgid "Submit this Leave Application to confirm."
-msgstr "أرسل طلب الإجازة هذا لتأكيده."
+msgstr "اعتمد طلب الإجازة هذا لتأكيده."
 
 #: hrms/hr/doctype/employee_onboarding/employee_onboarding.py:39
 msgid "Submit this to create the Employee record"
-msgstr "أرسله لإنشاء سجل الموظف"
+msgstr "اعتمده لإنشاء سجل الموظف"
 
 #. Option for the 'Status' (Select) field in DocType 'Expense Claim'
 #. Option for the 'Status' (Select) field in DocType 'Leave Encashment'
@@ -13073,11 +13073,11 @@ msgstr "مُرحَّل"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.js:409
 msgid "Submitting Salary Slips and creating Journal Entry..."
-msgstr "جارٍ إرسال قسائم الرواتب وإنشاء قيد اليومية..."
+msgstr "جارٍ اعتماد قسائم الرواتب وإنشاء قيد اليومية..."
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1536
 msgid "Submitting Salary Slips..."
-msgstr "جارٍ إرسال قسائم الرواتب..."
+msgstr "جارٍ اعتماد قسائم الرواتب..."
 
 #: hrms/hr/doctype/staffing_plan/staffing_plan.py:162
 #, python-brace-format
@@ -13552,7 +13552,7 @@ msgstr ""
 msgid ""
 "This will submit Salary Slips and create accrual Journal Entry. Do you want to "
 "proceed?"
-msgstr "سيؤدي هذا إلى إرسال قسائم الرواتب وإنشاء قيد يومية للاستحقاق. هل تريد المتابعة؟"
+msgstr "سيؤدي هذا إلى اعتماد قسائم الرواتب وإنشاء قيد يومية للاستحقاق. هل تريد المتابعة؟"
 
 #: frontend/src/components/AttendanceCalendar.vue:116
 #: hrms/hr/doctype/leave_block_list/leave_block_list.js:52
@@ -14004,7 +14004,7 @@ msgstr "إجمالي الاستقالات"
 #. Claim'
 #: hrms/hr/doctype/expense_claim/expense_claim.json
 msgid "Total Sanctioned Amount"
-msgstr "إجمالي المبلغ المعتمد"
+msgstr "إجمالي المبلغ الموافق عليه"
 
 #. Label of the total_score (Float) field in DocType 'Employee Performance
 #. Feedback'
@@ -14031,7 +14031,7 @@ msgstr "مجموع ساعات العمل"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.py:370
 msgid "Total advance amount cannot be greater than total sanctioned amount"
-msgstr "لا يمكن أن يكون إجمالي المبلغ المدفوع أكبر من المبلغ الإجمالي المعتمد"
+msgstr "لا يمكن أن يكون إجمالي مبلغ السلفة أكبر من إجمالي المبلغ الموافق عليه"
 
 #: hrms/hr/doctype/leave_allocation/leave_allocation.py:73
 #, python-brace-format
@@ -14047,7 +14047,9 @@ msgstr ""
 msgid ""
 "Total allocated leaves {0} cannot be less than already approved leaves {1} for the "
 "period"
-msgstr "لا يمكن أن يكون إجمالي الإجازات المخصصة {0} أقل من الإجازات المعتمدة بالفعل {1} للفترة"
+msgstr ""
+"لا يمكن أن يكون إجمالي الإجازات المخصصة {0} أقل من الإجازات الموافق عليها بالفعل {1} "
+"للفترة"
 
 #: hrms/payroll/doctype/salary_structure/salary_structure.py:170
 #, python-brace-format
@@ -14448,7 +14450,7 @@ msgstr "معاملات غير مسوّاة"
 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:158
 msgid "Unsubmitted Appraisals"
-msgstr "تقييمات غير مُرسَلة"
+msgstr "تقييمات غير مُعتمَدة"
 
 #: hrms/hr/report/employee_hours_utilization_based_on_timesheet/employee_hours_utilization_based_on_timesheet.py:251
 msgid "Untracked Hours"
@@ -14811,7 +14813,9 @@ msgstr "عند التعيين على 'غير نشط'، لن يتم استبعا�
 msgid ""
 "Whereas allocation for Compensatory Leaves is automatically created or updated on "
 "submission of Compensatory Leave Request."
-msgstr "في حين يُنشأ تخصيص الإجازات التعويضية أو يُحدَّث تلقائيًا عند إرسال طلب إجازة تعويضية."
+msgstr ""
+"في حين يُنشأ تخصيص الإجازات التعويضية أو يُحدَّث تلقائيًا عند اعتماد طلب إجازة "
+"تعويضية."
 
 #. Label of the qualification_reason (Text Editor) field in DocType 'Employee
 #. Referral'
@@ -14981,7 +14985,7 @@ msgstr "نعم، تابع"
 
 #: hrms/hr/doctype/leave_application/leave_application.py:375
 msgid "You are not authorized to approve leaves on Block Dates"
-msgstr "غير مصرح لك الموافقة على المغادرات التي في التواريخ المحظورة"
+msgstr "غير مصرح لك بالموافقة على الإجازات في التواريخ المحظورة"
 
 #: hrms/hr/doctype/compensatory_leave_request/compensatory_leave_request.py:59
 msgid "You are not present all day(s) between compensatory leave request days"
@@ -15014,7 +15018,7 @@ msgstr ""
 
 #: hrms/hr/doctype/leave_encashment/leave_encashment.py:43
 msgid "You can only submit Leave Encashment for a valid encashment amount"
-msgstr "لا يمكنك إرسال صرف بدل الإجازة إلا بمبلغ بدل صالح"
+msgstr "لا يمكنك اعتماد صرف بدل الإجازة إلا بمبلغ بدل صالح"
 
 #: hrms/api/__init__.py:683
 msgid "You can only upload JPG, PNG, PDF, TXT or Microsoft documents."
@@ -15050,7 +15054,7 @@ msgstr "ليس لديك ورديات قادمة"
 
 #: hrms/overrides/employee_master.py:83
 msgid "You may add additional details, if any, and submit the offer."
-msgstr "يمكنك إضافة تفاصيل أخرى إن وجدت، ثم إرسال العرض."
+msgstr "يمكنك إضافة تفاصيل أخرى إن وجدت، ثم اعتماد العرض."
 
 #: hrms/hr/doctype/employee_checkin/employee_checkin.py:125
 #, python-brace-format
@@ -15096,7 +15100,7 @@ msgstr "تم تغيير الحالة من {0} إلى {1} عبر طلب الحض�
 
 #: hrms/public/js/utils/index.js:131
 msgid "create/submit"
-msgstr "إنشاء/إرسال"
+msgstr "إنشاء/اعتماد"
 
 #: hrms/public/js/utils/index.js:132
 msgid "created"
@@ -15143,7 +15147,7 @@ msgstr "مراجعات"
 
 #: frontend/src/components/RequestActionSheet.vue:283
 msgid "submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #: hrms/payroll/doctype/salary_component/salary_component.py:95
 msgid "via Salary Component sync"
@@ -15168,7 +15172,7 @@ msgstr "{0} <br> قد يكون هذا الخطأ بسبب حقل مفقود أو
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:155
 #, python-brace-format
 msgid "{0} Appraisal(s) are not submitted yet"
-msgstr "لم يُرسَل {0} من التقييمات بعد"
+msgstr "لم يُعتمَد {0} من التقييمات بعد"
 
 #: hrms/public/js/utils/index.js:229
 #, python-brace-format
@@ -15301,7 +15305,7 @@ msgstr "تم تخصيص {0} إجازات يدويًا بواسطة {1} في {2}"
 #: hrms/hr/doctype/training_result/training_result.py:16
 #, python-brace-format
 msgid "{0} must be submitted"
-msgstr "يجب إرسال {0}"
+msgstr "يجب اعتماد {0}"
 
 #: hrms/hr/doctype/goal/goal.py:194
 #, python-brace-format
@@ -15527,7 +15531,7 @@ msgstr "حساب السلفة مطلوب"
 msgid ""
 "Advance Account is mandatory. Please set the {0} in the Company {1} and submit this "
 "document."
-msgstr "حساب السلفة إلزامي. يرجى تعيين {0} في الشركة {1} ثم إرسال هذا المستند."
+msgstr "حساب السلفة إلزامي. يرجى تعيين {0} في الشركة {1} ثم اعتماد هذا المستند."
 
 #, python-brace-format
 msgid ""
@@ -16260,13 +16264,13 @@ msgstr "خطوة قسيمة العمل الإضافي"
 
 #, python-brace-format
 msgid "Overtime Slip Submission Error for {0}"
-msgstr "خطأ في إرسال قسيمة العمل الإضافي لـ {0}"
+msgstr "خطأ في اعتماد قسيمة العمل الإضافي لـ {0}"
 
 msgid "Overtime Slip Submission Failed"
-msgstr "فشل إرسال قسيمة العمل الإضافي"
+msgstr "فشل اعتماد قسيمة العمل الإضافي"
 
 msgid "Overtime Slip Submitted"
-msgstr "تم إرسال قسيمة العمل الإضافي"
+msgstr "تم اعتماد قسيمة العمل الإضافي"
 
 #, python-brace-format
 msgid "Overtime Slip created for {0} employee(s)"
@@ -16276,7 +16280,7 @@ msgid "Overtime Slip creation is queued. It may take a few minutes"
 msgstr "تم وضع إنشاء قسيمة العمل الإضافي في قائمة الانتظار. قد يستغرق بضع دقائق"
 
 msgid "Overtime Slip submission is queued. It may take a few minutes"
-msgstr "أُضيف إرسال قسائم العمل الإضافي إلى قائمة الانتظار. قد يستغرق ذلك بضع دقائق"
+msgstr "أُضيف اعتماد قسائم العمل الإضافي إلى قائمة الانتظار. قد يستغرق ذلك بضع دقائق"
 
 #, python-brace-format
 msgid "Overtime Slip:{0} has been created between {1} and {2}"
@@ -16287,7 +16291,7 @@ msgstr "تم إنشاء قسائم العمل الإضافي"
 
 #, python-brace-format
 msgid "Overtime Slips submitted for {0} employee(s)"
-msgstr "تم إرسال قسائم العمل الإضافي لـ {0} من الموظفين"
+msgstr "تم اعتماد قسائم العمل الإضافي لـ {0} من الموظفين"
 
 msgid "Overtime Type"
 msgstr "نوع العمل الإضافي"
@@ -16452,7 +16456,7 @@ msgstr ""
 "صندوق الادخار."
 
 msgid "Sanctioned Amount (Company Currency)"
-msgstr "المبلغ المعتمد (بعملة الشركة)"
+msgstr "المبلغ الموافق عليه (بعملة الشركة)"
 
 msgid "See CTC Break-up"
 msgstr "عرض تفصيل التكلفة الإجمالية على الشركة"
@@ -16495,7 +16499,7 @@ msgstr "نسخة المرسِل"
 
 #, python-brace-format
 msgid "Shared document with the user {0} with 'Submit' permission"
-msgstr "تمت مشاركة المستند مع المستخدم {0} بصلاحية 'الإرسال'"
+msgstr "تمت مشاركة المستند مع المستخدم {0} بصلاحية 'الترحيل'"
 
 #, python-brace-format
 msgid "Shift Assignments created for the schedule between {0} and {1} via background job"
@@ -16528,10 +16532,10 @@ msgid "Start date cannot be greater than end date."
 msgstr "لا يمكن أن يكون تاريخ البداية أكبر من تاريخ النهاية."
 
 msgid "Submit Overtime Slips"
-msgstr "إرسال قسائم العمل الإضافي"
+msgstr "اعتماد قسائم العمل الإضافي"
 
 msgid "Submitted via Payroll Entry"
-msgstr "أُرسلت عبر قيد الرواتب"
+msgstr "اعتُمدت عبر قيد الرواتب"
 
 #, python-brace-format
 msgid "Sum of benefit amounts {0} exceeds maximum limit of {1}"
@@ -16587,7 +16591,7 @@ msgid "Total Payout"
 msgstr "إجمالي الصرف"
 
 msgid "Total Sanctioned Amount (Company Currency)"
-msgstr "إجمالي المبلغ المعتمد (بعملة الشركة)"
+msgstr "إجمالي المبلغ الموافق عليه (بعملة الشركة)"
 
 #, python-brace-format
 msgid "Total of all employee benefits cannot be greater that Max Benefits Amount {0}"
@@ -16695,7 +16699,7 @@ msgid "Applicant-to-Hire Percentage"
 msgstr "نسبة التعيين من المتقدمين"
 
 msgid "Approved Claims (This Month)"
-msgstr "المطالبات المعتمدة (هذا الشهر)"
+msgstr "المطالبات الموافق عليها (هذا الشهر)"
 
 msgid "Claims by Type"
 msgstr "المطالبات حسب النوع"
@@ -17006,13 +17010,13 @@ msgid ""
 "submits it. See [Expense Claim](https://docs.frappe.io/hr/expense-claim)."
 msgstr ""
 "مطالبة الموظف بمبالغ أنفقها على العمل. يوافق عليها المخول بالموافقة على المصروفات "
-"ويرسلها. راجع [مطالبة المصروفات](https://docs.frappe.io/hr/expense-claim)."
+"ويعتمدها. راجع [مطالبة المصروفات](https://docs.frappe.io/hr/expense-claim)."
 
 msgid ""
 "An employee's request for time off. Their leave approver approves and submits it. See"
 " [Leave Application](https://docs.frappe.io/hr/leave-application)."
 msgstr ""
-"طلب الموظف لإجازة. يوافق عليه المخول بالموافقة على إجازاته ويرسله. راجع [طلب "
+"طلب الموظف لإجازة. يوافق عليه المخول بالموافقة على إجازاته ويعتمده. راجع [طلب "
 "الإجازة](https://docs.frappe.io/hr/leave-application)."
 
 msgid ""
@@ -17538,7 +17542,7 @@ msgid "Goals In Progress"
 msgstr "أهداف قيد التنفيذ"
 
 msgid "Gross and net pay from submitted salary slips"
-msgstr "إجمالي الراتب وصافيه من قسائم الرواتب المُرسَلة"
+msgstr "إجمالي الراتب وصافيه من قسائم الرواتب المُعتمَدة"
 
 msgid ""
 "Gross earnings for one payroll cycle, before deductions. Shown as a row in the break-"
@@ -18183,7 +18187,7 @@ msgid ""
 "The terms you offer the applicant. Submit it once they accept. See [Job "
 "Offer](https://docs.frappe.io/hr/job-offer)."
 msgstr ""
-"الشروط التي تعرضها على المتقدم. أرسله بعد أن يقبل. راجع [عرض "
+"الشروط التي تعرضها على المتقدم. اعتمده بعد أن يقبل. راجع [عرض "
 "العمل](https://docs.frappe.io/hr/job-offer)."
 
 msgid ""
@@ -18231,14 +18235,14 @@ msgid ""
 "Tracks the exit tasks when an employee leaves. Submit it once they are done. See "
 "[Employee Separation](https://docs.frappe.io/hr/employee-separation)."
 msgstr ""
-"يتابع مهام إنهاء الخدمة عند مغادرة موظف. أرسله بعد إنجازها. راجع [إنهاء خدمة "
+"يتابع مهام إنهاء الخدمة عند مغادرة موظف. اعتمده بعد إنجازها. راجع [إنهاء خدمة "
 "الموظف](https://docs.frappe.io/hr/employee-separation)."
 
 msgid ""
 "Tracks the joining tasks for one new employee. Submit it once they are done. See "
 "[Employee Onboarding](https://docs.frappe.io/hr/employee-onboarding)."
 msgstr ""
-"يتابع مهام الالتحاق لموظف جديد واحد. أرسله بعد إنجازها. راجع [تأهيل "
+"يتابع مهام الالتحاق لموظف جديد واحد. اعتمده بعد إنجازها. راجع [تأهيل "
 "الموظف](https://docs.frappe.io/hr/employee-onboarding)."
 
 #, python-brace-format
@@ -18316,7 +18320,7 @@ msgid "You are not permitted to update another employee's goal."
 msgstr "غير مسموح لك بتحديث هدف موظف آخر."
 
 msgid "You can email this offer letter to the applicant once the job offer is submitted."
-msgstr "يمكنك إرسال خطاب العرض هذا إلى المتقدم بالبريد الإلكتروني بعد إرسال عرض العمل."
+msgstr "يمكنك إرسال خطاب العرض هذا إلى المتقدم بالبريد الإلكتروني بعد اعتماد عرض العمل."
 
 #, python-brace-format
 msgid "You do not have access to Employee {0}"
@@ -18521,7 +18525,7 @@ msgid "All offices"
 msgstr "جميع المكاتب"
 
 msgid "Approve or reject the request before submitting it"
-msgstr "وافق على الطلب أو ارفضه قبل إرساله"
+msgstr "وافق على الطلب أو ارفضه قبل اعتماده"
 
 msgid "Approve this change?"
 msgstr "الموافقة على هذا التغيير؟"
@@ -18941,7 +18945,7 @@ msgid "On leave"
 msgstr "في إجازة"
 
 msgid "On submission, attendance will be marked under this shift."
-msgstr "عند الإرسال، سيُسجَّل الحضور ضمن هذه الوردية."
+msgstr "عند الاعتماد، سيُسجَّل الحضور ضمن هذه الوردية."
 
 msgid "One line about you, at the top of your profile"
 msgstr "سطر واحد عنك، في أعلى ملفك الشخصي"
@@ -19545,7 +19549,7 @@ msgstr "الأدوار الافتراضية"
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgid "Draft {0} to submit"
-msgstr "مسودة {0} بانتظار الإرسال"
+msgstr "مسودة {0} بانتظار الاعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Open Draft"
@@ -19605,7 +19609,7 @@ msgstr "يلزم تقديم مستندات"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Submit the onboarding to start its activities"
-msgstr "أرسل التأهيل لبدء أنشطته"
+msgstr "اعتمد التأهيل لبدء أنشطته"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
@@ -19883,834 +19887,834 @@ msgstr "إرسال"
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Additional Salary"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Additional Salary"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Additional Salary"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Appraisal"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Appraisal"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Appraisal"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Arrear"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Arrear"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Arrear"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Asset Request"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Asset Request"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Asset Request"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Attendance"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Attendance"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Attendance"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Attendance Request"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Attendance Request"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Attendance Request"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Bank Details Change Request"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Bank Details Change Request"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Bank Details Change Request"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Compensatory Leave Request"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Compensatory Leave Request"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Compensatory Leave Request"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Advance"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Advance"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Advance"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Benefit Application"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Benefit Application"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Benefit Application"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Benefit Claim"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Benefit Claim"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Benefit Claim"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Grievance"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Grievance"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Grievance"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Incentive"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Incentive"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Incentive"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Onboarding"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Onboarding"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Onboarding"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Other Income"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Other Income"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Other Income"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Performance Feedback"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Performance Feedback"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Performance Feedback"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Promotion"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Promotion"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Promotion"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Referral"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Referral"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Referral"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Separation"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Separation"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Separation"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Transfer"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Transfer"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Employee Transfer"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Exit Interview"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Exit Interview"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Exit Interview"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Expense Claim"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Expense Claim"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Expense Claim"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Full and Final Statement"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Full and Final Statement"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Full and Final Statement"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Gratuity"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Gratuity"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Gratuity"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Holiday List Assignment"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Holiday List Assignment"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Holiday List Assignment"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Income Tax Slab"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Income Tax Slab"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Income Tax Slab"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Interview"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Interview"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Interview"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Interview Feedback"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Interview Feedback"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Interview Feedback"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Job Offer"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Job Offer"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Job Offer"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Adjustment"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Adjustment"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Leave Adjustment"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Allocation"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Allocation"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Leave Allocation"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Application"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Application"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Leave Application"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Encashment"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Encashment"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Leave Encashment"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Policy"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Policy"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Leave Policy"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Policy Assignment"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Leave Policy Assignment"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Leave Policy Assignment"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Overtime Slip"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Overtime Slip"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Overtime Slip"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Payroll Correction"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Payroll Correction"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Payroll Correction"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Payroll Entry"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Payroll Entry"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Payroll Entry"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Retention Bonus"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Retention Bonus"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Retention Bonus"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Salary Slip"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Salary Slip"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Salary Slip"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Salary Structure"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Salary Structure"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Salary Structure"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Salary Structure Assignment"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Salary Structure Assignment"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Salary Structure Assignment"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Salary Withholding"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Salary Withholding"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Salary Withholding"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Shift Assignment"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Shift Assignment"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Shift Assignment"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Shift Request"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Shift Request"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Shift Request"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Shift Schedule"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Shift Schedule"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Shift Schedule"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Staffing Plan"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Staffing Plan"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Staffing Plan"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Training Event"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Training Event"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Training Event"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Training Feedback"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Training Feedback"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Training Feedback"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Training Result"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Training Result"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Training Result"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Travel Request"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Travel Request"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Travel Request"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Vehicle Log"
 msgid "Submitted"
-msgstr "مُرسَل"
+msgstr "مُعتمَد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Vehicle Log"
 msgid "Submit"
-msgstr "إرسال"
+msgstr "اعتماد"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgctxt "Vehicle Log"
 msgid "Permanently Submit {0}?"
-msgstr "إرسال {0} نهائيًا؟"
+msgstr "اعتماد {0} نهائيًا؟"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgctxt "Employee Tax Exemption Declaration"

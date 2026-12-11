@@ -7068,11 +7068,11 @@ msgstr ""
 #. Label of the approving_role (Link) field in DocType 'Authorization Rule'
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.json
 msgid "Approving Role (above authorized value)"
-msgstr "الدور المعتمِد (فوق القيمة المصرّح بها)"
+msgstr "الدور المخول بالموافقة (فوق القيمة المصرّح بها)"
 
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.py:79
 msgid "Approving Role cannot be same as role the rule is Applicable To"
-msgstr "لا يمكن أن يكون الدور المعتمِد هو نفسه الدور الذي تنطبق عليه القاعدة"
+msgstr "لا يمكن أن يكون الدور المخول بالموافقة هو نفسه الدور الذي تنطبق عليه القاعدة"
 
 #. Label of the approving_user (Link) field in DocType 'Authorization Rule'
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.json
@@ -36858,7 +36858,7 @@ msgstr "الرجاء إدخال الحساب لمبلغ التغيير"
 
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.py:75
 msgid "Please enter Approving Role or Approving User"
-msgstr "يرجى إدخال الدور المعتمِد أو المستخدم المعتمِد"
+msgstr "يرجى إدخال الدور أو المستخدم المخول بالموافقة"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:677
 msgid "Please enter Batch No"
@@ -39952,7 +39952,7 @@ msgstr "تم إنشاء أمر الشراء {0}"
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:671
 #, python-brace-format
 msgid "Purchase Order {0} is not submitted"
-msgstr "طلب الشراء {0} يجب أن يعتمد"
+msgstr "طلب الشراء {0} غير مُرحَّل"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:879
 msgid "Purchase Orders"
@@ -42045,7 +42045,7 @@ msgstr "مستلم رسالة وتفاصيل الدفع"
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.js:105
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.js:106
 msgid "Reconcile"
-msgstr "توفيق"
+msgstr "تسوية"
 
 #. Label of the reconcile_all_serial_batch (Check) field in DocType 'Stock
 #. Reconciliation Item'
@@ -43889,7 +43889,7 @@ msgstr "عكس الإشارة"
 #: erpnext/quality_management/doctype/quality_review_objective/quality_review_objective.json
 #: erpnext/quality_management/report/review/review.json
 msgid "Review"
-msgstr "إعادة النظر"
+msgstr "مراجعة"
 
 #. Label of the review_date (Date) field in DocType 'Task'
 #: erpnext/projects/doctype/task/task.json
@@ -47233,7 +47233,7 @@ msgstr "حدد صنف القالب"
 #. Description of the 'Bank Account' (Link) field in DocType 'Bank Clearance'
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.json
 msgid "Select the Bank Account to reconcile."
-msgstr "حدد الحساب المصرفي للتوفيق."
+msgstr "حدد الحساب المصرفي للتسوية."
 
 #: erpnext/manufacturing/doctype/operation/operation.js:25
 msgid ""

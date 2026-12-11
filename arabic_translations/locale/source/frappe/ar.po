@@ -7303,7 +7303,7 @@ msgstr "إلغاء {0} وثائق؟"
 #: frappe/public/js/frappe/model/indicator.js:78
 #: frappe/public/js/frappe/ui/filters/filter.js:539
 msgid "Cancelled"
-msgstr "ألغيت"
+msgstr "ملغى"
 
 #: frappe/core/doctype/deleted_document/deleted_document.py:52
 msgid "Cancelled Document restored as Draft"
@@ -45310,7 +45310,7 @@ msgid "Approval mode: {0}"
 msgstr "وضع الموافقة: {0}"
 
 msgid "Approve"
-msgstr "اعتماد"
+msgstr "موافقة"
 
 #, python-brace-format
 msgid "Approve {0}?"
@@ -48707,7 +48707,7 @@ msgid "Recent chats"
 msgstr "المحادثات الأخيرة"
 
 msgid "Reconcile"
-msgstr "توفيق"
+msgstr "تسوية"
 
 msgid "Reconcile started"
 msgstr "بدأت المطابقة"
